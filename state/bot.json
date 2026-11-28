@@ -129,6 +129,22 @@
    },
    "status": "ausgelassen"
   },
+  "1-mal": {
+   "beleg": "…mit Vertretern der fossilen Energiewirtschaft getroffen, mit Umweltverbänden genau 1-mal, mit der Erneuerbarenbranche kein einziges Mal.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Tamara Mazzi"
+   },
+   "form": "1-mal",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/1-mal"
+   },
+   "status": "ausgelassen"
+  },
   "10-Euro-Paket": {
    "beleg": "– Wir haben das in unseren Haushaltsverhandlungen beraten und starten jetzt mit diesem 10-Euro-Paket.",
    "erste": {
@@ -580,6 +596,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21105.pdf",
     "titel": "Protokoll der 105. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/20-Milliarden-Euro-Fonds"
+   },
+   "status": "ausgelassen"
+  },
+  "20-Plätze-Projekt": {
+   "beleg": "Und selbst bei diesem 20-Plätze-Projekt schaltet Ihr Koalitionspartner SPD umgehend in den Verhinderungsmodus.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "20-Plätze-Projekt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/20-Pl%C3%A4tze-Projekt"
    },
    "status": "ausgelassen"
   },
@@ -1171,6 +1203,22 @@
    },
    "status": "ausgelassen"
   },
+  "80er-Jahre-Charme": {
+   "beleg": "Undichte Fenster, kaputte Heizungen, Umkleiden mit 80er-Jahre-Charme.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "80er-Jahre-Charme",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/80er-Jahre-Charme"
+   },
+   "status": "ausgelassen"
+  },
   "A-Segment": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -1648,6 +1696,22 @@
    },
    "status": "ausgelassen"
   },
+  "Abschiebelager": {
+   "beleg": "…greifen, noch bevor GEAS europaweit umgesetzt ist, kommt schon die nächste Härte: Abschiebelager in Ruanda, Return Hubs.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lukas Benner"
+   },
+   "form": "Abschiebelager",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Abschiebelager"
+   },
+   "status": "wartet"
+  },
   "Abschiebephantasie": {
    "erste": {
     "fraktion": "SPD",
@@ -1796,6 +1860,22 @@
    },
    "status": "ausgelassen"
   },
+  "Adipositasfall": {
+   "beleg": "Wir verzeichnen draußen im Land Adipositasfälle, Herz-Kreislauf-Erkrankungen",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Peter Felser"
+   },
+   "form": "Adipositasfälle",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Adipositasfall"
+   },
+   "status": "wartet"
+  },
   "Adlerbrust": {
    "erste": {
     "fraktion": "Die Linke",
@@ -1923,6 +2003,39 @@
    },
    "status": "ausgelassen"
   },
+  "AfD-KI": {
+   "beleg": "Da muss die AfD-KI mal aktualisiert werden!",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath",
+    "zwischenruf": true
+   },
+   "form": "AfD-KI",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-KI"
+   },
+   "status": "ausgelassen"
+  },
+  "AfD-Kampfbegriff": {
+   "beleg": "Sie haben innerhalb kürzester Zeit Ihre Populismus-Bingo-Karte vollgekriegt mit den AfD-Kampfbegriffen, die Sie hier die ganze Zeit um sich schmeißen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Rasha Nasr"
+   },
+   "form": "AfD-Kampfbegriffen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Kampfbegriff"
+   },
+   "status": "ausgelassen"
+  },
   "AfD-Landtagspräsident": {
    "erste": {
     "fraktion": "AfD",
@@ -1962,6 +2075,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21093.pdf",
     "titel": "Protokoll der 93. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Minister"
+   },
+   "status": "ausgelassen"
+  },
+  "AfD-Moratorium": {
+   "beleg": "Sie machen daraus offenbar ein AfD-Moratorium, eine ganz spezifische AfD-Zeitreise.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nina Scheer"
+   },
+   "form": "AfD-Moratorium",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Moratorium"
    },
    "status": "ausgelassen"
   },
@@ -2037,6 +2166,22 @@
    },
    "status": "ausgelassen"
   },
+  "AfD-Zeitreise": {
+   "beleg": "Sie machen daraus offenbar ein AfD-Moratorium, eine ganz spezifische AfD-Zeitreise.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nina Scheer"
+   },
+   "form": "AfD-Zeitreise",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Zeitreise"
+   },
+   "status": "ausgelassen"
+  },
   "AfNee": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -2103,6 +2248,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Agrarf%C3%B6rderbeh%C3%B6rde"
+   },
+   "status": "wartet"
+  },
+  "Agrarrechtsforum": {
+   "beleg": "Zuletzt auf dem Berliner Agrarrechtsforum letzten Montag wurde gefordert, die Staatszielbeschreibung in Artikel 20a um einen Satz zu ergänzen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Franziska Kersten"
+   },
+   "form": "Agrarrechtsforum",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Agrarrechtsforum"
    },
    "status": "wartet"
   },
@@ -2420,6 +2581,22 @@
    },
    "status": "ausgelassen"
   },
+  "Almosentankrabatt": {
+   "beleg": "Man soll sich heutzutage über Ihren Almosentankrabatt freuen, während doch durch die Hintertür die böse Fratze der höheren Steuern und Abgaben und noch weniger…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Birgit Bessin"
+   },
+   "form": "Almosentankrabatt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Almosentankrabatt"
+   },
+   "status": "wartet"
+  },
   "Almwirtschaftliche": {
    "erste": {
     "fraktion": "AfD",
@@ -2527,6 +2704,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Altersvorsorgefonds"
    },
    "status": "ausgelassen"
+  },
+  "Alterszugangsgrenze": {
+   "beleg": "Deshalb wollen wir für die Zukunft Alterszugangsgrenzen einführen, je nach Risiko der jeweiligen App.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Alterszugangsgrenzen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Alterszugangsgrenze"
+   },
+   "status": "wartet"
   },
   "Altfahrzeugverordnung": {
    "beleg": "…gängelt uns dieselbe Maschinerie mit Flaschendeckeln, Alltagsüberwachung, der Altfahrzeugverordnung und einem Beamtenapparat, den niemand gewählt hat und keiner braucht.",
@@ -3245,6 +3438,38 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21095.pdf",
     "titel": "Protokoll der 95. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Antigewaltkurs"
+   },
+   "status": "ausgelassen"
+  },
+  "Antiheimatminister": {
+   "beleg": "Aber wenn der Antiheimatminister Lars Klingbeil alles wegstreicht,",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Niklas Wagener"
+   },
+   "form": "Antiheimatminister",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Antiheimatminister"
+   },
+   "status": "wartet"
+  },
+  "Antimigrationsminister": {
+   "beleg": "Sehr geehrter Herr Dobrindt, Sie verstehen sich ja zuallererst als Antimigrationsminister.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Dietmar Bartsch"
+   },
+   "form": "Antimigrationsminister",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Antimigrationsminister"
    },
    "status": "ausgelassen"
   },
@@ -5154,6 +5379,22 @@
    },
    "status": "ausgelassen"
   },
+  "Batteriespeicherfirma": {
+   "beleg": "Es werden Beispiele gebracht für Batteriespeicherfirmen – RCT Power, Enerparc, die bereits ihren Betrieb eingestellt haben.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lisa Badum"
+   },
+   "form": "Batteriespeicherfirmen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Batteriespeicherfirma"
+   },
+   "status": "wartet"
+  },
   "Batterietechnologie-Roadmap": {
    "erste": {
     "name": "Dorothee Bär",
@@ -5224,6 +5465,22 @@
    },
    "status": "ausgelassen"
   },
+  "Baugesetzbuchvorschrift": {
+   "beleg": "…beim Kampf gegen die Schrottimmobilien, aber vor allem auch, wenn es darum geht, unsere Baugesetzbuchvorschriften auf Schnelligkeit und Effizienz zu trimmen, damit es richtig vorangeht und wir ein…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Jan-Marco Luczak"
+   },
+   "form": "Baugesetzbuchvorschriften",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Baugesetzbuchvorschrift"
+   },
+   "status": "wartet"
+  },
   "Baukoordinierung": {
    "erste": {
     "fraktion": "SPD",
@@ -5279,6 +5536,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Baupolitiker%20%28Name%29"
    },
    "status": "ausgelassen"
+  },
+  "Bausanierungsprogramm": {
+   "beleg": "Das notwendige Bausanierungsprogramm für die Liegenschaften des Technischen Hilfswerks kann überhaupt nur stattfinden, weil das THW von der Schuldenbremse im Grundgesetz…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "Bausanierungsprogramm",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bausanierungsprogramm"
+   },
+   "status": "wartet"
   },
   "Baustellenchaos": {
    "erste": {
@@ -5354,6 +5627,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bauturboregelung"
    },
    "status": "ausgelassen"
+  },
+  "Bauvertragspartei": {
+   "beleg": "…nun endlich ein Gesetzentwurf der Bundesregierung vorliegt; denn uns eint das Ziel, den Bauvertragsparteien möglichst unkompliziert zu ermöglichen, passgenauere Standards anzuwenden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Stephan Stracke"
+   },
+   "form": "Bauvertragsparteien",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bauvertragspartei"
+   },
+   "status": "wartet"
   },
   "Bauweisheit": {
    "erste": {
@@ -5577,6 +5866,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Behandlungsrealit%C3%A4t"
+   },
+   "status": "ausgelassen"
+  },
+  "Behnel (Name)": {
+   "beleg": "Ihr Staatssekretär Ingo Behnel tat genau das Gegenteil.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Tamara Mazzi"
+   },
+   "form": "Behnel (Name)",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Behnel%20%28Name%29"
    },
    "status": "ausgelassen"
   },
@@ -6773,6 +7078,22 @@
    },
    "status": "ausgelassen"
   },
+  "Bodendeckel": {
+   "beleg": "Egal ob Sie das jetzt Bodendeckel oder Mietpreisdeckel nennen – am Ende ist jeder Deckel ein Eingriff in die freie Wirtschaft.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Volker Scheurell"
+   },
+   "form": "Bodendeckel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bodendeckel"
+   },
+   "status": "ausgelassen"
+  },
   "Bodensatzwachstum": {
    "erste": {
     "fraktion": "SPD",
@@ -6784,6 +7105,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21091.pdf",
     "titel": "Protokoll der 91. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bodensatzwachstum"
+   },
+   "status": "ausgelassen"
+  },
+  "Boek (Name)": {
+   "beleg": "…Heiko Teggatz, dem Bundesvorsitzenden der Deutschen Polizeigewerkschaft, Herrn Matthias Boek, dem Bundesvorsitzenden des Deutschen Gerichtsvollzieher Bundes, und René Müller, dem…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Tijen Ataoğlu"
+   },
+   "form": "Boek (Name)",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Boek%20%28Name%29"
    },
    "status": "ausgelassen"
   },
@@ -7042,6 +7379,22 @@
    },
    "status": "ausgelassen"
   },
+  "Brauerdynastie": {
+   "beleg": "Ich begrüße herzlich einen Vertreter einer einflussreichen Thüringer Brauerdynastie auf der Tribüne.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Brauerdynastie",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brauerdynastie"
+   },
+   "status": "wartet"
+  },
   "Braune-Suppen-Rede": {
    "beleg": "Zurück von Reichsparteitagsreden und Braune-Suppen-Reden zur Mittagszeit",
    "erste": {
@@ -7141,6 +7494,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brexitkampagne"
    },
    "status": "ausgelassen"
+  },
+  "Brustträger": {
+   "beleg": "…darauf hin, dass das eigentlich völlig unklar sei; denn der Geschlechtseintrag des Brustträgers oder der Brustträgerin könne bei der Beurteilung keine Rolle spielen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Brustträgers",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brusttr%C3%A4ger"
+   },
+   "status": "ausgelassen"
+  },
+  "Brustträgerin": {
+   "beleg": "…das eigentlich völlig unklar sei; denn der Geschlechtseintrag des Brustträgers oder der Brustträgerin könne bei der Beurteilung keine Rolle spielen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Brustträgerin",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brusttr%C3%A4gerin"
+   },
+   "status": "wartet"
   },
   "Bruttozuwanderung": {
    "erste": {
@@ -7405,6 +7790,22 @@
    },
    "status": "ausgelassen"
   },
+  "Bundeslagebericht": {
+   "beleg": "Wer sich am Dienstag bei der Vorstellung des Bundeslageberichts zu Gewalt gegen Frauen bestürzt ans Perlenkettchen gefasst hat, kann sich auf was gefasst machen; denn so…",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Kathrin Gebel"
+   },
+   "form": "Bundeslageberichts",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundeslagebericht"
+   },
+   "status": "wartet"
+  },
   "Bundesnachrichtendient": {
    "beleg": "Und ich danke besonders den Frauen und Männern im Bundesnachrichtendient: Sie arbeiten oft unter Gefahr und fast immer ohne öffentliche Anerkennung.",
    "erste": {
@@ -7418,6 +7819,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundesnachrichtendient"
+   },
+   "status": "wartet"
+  },
+  "Bundespolizeimodernisierungsgesetz": {
+   "beleg": "Die Reform der Nachrichtendienste und das neue Bundespolizeimodernisierungsgesetz schaffen zeitgemäße Befugnisse.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sebastian Schmidt"
+   },
+   "form": "Bundespolizeimodernisierungsgesetz",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundespolizeimodernisierungsgesetz"
    },
    "status": "wartet"
   },
@@ -7436,6 +7853,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundesrepublik%20Deutschland"
    },
    "status": "ausgelassen"
+  },
+  "Bundesschallschutzprogramm": {
+   "beleg": "…der Kommunen bei der sozialen Infrastruktur, zum Beispiel mit der Sportmilliarde und dem Bundesschallschutzprogramm.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ruppert Stüwe"
+   },
+   "form": "Bundesschallschutzprogramm",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundesschallschutzprogramm"
+   },
+   "status": "wartet"
   },
   "Bundesservicecenter": {
    "erste": {
@@ -7765,6 +8198,22 @@
    },
    "status": "ausgelassen"
   },
+  "Bürgerabzockertruppe": {
+   "beleg": "…unserem Kartellparteienstaat im Allgemeinen und bei Merz und Co und seiner schwarz-roten Bürgerabzockertruppe im Besonderen?",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Bürgerabzockertruppe",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%BCrgerabzockertruppe"
+   },
+   "status": "wartet"
+  },
   "Bürgerklatsch": {
    "erste": {
     "fraktion": "AfD",
@@ -7822,6 +8271,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%BCrgerwacht"
    },
    "status": "ausgelassen"
+  },
+  "Bürgerüberwachung": {
+   "beleg": "…Verfassungsschutz, keinen exzessiven Regierungsschutz und auch keine flächendeckende Bürgerüberwachung Stasi 2.0 – nicht mit uns!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Bürgerüberwachung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%BCrger%C3%BCberwachung"
+   },
+   "status": "wartet"
+  },
+  "Bürokonzept": {
+   "beleg": "…völlig klar: keine Neubaumaßnahmen, Stellenabbau, und zwar ganz massiv, platzsparende Bürokonzepte.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Bürokonzepte",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%BCrokonzept"
+   },
+   "status": "wartet"
   },
   "Bürokratenbund": {
    "erste": {
@@ -8554,6 +9035,22 @@
    },
    "status": "ausgelassen"
   },
+  "Campact-Organisation": {
+   "beleg": "…bedenken, eine NGO, von der 33 Prozent der Geschäftsanteile von der linksextremen Campact-Organisation gehalten werden.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Robin Jünger"
+   },
+   "form": "Campact-Organisation",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Campact-Organisation"
+   },
+   "status": "ausgelassen"
+  },
   "Campact-Ökosystem": {
    "beleg": "So wurde etwa dem Campact-Ökosystem die Gemeinnützigkeit aberkannt.",
    "erste": {
@@ -8634,6 +9131,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21097.pdf",
     "titel": "Protokoll der 97. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Carolabr%C3%BCcken"
+   },
+   "status": "ausgelassen"
+  },
+  "Catcalling-Vorwurf": {
+   "beleg": "…nicht mehr, wie ich am Rednerpult demnächst noch gucken darf, ohne nicht sofort einem Catcalling-Vorwurf ausgesetzt zu sein.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Catcalling-Vorwurf",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Catcalling-Vorwurf"
    },
    "status": "ausgelassen"
   },
@@ -9718,6 +10231,22 @@
    },
    "status": "ausgelassen"
   },
+  "Dankesphrase": {
+   "beleg": "Ihre Dankesphrasen und Ihre Durchhalteparolen immer wieder hier am Rednerpult, die kann ich nicht mehr hören!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "Dankesphrasen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dankesphrase"
+   },
+   "status": "wartet"
+  },
   "Dankrabatt": {
    "erste": {
     "name": "Conrad Clemens",
@@ -10215,6 +10744,38 @@
    },
    "status": "ausgelassen"
   },
+  "Demokratiebildungsprojekt": {
+   "beleg": "Die Jugend, Familien, Frauen, Sozialarbeitende in Demokratiebildungsprojekten oder der Jugendhilfe.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Nyke Slawik"
+   },
+   "form": "Demokratiebildungsprojekten",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Demokratiebildungsprojekt"
+   },
+   "status": "ausgelassen"
+  },
+  "Demokratiebotschafter": {
+   "beleg": "Denn jeder Kommunalpolitiker ist ein allerbester Demokratiebotschafter; auch das muss klar sein.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Josef Oster"
+   },
+   "form": "Demokratiebotschafter",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Demokratiebotschafter"
+   },
+   "status": "ausgelassen"
+  },
   "Demokratienotfallfonds": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -10242,6 +10803,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Demokratiesch%C3%BCtzer"
    },
    "status": "ausgelassen"
+  },
+  "Demokratieverein": {
+   "beleg": "Der Markt fördert in der Regel keine Demokratievereine.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Hakan Demir"
+   },
+   "form": "Demokratievereine",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Demokratieverein"
+   },
+   "status": "wartet"
   },
   "Demokratieverteidigung": {
    "erste": {
@@ -10650,6 +11227,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Diagnostikmittel"
+   },
+   "status": "wartet"
+  },
+  "Dialogtitel": {
+   "beleg": "Lieber Kollege Wagner, der Dialogtitel zum Bereich Heimat entfällt nicht.",
+   "erste": {
+    "name": "Alois Rainer",
+    "rolle": "Bundesminister für Landwirtschaft, Ernährung und Heimat"
+   },
+   "form": "Dialogtitel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dialogtitel"
    },
    "status": "wartet"
   },
@@ -11278,6 +11871,22 @@
    },
    "status": "ausgelassen"
   },
+  "Dosenravioli-Kampagne": {
+   "beleg": "Anfang des Jahres wurde der Minister für seine Dosenravioli-Kampagne belächelt.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Esther Dilcher"
+   },
+   "form": "Dosenravioli-Kampagne",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dosenravioli-Kampagne"
+   },
+   "status": "ausgelassen"
+  },
   "Dottor": {
    "beleg": "Dottore!",
    "erste": {
@@ -11337,6 +11946,22 @@
    },
    "status": "ausgelassen"
   },
+  "Dritteleigner": {
+   "beleg": "Der nächste Dritteleigner ist Fearless Democracy e.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Robin Jünger"
+   },
+   "form": "Dritteleigner",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dritteleigner"
+   },
+   "status": "wartet"
+  },
   "Drittlandszollsatz": {
    "erste": {
     "fraktion": "SPD",
@@ -11364,6 +11989,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Drittmittelprojektstelle"
    },
    "status": "ausgelassen"
+  },
+  "Drittstaatskonzept": {
+   "beleg": "…das, was ein nächster Schritt im Kampf gegen illegale Migration ist – das Nutzen von Drittstaatskonzepten –, und die Wortmeldungen dazu durchaus irritiert.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Drittstaatskonzepten",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Drittstaatskonzept"
+   },
+   "status": "ausgelassen"
+  },
+  "Drittstaatsmodell": {
+   "beleg": "…zu machen gegen etwas, was wir auf der europäischen Ebene vereinbart haben, nämlich Drittstaatsmodelle zu nutzen.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Drittstaatsmodelle",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Drittstaatsmodell"
+   },
+   "status": "wartet"
   },
   "Drogentraum": {
    "erste": {
@@ -11547,6 +12204,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Durchfahrtstrecke"
+   },
+   "status": "wartet"
+  },
+  "Durchschnittsmietpreis": {
+   "beleg": "Bei mir zum Beispiel haben wir einen Durchschnittsmietpreis von 6,50 Euro – den nehme ich.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Volker Scheurell"
+   },
+   "form": "Durchschnittsmietpreis",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Durchschnittsmietpreis"
    },
    "status": "wartet"
   },
@@ -12579,6 +13252,22 @@
    },
    "status": "ausgelassen"
   },
+  "Effizienz-GMA": {
+   "beleg": "Und auch bei der Erbringung der Effizienz-GMA hätte ich mir vom Ministerium mehr Kreativität gewünscht.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Esther Dilcher"
+   },
+   "form": "Effizienz-GMA",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Effizienz-GMA"
+   },
+   "status": "ausgelassen"
+  },
   "Effizienzhaus-Richtlinie": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -12868,6 +13557,22 @@
    },
    "status": "ausgelassen"
   },
+  "Einkommensklippe": {
+   "beleg": "Sie reden also von Arbeitsanreizen, schaffen aber eine Einkommensklippe.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jamila Schäfer"
+   },
+   "form": "Einkommensklippe",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einkommensklippe"
+   },
+   "status": "wartet"
+  },
   "Einkommensteuerreformvorschlag": {
    "erste": {
     "fraktion": "SPD",
@@ -12967,6 +13672,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einsch%C3%BCchterungsfall"
    },
    "status": "ausgelassen"
+  },
+  "Einstecktuch": {
+   "beleg": "Dann nehmen Sie doch bunte Halstücher, Einstecktücher, vielleicht Krawatten und setzen ein Zeichen für Alphabetisierung, damit der Geist über Deutschland erstehen möge.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christian Zaum"
+   },
+   "form": "Einstecktücher",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einstecktuch"
+   },
+   "status": "wartet"
   },
   "Einstiegspunkt": {
    "erste": null,
@@ -13641,6 +14362,22 @@
    },
    "status": "ausgelassen"
   },
+  "Energiewendegaul": {
+   "beleg": "Der Energiewendegaul ist tot.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Energiewendegaul",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Energiewendegaul"
+   },
+   "status": "wartet"
+  },
   "Energiewendenende": {
    "beleg": "(Beifall bei der AfD) Energiewendenende: Schluss mit den Subventionen für teuren, ineffizienten Wind- und Solarstrom.",
    "erste": {
@@ -13684,6 +14421,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Energiewenderegularie"
    },
    "status": "ausgelassen"
+  },
+  "Enerparc": {
+   "beleg": "Es werden Beispiele gebracht für Batteriespeicherfirmen – RCT Power, Enerparc, die bereits ihren Betrieb eingestellt haben.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lisa Badum"
+   },
+   "form": "Enerparc",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Enerparc"
+   },
+   "status": "wartet"
   },
   "Engelbert-Strauss-Hose": {
    "erste": {
@@ -14499,6 +15252,22 @@
    },
    "status": "ausgelassen"
   },
+  "Essenkaufen": {
+   "beleg": "Reicht das Geld noch zum Essenkaufen?",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Angelika Glöckner"
+   },
+   "form": "Essenkaufen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Essenkaufen"
+   },
+   "status": "wartet"
+  },
   "Euro-7-Fahrzeug": {
    "beleg": "Es ist absurd: Diese Änderung bringt zusätzliche Regelungen für die Lkw-Maut bei Euro-7-Fahrzeugen und bei Plug-in-Hybridfahrzeugen ein.",
    "erste": {
@@ -14568,6 +15337,22 @@
    },
    "status": "ausgelassen"
   },
+  "Europreis": {
+   "beleg": "So ist ein Vergleich herzustellen, nicht zwischen D-Mark-Preisen von damals mit Europreisen heute, 30 Jahre später, ohne Inflationssituationen dazwischen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nina Scheer"
+   },
+   "form": "Europreisen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Europreis"
+   },
+   "status": "ausgelassen"
+  },
   "Europäische Union": {
    "beleg": "Januar 2026 zwischen der Europäischen Union und ihren Mitgliedstaaten einerseits und dem Gemeinsamen Markt des Südens, der Argentinischen Republik, der Föderativen Republik…",
    "erste": {
@@ -14624,6 +15409,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21101.pdf",
     "titel": "Protokoll der 101. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Evaluierungsstelle"
+   },
+   "status": "ausgelassen"
+  },
+  "Evonik-Vorstand": {
+   "beleg": "Christian Kullmann, Evonik-Vorstand, sagte sinngemäß: 1 000 Milliarden Euro für nichts.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Kotré"
+   },
+   "form": "Evonik-Vorstand",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Evonik-Vorstand"
    },
    "status": "ausgelassen"
   },
@@ -15270,6 +16071,22 @@
    },
    "status": "ausgelassen"
   },
+  "Fahrzeugsperre": {
+   "beleg": "Betonpoller, Fahrzeugsperren, schwerbewaffnete Polizisten und Sicherheitsdienste überall.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Hess"
+   },
+   "form": "Fahrzeugsperren",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fahrzeugsperre"
+   },
+   "status": "wartet"
+  },
   "Fake-E-Mail": {
    "beleg": "Ich habe das so verstanden, dass Fake-E-Mails auf Telefone gespielt werden können, auf Medien.",
    "erste": {
@@ -15301,6 +16118,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fake-News-basieren"
    },
    "status": "ausgelassen"
+  },
+  "Fakedeckel": {
+   "beleg": "Und wer soll diesen Fakedeckel kontrollieren?",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Tamara Mazzi"
+   },
+   "form": "Fakedeckel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fakedeckel"
+   },
+   "status": "wartet"
   },
   "Fakeergebnis": {
    "erste": null,
@@ -15451,6 +16284,22 @@
    },
    "status": "ausgelassen"
   },
+  "Familienbusiness": {
+   "beleg": "Und da ich als Opa mit Kindern und Enkeln mittendrin im Familienbusiness bin, bestätige ich gerne: Kinder sind ein Segen Gottes.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jürgen Koegel"
+   },
+   "form": "Familienbusiness",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Familienbusiness"
+   },
+   "status": "wartet"
+  },
   "Familienelend": {
    "erste": {
     "fraktion": "AfD",
@@ -15546,6 +16395,22 @@
    },
    "status": "ausgelassen"
   },
+  "Fasana": {
+   "beleg": "Mittelständische Unternehmen wie der Serviettenhersteller Fasana, der Smartphone-Reparaturdienstleister Einhaus und der über 100 Jahre alte Fahrradhersteller Prophete: Sie alle…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Fasana",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fasana"
+   },
+   "status": "wartet"
+  },
   "Faschistenpartei": {
    "erste": null,
    "protokoll": {
@@ -15556,6 +16421,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Faschistenpartei"
    },
    "status": "ausgelassen"
+  },
+  "Fearless": {
+   "beleg": "Der nächste Dritteleigner ist Fearless Democracy e.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Robin Jünger"
+   },
+   "form": "Fearless",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fearless"
+   },
+   "status": "wartet"
   },
   "Fehlzuordnung": {
    "erste": {
@@ -15593,6 +16474,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21106.pdf",
     "titel": "Protokoll der 106. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Felgenreiniger"
+   },
+   "status": "ausgelassen"
+  },
+  "Femizid-Reform": {
+   "beleg": "Die eine Überschrift lautete: „Warum Hubigs Femizid-Reform nichts ändern wird“, und die zweite Überschrift lautete: „Justizministerin Hubig ändert, was funktioniert, und lässt…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carsten Müller"
+   },
+   "form": "Femizid-Reform",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Femizid-Reform"
    },
    "status": "ausgelassen"
   },
@@ -16201,6 +17098,22 @@
    },
    "status": "ausgelassen"
   },
+  "Fluggastdatenverarbeitung": {
+   "beleg": "Verstehen Sie mich nicht falsch: Die Fluggastdatenverarbeitung, die Verwaltung von Bildungsdarlehen und das Reisemanagement von Bundesbeamten sind wichtige Aufgaben.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Fluggastdatenverarbeitung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fluggastdatenverarbeitung"
+   },
+   "status": "wartet"
+  },
   "Flughafenlöschfahrzeug": {
    "erste": {
     "fraktion": "Die Linke",
@@ -16412,6 +17325,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Forsthoffer%20%28Name%29"
    },
    "status": "ausgelassen"
+  },
+  "Fossilbuddy": {
+   "beleg": "Denn zwischen Sie und Ihre Fossilbuddys passt wirklich kein Blatt.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Tamara Mazzi"
+   },
+   "form": "Fossilbuddys",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fossilbuddy"
+   },
+   "status": "wartet"
   },
   "Fossilpolitik": {
    "erste": {
@@ -17022,6 +17951,22 @@
    },
    "status": "ausgelassen"
   },
+  "Förderwelt": {
+   "beleg": "Die neue einfache Förderwelt wird im Sommer starten.",
+   "erste": {
+    "name": "Verena Hubertz",
+    "rolle": "Bundesministerin für Wohnen, Stadtentwicklung und Bauwesen"
+   },
+   "form": "Förderwelt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/F%C3%B6rderwelt"
+   },
+   "status": "wartet"
+  },
   "Fünferbesetzung": {
    "beleg": "…durch das Oberlandesgericht stattfinden, das in einer Dreier- statt in der üblichen Fünferbesetzung tagen darf.",
    "erste": {
@@ -17051,6 +17996,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/F%C3%BCnfjahresl%C3%B6schfrist"
    },
    "status": "ausgelassen"
+  },
+  "Fünfmannbetrieb": {
+   "beleg": "…Azubi oft in den Lehrgängen der Bildungsstätte, an Maschinen und Anlagen, die sich ein Fünfmannbetrieb nicht leisten kann.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Fünfmannbetrieb",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/F%C3%BCnfmannbetrieb"
+   },
+   "status": "wartet"
   },
   "Für-Deutschland-Einstehen": {
    "erste": {
@@ -17233,6 +18194,22 @@
    },
    "status": "ausgelassen"
   },
+  "GAK-Informationsportal": {
+   "beleg": "Und dass zudem mit dem neuen GAK-Informationsportal mehr Transparenz darüber geschaffen wird, wohin die Bundesmittel fließen, ist richtig und überfällig.",
+   "erste": {
+    "fraktion": "fraktionslos",
+    "name": "Stefan Seidler"
+   },
+   "form": "GAK-Informationsportal",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/GAK-Informationsportal"
+   },
+   "status": "ausgelassen"
+  },
   "GAK-Portal": {
    "erste": {
     "fraktion": "SPD",
@@ -17244,6 +18221,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21093.pdf",
     "titel": "Protokoll der 93. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/GAK-Portal"
+   },
+   "status": "ausgelassen"
+  },
+  "GAK-Titel": {
+   "beleg": "Sie nehmen die gesamten 42 Millionen Euro aus dem investiven GAK-Titel – ausgerechnet aus dem wichtigsten Förderinstrument für Landwirtschaft und ländlichen Raum in diesem…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Julian Schmidt"
+   },
+   "form": "GAK-Titel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/GAK-Titel"
    },
    "status": "ausgelassen"
   },
@@ -17582,6 +18575,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Garlstorf"
+   },
+   "status": "wartet"
+  },
+  "Gartenbauwissenschaft": {
+   "beleg": "Die Gartenbauwissenschaften fördern wir ebenfalls.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Esther Dilcher"
+   },
+   "form": "Gartenbauwissenschaften",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gartenbauwissenschaft"
    },
    "status": "wartet"
   },
@@ -18136,6 +19145,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gekappte"
    },
    "status": "ausgelassen"
+  },
+  "Geldkarussell": {
+   "beleg": "Jahr für Jahr wird dieses Geldkarussell teurer.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Geldkarussell",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Geldkarussell"
+   },
+   "status": "wartet"
   },
   "Geldkrise": {
    "erste": {
@@ -19443,6 +20468,22 @@
    },
    "status": "ausgelassen"
   },
+  "Goldrandklimastandard": {
+   "beleg": "Hören Sie auf mit Heizungszwang und Goldrandklimastandards!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Ladzinski"
+   },
+   "form": "Goldrandklimastandards",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Goldrandklimastandard"
+   },
+   "status": "wartet"
+  },
   "Goldsatz": {
    "erste": {
     "fraktion": "AfD",
@@ -19638,6 +20679,22 @@
    },
    "status": "ausgelassen"
   },
+  "Grenzdrohne": {
+   "beleg": "Während uns Griechenland, Finnland, Italien, Polen und Österreich im Einsatz von Grenzdrohnen weit voraus sind, verliert sich die deutsche Bundesregierung in Erprobungen und…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "Grenzdrohnen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Grenzdrohne"
+   },
+   "status": "wartet"
+  },
   "Grenzkontrollanwendung": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -19738,6 +20795,22 @@
    },
    "status": "ausgelassen"
   },
+  "Großpumpe": {
+   "beleg": "…von Sonderfahrzeugen in Überschwemmungssituationen sowie für 15 leistungsfähige Großpumpen zur Bekämpfung von Wald- und Vegetationsbränden bereit.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Klaus-Peter Willsch"
+   },
+   "form": "Großpumpen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gro%C3%9Fpumpe"
+   },
+   "status": "wartet"
+  },
   "Großrechenzentrenprojekt": {
    "beleg": "Zum Vergleich: In den USA laufen derzeit 42 Großrechenzentrenprojekte, die entweder projektiert oder schon im Bau sind.",
    "erste": {
@@ -19827,6 +20900,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Grundlohngrenze"
    },
    "status": "ausgelassen"
+  },
+  "Grundrechtschauvinismus": {
+   "beleg": "Der Chauvinismus Deutschlands war schlimm, ein Grundrechtschauvinismus ist nicht besser, meine Damen und Herren.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Günter Krings"
+   },
+   "form": "Grundrechtschauvinismus",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Grundrechtschauvinismus"
+   },
+   "status": "wartet"
   },
   "Grundrechtsproblematik": {
    "erste": {
@@ -20216,6 +21305,23 @@
    },
    "status": "ausgelassen"
   },
+  "HERRN": {
+   "beleg": "In Psalm 127 schreibt der bekannte König Salomo: „Siehe, Kinder sind eine Gabe des HERRN, und Leibesfrucht ist ein Geschenk.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jürgen Koegel",
+    "zitat": true
+   },
+   "form": "HERRN",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/HERRN"
+   },
+   "status": "ausgelassen"
+  },
   "HFC-Kabelnetz": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -20485,6 +21591,22 @@
    },
    "status": "ausgelassen"
   },
+  "Handelsabwehr": {
+   "beleg": "Die gemeinsame deutsch-französische Erklärung zur Handelsabwehr ist richtig und muss jetzt konsequent weiterverfolgt werden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath"
+   },
+   "form": "Handelsabwehr",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Handelsabwehr"
+   },
+   "status": "wartet"
+  },
   "Handelstransport": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -20569,6 +21691,22 @@
    },
    "status": "ausgelassen"
   },
+  "Hansgrohe": {
+   "beleg": "Wir haben gestern Abend in Berlin 125 Jahre Hansgrohe gefeiert – ein wunderbarer Mittelständler, zu Hause im Schwarzwald in Baden-Württemberg, um die Ecke von meinem Wahlkreis…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sandra Detzer"
+   },
+   "form": "Hansgrohe",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hansgrohe"
+   },
+   "status": "wartet"
+  },
   "Hardwaresicherheit": {
    "erste": {
     "fraktion": "AfD",
@@ -20612,6 +21750,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hartz-IV-Protest"
    },
    "status": "ausgelassen"
+  },
+  "Haushaltausschusssitzung": {
+   "beleg": "Der Dialogtitel – ich habe es in der Haushaltausschusssitzung auch gesagt – entfällt nicht.",
+   "erste": {
+    "name": "Alois Rainer",
+    "rolle": "Bundesminister für Landwirtschaft, Ernährung und Heimat"
+   },
+   "form": "Haushaltausschusssitzung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Haushaltausschusssitzung"
+   },
+   "status": "wartet"
+  },
+  "Haushaltsberichterstatterkollegin": {
+   "beleg": "…meinem Kollegen Daniel Walter, für die vertrauensvolle Zusammenarbeit, ebenso den Haushaltsberichterstatterkolleginnen und -kollegen für die gemeinsamen Beratungen und dem Bundesrechnungshof für seinen Rat.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath"
+   },
+   "form": "Haushaltsberichterstatterkolleginnen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Haushaltsberichterstatterkollegin"
+   },
+   "status": "wartet"
   },
   "Haushaltsberichterstattern (Name)": {
    "erste": {
@@ -20870,6 +22040,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Heimatmodell"
    },
    "status": "ausgelassen"
+  },
+  "Heimatreport": {
+   "beleg": "Das zeigt auch der kürzlich vorgestellte Heimatreport des Landwirtschaftsministeriums.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Sascha Wagner"
+   },
+   "form": "Heimatreport",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Heimatreport"
+   },
+   "status": "wartet"
   },
   "Heimatstrom": {
    "erste": {
@@ -21273,6 +22459,22 @@
    },
    "status": "ausgelassen"
   },
+  "Hochglanzvermarktung": {
+   "beleg": "…Tankrabatt oder wenigstens eine menschenwürdige Rente da ist, dann schauen Sie auf die Hochglanzvermarktung der Schlechtleistung dieser Bundesregierung.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Robin Jünger"
+   },
+   "form": "Hochglanzvermarktung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hochglanzvermarktung"
+   },
+   "status": "wartet"
+  },
   "Hochschulkooperationsprogramm": {
    "erste": null,
    "protokoll": {
@@ -21413,6 +22615,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Honic"
+   },
+   "status": "wartet"
+  },
+  "Hopfenland": {
+   "beleg": "Wir fördern die Forschung von widerstandsfähigem Hopfen, damit die Hallertau Hopfenland bleibt und unsere Brauereien auch morgen bekommen, was sie brauchen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "David Mandrella"
+   },
+   "form": "Hopfenland",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hopfenland"
    },
    "status": "wartet"
   },
@@ -21778,6 +22996,38 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21108.pdf",
     "titel": "Protokoll der 108. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/H%C3%B6llenritt"
+   },
+   "status": "ausgelassen"
+  },
+  "Hütchenspielerniveau": {
+   "beleg": "Das ist Finanzpolitik auf Hütchenspielerniveau.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jürgen Koegel"
+   },
+   "form": "Hütchenspielerniveau",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/H%C3%BCtchenspielerniveau"
+   },
+   "status": "wartet"
+  },
+  "IBSA": {
+   "beleg": "Aber gerade aus europäischen Kooperationen – ich nenne beispielsweise das IBSA Biotech, also die Forschungskooperation im Bereich Biotechnologie – wollte die Regierung aussteigen,…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sandra Detzer"
+   },
+   "form": "IBSA",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/IBSA"
    },
    "status": "ausgelassen"
   },
@@ -22471,6 +23721,22 @@
    },
    "status": "ausgelassen"
   },
+  "Infrarottechnik": {
+   "beleg": "Dazu gehören Wärmebild- und Infrarottechnik, Bodensensoren an den Schleuserrouten, Aufklärungsdrohnen und KI-gestützte Videosysteme.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "Infrarottechnik",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Infrarottechnik"
+   },
+   "status": "wartet"
+  },
   "Infrastrukturaufwuchs": {
    "erste": {
     "fraktion": "SPD",
@@ -22593,6 +23859,22 @@
    },
    "status": "ausgelassen"
   },
+  "Inlandsposten": {
+   "beleg": "…einmal mehr Ihre Richtung eindeutig: Der Auslandsposten wächst um gut ein Fünftel, der Inlandsposten sinkt.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Dario Seifert"
+   },
+   "form": "Inlandsposten",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Inlandsposten"
+   },
+   "status": "wartet"
+  },
   "Innenbetrachtung": {
    "beleg": "Und nun zur Innenbetrachtung des Haushalts.",
    "erste": {
@@ -22606,6 +23888,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Innenbetrachtung"
+   },
+   "status": "wartet"
+  },
+  "Innenresort": {
+   "beleg": "Zum Innenresort.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "Innenresort",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Innenresort"
    },
    "status": "wartet"
   },
@@ -22725,6 +24023,22 @@
    },
    "status": "ausgelassen"
   },
+  "Insolvenzverschlepper": {
+   "beleg": "Es tritt offen zutage: Lars Klingbeil handelt wie ein Insolvenzverschlepper.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Leif-Erik Holm"
+   },
+   "form": "Insolvenzverschlepper",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Insolvenzverschlepper"
+   },
+   "status": "wartet"
+  },
   "Instagram-Feed": {
    "erste": {
     "fraktion": "Die Linke",
@@ -22835,6 +24149,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Internationalsozialist"
    },
    "status": "ausgelassen"
+  },
+  "Internatsschülerin": {
+   "beleg": "dass Sie mal überlegen: Wo könnte man denn solche Internatsschülerinnen aus Afghanistan unterrichten, ein neues Internat aufbauen?",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Internatsschülerinnen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Internatssch%C3%BClerin"
+   },
+   "status": "wartet"
   },
   "Internetscharlatan": {
    "erste": {
@@ -23235,6 +24565,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21104.pdf",
     "titel": "Protokoll der 104. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ismer"
+   },
+   "status": "ausgelassen"
+  },
+  "Italien-Albanien-Modell": {
+   "beleg": "Mit Blick auf das Modell in Großbritannien oder auch das Italien-Albanien-Modell müssen wir feststellen: Das waren Millionengräber – Millionen für Millionen, ohne einen empirisch…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lukas Benner"
+   },
+   "form": "Italien-Albanien-Modell",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Italien-Albanien-Modell"
    },
    "status": "ausgelassen"
   },
@@ -23752,6 +25098,22 @@
    },
    "status": "ausgelassen"
   },
+  "KI-Drohne": {
+   "beleg": "Die Vorteile dabei liegen klar auf der Hand: KI-Drohnen überwachen riesige Flächen kostengünstig und mit wenig Personal.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "KI-Drohnen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KI-Drohne"
+   },
+   "status": "ausgelassen"
+  },
   "KI-Durchleuchtung": {
    "beleg": "…Anomalien erfolgende Überprüfung durch ein sogenanntes Vergabescreening in der Mode von KI-Durchleuchtung wird weder dem Vergabeverfahren gerecht noch erleichtert es die Aufgabe des Kartellamtes.",
    "erste": {
@@ -23890,6 +25252,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21110.pdf",
     "titel": "Protokoll der 110. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KI-Lab"
+   },
+   "status": "ausgelassen"
+  },
+  "KI-Lieferkette": {
+   "beleg": "…wir unsere deutschen und europäischen Zulieferer und Bestandteile in der internationalen KI-Lieferkette stärken und schützen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath"
+   },
+   "form": "KI-Lieferkette",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KI-Lieferkette"
    },
    "status": "ausgelassen"
   },
@@ -24584,6 +25962,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kanzleramtserweiterungsbau": {
+   "beleg": "Es kommt so, wie es häufig von uns vorhergesagt wurde: Der Kanzleramtserweiterungsbau wird am Ende wahrscheinlich 1 Milliarde Euro kosten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Kanzleramtserweiterungsbau",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kanzleramtserweiterungsbau"
+   },
+   "status": "wartet"
+  },
   "Kanzleramtsfuchs": {
    "erste": {
     "fraktion": "AfD",
@@ -24783,6 +26177,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kartellparteienstaat": {
+   "beleg": "in unserem Kartellparteienstaat im Allgemeinen und bei Merz und Co und seiner schwarz-roten Bürgerabzockertruppe im Besonderen?",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Kartellparteienstaat",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kartellparteienstaat"
+   },
+   "status": "wartet"
+  },
   "Kassengerät": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -24882,6 +26292,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Katsman"
    },
    "status": "ausgelassen"
+  },
+  "Katzenschutzverordnung": {
+   "beleg": "Was den Tierheimen auch helfen würde, wären eine bundesweite Katzenschutzverordnung, klare Regeln für gesunde Tiere ohne Qualzuchtmerkmale und vieles mehr.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "Katzenschutzverordnung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Katzenschutzverordnung"
+   },
+   "status": "wartet"
   },
   "Kaufkraftlücke": {
    "erste": {
@@ -25126,6 +26552,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kiefer-OP": {
+   "beleg": "Ich freue mich heute sehr, nach meiner Kiefer-OP meine erste Rede halten zu können, das eine oder andere Wort geht noch nicht ganz so flüssig über die Lippen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ulrich von Zons"
+   },
+   "form": "Kiefer-OP",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kiefer-OP"
+   },
+   "status": "ausgelassen"
+  },
   "Kiezladen": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -25238,6 +26680,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kinderwunschrealisierung": {
+   "beleg": "…wir 4,4 Millionen Euro für Informationskampagnen zu ungewollter Kinderlosigkeit, zur Kinderwunschrealisierung und zur Gewinnung von Pflegeeltern vorgesehen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Melanie Bernstein"
+   },
+   "form": "Kinderwunschrealisierung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kinderwunschrealisierung"
+   },
+   "status": "wartet"
+  },
   "Kippa (Name)": {
    "erste": {
     "fraktion": "AfD",
@@ -25262,6 +26720,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kircheng%C3%A4nger"
    },
    "status": "ausgelassen"
+  },
+  "Kirwa": {
+   "beleg": "Das Wirtshaus, die Kirwa, der Musikverein: Das ist Gemeinschaft.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "David Mandrella"
+   },
+   "form": "Kirwa",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kirwa"
+   },
+   "status": "wartet"
   },
   "Kirwaverein": {
    "erste": {
@@ -25464,6 +26938,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klassenassistenz"
+   },
+   "status": "wartet"
+  },
+  "Klassenkasper": {
+   "beleg": "Wir wollen nicht den Klassenkasper belohnen, der am Ende die Lehrerin beschimpft, sondern wir wollen den Schüler und die Schülerin belohnen, die sich an Regeln halten.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sepp Müller"
+   },
+   "form": "Klassenkasper",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klassenkasper"
    },
    "status": "wartet"
   },
@@ -25702,6 +27192,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klimafinanzierungszusage"
    },
    "status": "ausgelassen"
+  },
+  "Klimafolgenpolitik": {
+   "beleg": "…das wichtige Thema Elementarschadenversicherung in Verknüpfung mit Klimaschutz und Klimafolgenpolitik.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carsten Müller"
+   },
+   "form": "Klimafolgenpolitik",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klimafolgenpolitik"
+   },
+   "status": "wartet"
   },
   "Klimaformel": {
    "erste": {
@@ -25956,6 +27462,22 @@
    },
    "status": "ausgelassen"
   },
+  "Klimaseele": {
+   "beleg": "Frei nach meiner Wenigkeit: Sobald die CO2-Abgabe im Steuersäckel versinkt, die Klimaseele in den Himmel springt.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Volker Scheurell"
+   },
+   "form": "Klimaseele",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klimaseele"
+   },
+   "status": "wartet"
+  },
   "Klimatitel": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -26183,6 +27705,22 @@
    },
    "status": "ausgelassen"
   },
+  "Koalitionshaushälterin": {
+   "beleg": "…danke an alle, die sich mit mir erfolgreich dafür eingesetzt haben, besonders an die Koalitionshaushälterinnen Melanie Bernstein und Svenja Stadler: Ihr seid in Nordfriesland immer herzlich…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Truels Reichardt"
+   },
+   "form": "Koalitionshaushälterinnen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Koalitionshaush%C3%A4lterin"
+   },
+   "status": "wartet"
+  },
   "Kobaltmenge": {
    "erste": {
     "fraktion": "AfD",
@@ -26397,6 +27935,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Komplettneubau"
+   },
+   "status": "wartet"
+  },
+  "Konfrontationstherapie": {
+   "beleg": "Das, was hilft, ist eine Konfrontationstherapie mit der Realität und mit normalen Menschen.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "Konfrontationstherapie",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Konfrontationstherapie"
    },
    "status": "wartet"
   },
@@ -27084,6 +28638,22 @@
    },
    "status": "ausgelassen"
   },
+  "Krisenpreis": {
+   "beleg": "Seit März zahlen die Menschen an der Zapfsäule Krisenpreise.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Tamara Mazzi"
+   },
+   "form": "Krisenpreise",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Krisenpreis"
+   },
+   "status": "wartet"
+  },
   "Kritische Infrastruktur": {
    "beleg": "Spionage, Sabotage, Cyberangriffe auf Unternehmen, Verwaltungen und kritische Infrastruktur sowie staatlich gesteuerte Desinformation sind Alltag.",
    "erste": {
@@ -27389,6 +28959,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kunstland": {
+   "beleg": "Mit insgesamt 6,55 Millionen Euro über drei Jahre fördern wir das Projekt „Kunstland“ und den Bundesverband Freie Darstellende Künste.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Melanie Bernstein"
+   },
+   "form": "Kunstland",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kunstland"
+   },
+   "status": "wartet"
+  },
   "Kunstseele": {
    "erste": {
     "fraktion": "AfD",
@@ -27486,6 +29072,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kurzfristziel"
    },
    "status": "ausgelassen"
+  },
+  "Kussgeräusch": {
+   "beleg": "Sie will demnächst das sogenannte Catcalling unter Strafe stellen, also Pfiffe, Kussgeräusche, Rufe, Kommentare zum Aussehen sowie Blicke oder Gesten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Kussgeräusche",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kussger%C3%A4usch"
+   },
+   "status": "wartet"
   },
   "KÖTTER": {
    "erste": {
@@ -27684,6 +29286,22 @@
    },
    "status": "wartet"
   },
+  "Küstenkommunist": {
+   "beleg": "…eine Ministerin verantwortet, die aus dem politischen Umfeld des konservativ lackierten Küstenkommunisten Günther stammt, ist nicht verwunderlich.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Reichardt"
+   },
+   "form": "Küstenkommunisten",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/K%C3%BCstenkommunist"
+   },
+   "status": "wartet"
+  },
   "Kılıç": {
    "erste": {
     "name": "Natalie Pawlik",
@@ -27844,6 +29462,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21102.pdf",
     "titel": "Protokoll der 102. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/LSBTIQ-Struktur"
+   },
+   "status": "ausgelassen"
+  },
+  "LSBTQ-Ideologie": {
+   "beleg": "Flankiert wird sie durch LSBTQ-Ideologie, Frühsexualisierung und die Förderung obskurer sogenannter sexueller Identitäten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Reichardt"
+   },
+   "form": "LSBTQ-Ideologie",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/LSBTQ-Ideologie"
    },
    "status": "ausgelassen"
   },
@@ -28409,6 +30043,22 @@
    },
    "status": "ausgelassen"
   },
+  "Leitnarrativ": {
+   "beleg": "Deswegen lautet das neue handelspolitische Leitnarrativ: Sicherheit durch Handel, Sicherheit für uns selbst.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath"
+   },
+   "form": "Leitnarrativ",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Leitnarrativ"
+   },
+   "status": "wartet"
+  },
   "Leitungsgas": {
    "erste": {
     "fraktion": "AfD",
@@ -28732,6 +30382,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Linken-Terrorpate"
    },
    "status": "ausgelassen"
+  },
+  "Linkenchefin": {
+   "beleg": "Und wenn die Berliner Linkenchefin physische Angst vor ihrem eigenen Parteiumfeld hat, dann zeigt uns auch das, wie ernst die Situation inzwischen ist.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Günter Krings"
+   },
+   "form": "Linkenchefin",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Linkenchefin"
+   },
+   "status": "wartet"
   },
   "Linksextremismusvorwurf": {
    "erste": {
@@ -30092,6 +31758,22 @@
    },
    "status": "ausgelassen"
   },
+  "Mega-Deal": {
+   "beleg": "Mega-Deal!",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nadine Heselhaus"
+   },
+   "form": "Mega-Deal",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mega-Deal"
+   },
+   "status": "ausgelassen"
+  },
   "Mehrbemühung": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -30119,6 +31801,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Meinungsfreiheitsverfolgung"
    },
    "status": "ausgelassen"
+  },
+  "Meinungswächter": {
+   "beleg": "Folglich brauchen wir keinen Staat als Meinungswächter.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Mirco Hanker"
+   },
+   "form": "Meinungswächter",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Meinungsw%C3%A4chter"
+   },
+   "status": "wartet"
   },
   "Meisterprüfungsstück": {
    "erste": {
@@ -30458,6 +32156,22 @@
    },
    "status": "ausgelassen"
   },
+  "Messermännerangriff": {
+   "beleg": "…und das trotz täglich durchschnittlich zwei Gruppenvergewaltigungen, Zehntausenden von Messermännerangriffen, Messerstechereien und Messermetzeleien in den letzten Jahren, Hunderten von Ermordeten,…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Messermännerangriffen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Messerm%C3%A4nnerangriff"
+   },
+   "status": "wartet"
+  },
   "Meta-Evaluierung": {
    "erste": null,
    "protokoll": {
@@ -30494,6 +32208,19 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21097.pdf",
     "titel": "Protokoll der 97. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mhh"
+   },
+   "status": "ausgelassen"
+  },
+  "Michale (Name)": {
+   "beleg": "Michale Arndt, weiterer Abgeordneter und der Fraktion Die Linke Garantiefonds Hochschule erhalten – Bildungsintegration dauerhaft sichern Drucksachen 21/8393, 21/9192 Der…",
+   "erste": null,
+   "form": "Michale (Name)",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Michale%20%28Name%29"
    },
    "status": "ausgelassen"
   },
@@ -30753,6 +32480,22 @@
    },
    "status": "ausgelassen"
   },
+  "Migrantler": {
+   "beleg": "Sämtliche Straftaten werden übrigens weit überrepräsentativ begangen durch Migrantler jeglichen Status.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Migrantler",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Migrantler"
+   },
+   "status": "wartet"
+  },
   "Migrationsamt": {
    "erste": {
     "fraktion": "AfD",
@@ -30794,6 +32537,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Migrationsbilanz"
    },
    "status": "ausgelassen"
+  },
+  "Migrationsgewalt": {
+   "beleg": "Die Migrationsgewalt in unserem Land nimmt immer erschreckendere Ausmaße an.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Hess"
+   },
+   "form": "Migrationsgewalt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Migrationsgewalt"
+   },
+   "status": "wartet"
   },
   "Migrationskapitel": {
    "erste": {
@@ -31115,6 +32874,22 @@
    },
    "status": "ausgelassen"
   },
+  "Millionenmärchen": {
+   "beleg": "Millionenmärchen, um öffentlich Stimmung zu machen!",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Klaus-Peter Willsch"
+   },
+   "form": "Millionenmärchen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Millionenm%C3%A4rchen"
+   },
+   "status": "wartet"
+  },
   "Minderungsregelung": {
    "erste": null,
    "protokoll": {
@@ -31427,6 +33202,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mitte-Rechts-Lager"
    },
    "status": "ausgelassen"
+  },
+  "Mittelstandstransformationsfonds": {
+   "beleg": "Wir haben mit dem Vorschlag für die Schaffung eines Mittelstandstransformationsfonds einen ganz konkreten Vorschlag auf den Tisch gelegt, wie die Transformation im Mittelstand…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Katrin Uhlig"
+   },
+   "form": "Mittelstandstransformationsfonds",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mittelstandstransformationsfonds"
+   },
+   "status": "wartet"
   },
   "Mittelstandsumfrage": {
    "erste": {
@@ -32026,6 +33817,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Myroniwna"
    },
    "status": "ausgelassen"
+  },
+  "Mädcheninternat": {
+   "beleg": "Kennen Sie eigentlich die „School of Leadership, Afghanistan“, das einzige Mädcheninternat für afghanische Schülerinnen weltweit?",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Mädcheninternat",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/M%C3%A4dcheninternat"
+   },
+   "status": "wartet"
   },
   "Märchensteuer": {
    "erste": {
@@ -32726,6 +34533,22 @@
    },
    "status": "wartet"
   },
+  "Namensvettergesellschaft": {
+   "beleg": "In dieser Zeit wuchs die Günstlingsversorgung für die Namensvettergesellschaft auf stolze 70 Millionen Euro an.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Robin Jünger"
+   },
+   "form": "Namensvettergesellschaft",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Namensvettergesellschaft"
+   },
+   "status": "wartet"
+  },
   "Nanonesien": {
    "beleg": "Deutschland stand also neben Mikronesien und Nanonesien.",
    "erste": {
@@ -32769,6 +34592,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Nartowa%20%28Name%29"
    },
    "status": "ausgelassen"
+  },
+  "Nassauskiesung": {
+   "beleg": "Für Jurastudenten sind Entscheidungen wie zur – Zitat – „Nassauskiesung“ oder zum – Zitat – „Reiten im Walde“ elementar.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Rainer Galla"
+   },
+   "form": "Nassauskiesung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Nassauskiesung"
+   },
+   "status": "wartet"
   },
   "Nationalmasochismus": {
    "erste": {
@@ -32939,6 +34778,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Neologismus"
    },
    "status": "ausgelassen"
+  },
+  "Neonazimarsch": {
+   "beleg": "Und dann ist er mutmaßlich selbst bei einem Neonazimarsch mitgelaufen.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Julia Schneider"
+   },
+   "form": "Neonazimarsch",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Neonazimarsch"
+   },
+   "status": "wartet"
   },
   "Neonazinetzwerk": {
    "erste": {
@@ -34253,6 +36108,38 @@
    },
    "status": "ausgelassen"
   },
+  "Onlineweiterbildungsangebot": {
+   "beleg": "Daher begrüße ich, dass wir von 2027 bis 2029 ein neues Onlineweiterbildungsangebot des Universitätsklinikums Ulm mit 2,5 Millionen Euro fördern werden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Onlineweiterbildungsangebot",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Onlineweiterbildungsangebot"
+   },
+   "status": "ausgelassen"
+  },
+  "Onlineweiterbildungsprojekt": {
+   "beleg": "Ganz konkret zum Beispiel mit der Förderung eines Onlineweiterbildungsprojektes des Uniklinikums Ulm mit 2,5 Millionen Euro über drei Jahre.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Melanie Bernstein"
+   },
+   "form": "Onlineweiterbildungsprojektes",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Onlineweiterbildungsprojekt"
+   },
+   "status": "wartet"
+  },
   "OpenAI-Mitarbeiter": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -34792,6 +36679,22 @@
    },
    "status": "ausgelassen"
   },
+  "PR-Katastrophe": {
+   "beleg": "Die letzten öffentlichen Treffen waren eine reine PR-Katastrophe.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "PR-Katastrophe",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/PR-Katastrophe"
+   },
+   "status": "ausgelassen"
+  },
   "PR-Minister": {
    "erste": {
     "fraktion": "Die Linke",
@@ -35194,6 +37097,22 @@
    },
    "status": "ausgelassen"
   },
+  "Panzerkonzern": {
+   "beleg": "Wenn der Staat also bei einem Panzerkonzern oder in andere Rüstungsschmieden einsteigt, dann ist das Wirtschaftspolitik.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Janine Wissler"
+   },
+   "form": "Panzerkonzern",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Panzerkonzern"
+   },
+   "status": "wartet"
+  },
   "Papierbon": {
    "erste": {
     "name": "Michael Schrodi",
@@ -35336,6 +37255,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Parteiendialog"
    },
    "status": "ausgelassen"
+  },
+  "Parteiumfeld": {
+   "beleg": "Und wenn die Berliner Linkenchefin physische Angst vor ihrem eigenen Parteiumfeld hat, dann zeigt uns auch das, wie ernst die Situation inzwischen ist.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Günter Krings"
+   },
+   "form": "Parteiumfeld",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Parteiumfeld"
+   },
+   "status": "wartet"
   },
   "Parteiverbotsforderung": {
    "erste": null,
@@ -35571,6 +37506,22 @@
    },
    "status": "ausgelassen"
   },
+  "Perlenkettchen": {
+   "beleg": "…Dienstag bei der Vorstellung des Bundeslageberichts zu Gewalt gegen Frauen bestürzt ans Perlenkettchen gefasst hat, kann sich auf was gefasst machen; denn so gravierend, wie dieser Haushalt…",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Kathrin Gebel"
+   },
+   "form": "Perlenkettchen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Perlenkettchen"
+   },
+   "status": "wartet"
+  },
   "Personaldatenschutz": {
    "erste": null,
    "protokoll": {
@@ -35662,6 +37613,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21107.pdf",
     "titel": "Protokoll der 107. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Perspektivschule"
+   },
+   "status": "ausgelassen"
+  },
+  "Perversitätenstadel": {
+   "beleg": "Die Menschen in Deutschland wollen Ihren frauenfeindlichen, jugendgefährdenden Perversitätenstadel",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Reichardt"
+   },
+   "form": "Perversitätenstadel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Perversit%C3%A4tenstadel"
    },
    "status": "ausgelassen"
   },
@@ -35828,6 +37795,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pflegestrukturreformkommission"
    },
    "status": "ausgelassen"
+  },
+  "Pflichtzuschuss": {
+   "beleg": "Und die Menschen vor Ort, die sich mit Spenden und ein paar kommunalen Pflichtzuschüssen über Wasser halten, müssen unsere Laune am Ende ausbaden.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "Pflichtzuschüssen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pflichtzuschuss"
+   },
+   "status": "wartet"
   },
   "Phantomwohnung": {
    "beleg": "und in einer Phantomwohnung, meine Damen und Herren, lässt es sich auch nicht wohnen.",
@@ -36050,6 +38033,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Planwirtschaftsromantiker"
    },
    "status": "ausgelassen"
+  },
+  "Plattenbaunostalgie": {
+   "beleg": "Für sozialistische Plattenbaunostalgie, natürlich auf Pump.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Olaf Hilmer"
+   },
+   "form": "Plattenbaunostalgie",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Plattenbaunostalgie"
+   },
+   "status": "wartet"
+  },
+  "Plattfischerei": {
+   "beleg": "Wir als AfD-Fraktion wollen eine Zukunftsperspektive haben für die Krabben- und Plattfischerei und keine weiteren Verschrottungsanreize.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Dario Seifert"
+   },
+   "form": "Plattfischerei",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Plattfischerei"
+   },
+   "status": "wartet"
   },
   "Pleitetsunami": {
    "beleg": "Der Pleitetsunami fegt alle 19 Minuten eine deutsche Firma weg.",
@@ -36299,6 +38314,22 @@
    },
    "status": "ausgelassen"
   },
+  "Polizeiliegenschaft": {
+   "beleg": "…statt 1 000 neue Bundespolizisten, 100 Millionen Euro zusätzlich für die Sanierung von Polizeiliegenschaften und 40 Millionen Euro für moderne Drohnen und Grenzschutztechnik.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Sascha Lensing"
+   },
+   "form": "Polizeiliegenschaften",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Polizeiliegenschaft"
+   },
+   "status": "wartet"
+  },
   "Polizeisonderermittlungsgruppe": {
    "erste": {
     "fraktion": "AfD",
@@ -36380,6 +38411,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21092.pdf",
     "titel": "Protokoll der 92. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Poschardt"
+   },
+   "status": "wartet"
+  },
+  "Postblock": {
+   "beleg": "Hinzu kommt demnächst der Postblock Nord für 700 Millionen Euro.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Postblock",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Postblock"
    },
    "status": "wartet"
   },
@@ -36957,6 +39004,22 @@
    },
    "status": "ausgelassen"
   },
+  "Präsidentenschloss": {
+   "beleg": "Allein die Sanierung des Präsidentenschlosses Bellevue soll alles in allem fast 1 Milliarde Euro kosten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Olaf Hilmer"
+   },
+   "form": "Präsidentenschlosses",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pr%C3%A4sidentenschloss"
+   },
+   "status": "wartet"
+  },
   "Präsidentschaftsstichwahl": {
    "erste": null,
    "protokoll": {
@@ -37062,6 +39125,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pseudobegrifflichkeit"
    },
    "status": "ausgelassen"
+  },
+  "Pseudokonservative": {
+   "beleg": "…noch etwas Persönliches, meine lieben Feministen, sowohl von links als auch von den Pseudokonservativen: Sie haben mich hier im Bundestag über Jahre beschimpft und bepöbelt und mich mit…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Reichardt"
+   },
+   "form": "Pseudokonservativen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pseudokonservative"
+   },
+   "status": "wartet"
   },
   "Pseudoneutralität": {
    "beleg": "…liegt bei der AfD ein Missverständnis vor, oder die AfD versucht, sich hier hinter einer Pseudoneutralität des Versicherungsprinzips zu verstecken.",
@@ -37188,6 +39267,22 @@
    },
    "status": "ausgelassen"
   },
+  "Putenurteil": {
+   "beleg": "Auch das nationale Putenurteil ist noch nicht so lange her.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Ina Latendorf"
+   },
+   "form": "Putenurteil",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Putenurteil"
+   },
+   "status": "wartet"
+  },
   "Putin-Patriotismus": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -37309,6 +39404,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Qualit%C3%A4ts-Monitoring"
    },
    "status": "ausgelassen"
+  },
+  "Qualitätsentwicklungsgesetzgebung": {
+   "beleg": "…der Gamechanger vielleicht mit 1 Milliarde Euro – und jetzt sogar die Startchancen- und Qualitätsentwicklungsgesetzgebung mit 1,5 Milliarden Euro.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christian Zaum"
+   },
+   "form": "Qualitätsentwicklungsgesetzgebung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Qualit%C3%A4tsentwicklungsgesetzgebung"
+   },
+   "status": "wartet"
   },
   "Qualitätsentwicklungsmaßnahme": {
    "erste": {
@@ -38056,6 +40167,22 @@
    },
    "status": "ausgelassen"
   },
+  "Reform-Triple": {
+   "beleg": "Wir schaffen das Reform-Triple: Verfassungsschutz, Bundespolizei, Cyberabwehr.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Reform-Triple",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Reform-Triple"
+   },
+   "status": "ausgelassen"
+  },
   "Reformsimulation": {
    "erste": {
     "fraktion": "AfD",
@@ -38646,6 +40773,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Remigrationsgrund"
    },
    "status": "ausgelassen"
+  },
+  "Remigrationsmaßnahme": {
+   "beleg": "Und leiten Sie endlich Remigrationsmaßnahmen ein.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Birgit Bessin"
+   },
+   "form": "Remigrationsmaßnahmen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Remigrationsma%C3%9Fnahme"
+   },
+   "status": "wartet"
   },
   "Remigrationsterror": {
    "erste": {
@@ -39388,6 +41531,22 @@
    },
    "status": "ausgelassen"
   },
+  "Rohstoffzusammenarbeit": {
+   "beleg": "…strategische Grundregel verfolgen: Zuerst große Fortschritte mit großen Partnern in der Rohstoffzusammenarbeit und dann in der Breite diversifizieren mit vielen zusätzlichen kleineren Partnern.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carl-Philipp Sassenrath"
+   },
+   "form": "Rohstoffzusammenarbeit",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rohstoffzusammenarbeit"
+   },
+   "status": "wartet"
+  },
   "Roll-ups": {
    "erste": {
     "fraktion": "SPD",
@@ -39526,6 +41685,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rotz%20%28Name%29"
+   },
+   "status": "ausgelassen"
+  },
+  "Ruanda-Plan": {
+   "beleg": "Denn wir wissen: Ihr Ruanda-Plan funktioniert nicht.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Clara Bünger"
+   },
+   "form": "Ruanda-Plan",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ruanda-Plan"
    },
    "status": "ausgelassen"
   },
@@ -39994,6 +42169,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/SPD-Dienstherrin"
+   },
+   "status": "ausgelassen"
+  },
+  "SPD-Quotenfrau": {
+   "beleg": "…und zum anderen unter einer Ministerin, zu der manchem sofort der Begriff SPD-Quotenfrau einfällt.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "SPD-Quotenfrau",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/SPD-Quotenfrau"
    },
    "status": "ausgelassen"
   },
@@ -40488,6 +42679,22 @@
    },
    "status": "ausgelassen"
   },
+  "Schattenfront": {
+   "beleg": "…Russlands Angriffskrieg gegen die Ukraine – all diese Bedrohungen bilden eine Schattenfront.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Schattenfront",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schattenfront"
+   },
+   "status": "ausgelassen"
+  },
   "Schattengeld": {
    "erste": {
     "fraktion": "AfD",
@@ -40501,6 +42708,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schattengeld"
    },
    "status": "ausgelassen"
+  },
+  "Schattengrün": {
+   "beleg": "Deshalb brauchen wir mehr Geld für klimafeste Gebäude, für Schattengrün in der Stadt.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sylvia Rietenberg"
+   },
+   "form": "Schattengrün",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schattengr%C3%BCn"
+   },
+   "status": "wartet"
   },
   "Schattenplatz": {
    "erste": {
@@ -40786,6 +43009,22 @@
    },
    "status": "ausgelassen"
   },
+  "Schlachtschweinenotierung": {
+   "beleg": "Hohe Futter- und Energiekosten, eine sinkende Nachfrage aus China und Schlachtschweinenotierungen, die von 1,60 Euro je Kilogramm im vergangenen Jahr auf 1,32 Euro je Kilogramm in diesem…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Esther Dilcher"
+   },
+   "form": "Schlachtschweinenotierungen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schlachtschweinenotierung"
+   },
+   "status": "wartet"
+  },
   "Schleusenlösung": {
    "erste": {
     "fraktion": "AfD",
@@ -41058,6 +43297,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schuldenfaktum"
    },
    "status": "ausgelassen"
+  },
+  "Schuldenfeuer": {
+   "beleg": "Aber im Gegensatz zur AfD schütten diese sogar noch Öl ins Schuldenfeuer.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Olaf Hilmer"
+   },
+   "form": "Schuldenfeuer",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schuldenfeuer"
+   },
+   "status": "wartet"
   },
   "Schuldenirrsinn": {
    "erste": {
@@ -41456,6 +43711,38 @@
    },
    "status": "ausgelassen"
   },
+  "Schöffinnenamt": {
+   "beleg": "Wir alle können nur denjenigen, die das Schöffinnenamt übernehmen, die sich da reinhängen, dankbar sein.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Julia Schneider"
+   },
+   "form": "Schöffinnenamt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sch%C3%B6ffinnenamt"
+   },
+   "status": "ausgelassen"
+  },
+  "Schöffinnenwesen": {
+   "beleg": "Das Schöffinnenwesen ist wichtig.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Julia Schneider"
+   },
+   "form": "Schöffinnenwesen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sch%C3%B6ffinnenwesen"
+   },
+   "status": "wartet"
+  },
   "Schülerangebot": {
    "erste": null,
    "protokoll": {
@@ -41592,6 +43879,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Seelsorge-Ausbildung"
    },
    "status": "ausgelassen"
+  },
+  "Sekterzeugung": {
+   "beleg": "Die Sekterzeugung ist für viele dieser Betriebe ein wichtiges wirtschaftliches Standbein.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Isabel Mackensen-Geis"
+   },
+   "form": "Sekterzeugung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sekterzeugung"
+   },
+   "status": "wartet"
   },
   "Sekthersteller": {
    "beleg": "– um Rotkäppchen und den anderen Sektherstellern einen Gefallen zu tun, dafür entschieden haben, gar nichts zu tun.",
@@ -41825,6 +44128,22 @@
    },
    "status": "ausgelassen"
   },
+  "Seniorenbegegnungszentrum": {
+   "beleg": "Von der Kita bis zum Seniorenbegegnungszentrum schafft die Städtebauförderung Lebensqualität für jede Generation.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Hendrik Bollmann"
+   },
+   "form": "Seniorenbegegnungszentrum",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Seniorenbegegnungszentrum"
+   },
+   "status": "wartet"
+  },
   "Sensory": {
    "beleg": "Wir brauchen mehr Prävention, bessere Krisenversorgung, Rückzugsräume und Sensory Rooms.",
    "erste": {
@@ -41942,6 +44261,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Serviertablett"
    },
    "status": "ausgelassen"
+  },
+  "Serviettenhersteller": {
+   "beleg": "Mittelständische Unternehmen wie der Serviettenhersteller Fasana, der Smartphone-Reparaturdienstleister Einhaus und der über 100 Jahre alte Fahrradhersteller Prophete: Sie alle…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Serviettenhersteller",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Serviettenhersteller"
+   },
+   "status": "wartet"
   },
   "Share-Deal-Konstruktion": {
    "erste": {
@@ -42309,6 +44644,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21105.pdf",
     "titel": "Protokoll der 105. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Skrupellosere"
+   },
+   "status": "ausgelassen"
+  },
+  "Smartphone-Reparaturdienstleister": {
+   "beleg": "Mittelständische Unternehmen wie der Serviettenhersteller Fasana, der Smartphone-Reparaturdienstleister Einhaus und der über 100 Jahre alte Fahrradhersteller Prophete: Sie alle wurden Opfer…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Smartphone-Reparaturdienstleister",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Smartphone-Reparaturdienstleister"
    },
    "status": "ausgelassen"
   },
@@ -42972,6 +45323,22 @@
    },
    "status": "ausgelassen"
   },
+  "Spaßvögel-Fraktion": {
+   "beleg": "Und dann gibt es noch die Spaßvögel-Fraktion, die Mietendeckel und Enteignung fordern.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Otto Strauß"
+   },
+   "form": "Spaßvögel-Fraktion",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Spa%C3%9Fv%C3%B6gel-Fraktion"
+   },
+   "status": "ausgelassen"
+  },
   "Spectrum-Mission": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -43214,6 +45581,22 @@
    },
    "status": "ausgelassen"
   },
+  "Sport-Streaminganbieter": {
+   "beleg": "Wie wertvoll seine Arbeit ist, zeigt aktuell die erfolgreiche Verbandsklage gegen einen Sport-Streaminganbieter.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nadine Heselhaus"
+   },
+   "form": "Sport-Streaminganbieter",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sport-Streaminganbieter"
+   },
+   "status": "ausgelassen"
+  },
   "Sportaustragung": {
    "beleg": "Wir Grüne wollen keinen Wettbewerb um Sportaustragungen, wenn dafür in die Schattenwelt von Korruption und Diktaturdeals eingetreten werden muss.",
    "erste": {
@@ -43412,6 +45795,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21102.pdf",
     "titel": "Protokoll der 102. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/StGB-Praxiskommentar"
+   },
+   "status": "ausgelassen"
+  },
+  "Staats-PR": {
+   "beleg": "…ehrliche Aufklärung und durch Jugendschutz, nicht durch Strafsteuern und wirkungslose Staats-PR.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Peter Felser"
+   },
+   "form": "Staats-PR",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Staats-PR"
    },
    "status": "ausgelassen"
   },
@@ -43747,6 +46146,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stasifantasie"
    },
    "status": "ausgelassen"
+  },
+  "Stasigesetz": {
+   "beleg": "Dieses neue Stasigesetz ist eine Schande für Deutschland!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Knuth Meyer-Soltau"
+   },
+   "form": "Stasigesetz",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stasigesetz"
+   },
+   "status": "ausgelassen"
+  },
+  "Stasimuseum": {
+   "beleg": "Waren Sie schon dort im Stasimuseum?",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Knuth Meyer-Soltau"
+   },
+   "form": "Stasimuseum",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stasimuseum"
+   },
+   "status": "wartet"
   },
   "Stasiseilschaft": {
    "erste": {
@@ -44203,6 +46634,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Streitkr%C3%A4ftepapier"
    },
    "status": "ausgelassen"
+  },
+  "Streuobstkulturlandschaft": {
+   "beleg": "…nur die Nutzung von Streuobst gefährdet wird, sondern gleich die Pflege unserer gesamten Streuobstkulturlandschaft.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Peter Felser"
+   },
+   "form": "Streuobstkulturlandschaft",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Streuobstkulturlandschaft"
+   },
+   "status": "wartet"
   },
   "Strom-Versorgungssicherheits-und-Kapazitätengesetz": {
    "erste": {
@@ -45043,6 +47490,22 @@
    },
    "status": "ausgelassen"
   },
+  "Tarifbeschäftigtenstelle": {
+   "beleg": "…BSI erhöht sich die Zahl der Beamtenplanstellen um nicht einmal 100 Beamte, die der Tarifbeschäftigtenstellen überhaupt nicht.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Tarifbeschäftigtenstellen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tarifbesch%C3%A4ftigtenstelle"
+   },
+   "status": "wartet"
+  },
   "Tarifindexierung": {
    "erste": {
     "fraktion": "AfD",
@@ -45761,6 +48224,22 @@
    },
    "status": "ausgelassen"
   },
+  "Tierartenwechsel": {
+   "beleg": "…Sitzungswoche des Bundestages das Baugesetzbuch geändert wird, sodass den Betrieben der Tierartenwechsel erleichtert wird.",
+   "erste": {
+    "name": "Alois Rainer",
+    "rolle": "Bundesminister für Landwirtschaft, Ernährung und Heimat"
+   },
+   "form": "Tierartenwechsel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tierartenwechsel"
+   },
+   "status": "wartet"
+  },
   "Tierrettung": {
    "erste": {
     "name": "Martina Englhardt-Kopf",
@@ -45827,6 +48306,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tiervorkommen"
    },
    "status": "ausgelassen"
+  },
+  "Tierwohlqualität": {
+   "beleg": "Auch beim Fleisch wird lieber billige Massenzucht aus Polen statt deutsche Tierwohlqualität gekauft.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Bernd Schuhmann"
+   },
+   "form": "Tierwohlqualität",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tierwohlqualit%C3%A4t"
+   },
+   "status": "wartet"
   },
   "Tierwohlvertrag": {
    "erste": null,
@@ -45934,6 +48429,22 @@
    },
    "status": "ausgelassen"
   },
+  "Titelgruppierung": {
+   "beleg": "Sie haben Titelgruppierungen verändert und für mehr Klarheit gesorgt.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Daniel Walter"
+   },
+   "form": "Titelgruppierungen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Titelgruppierung"
+   },
+   "status": "wartet"
+  },
   "Titelrücknahme": {
    "erste": null,
    "protokoll": {
@@ -46003,6 +48514,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Topidee"
+   },
+   "status": "wartet"
+  },
+  "Topklassenraum": {
+   "beleg": "dann hätten wir Topklassenräume, dann hätten wir Bedingungen, unter denen man auch arbeiten kann.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christian Zaum"
+   },
+   "form": "Topklassenräume",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Topklassenraum"
    },
    "status": "wartet"
   },
@@ -46613,6 +49140,22 @@
    },
    "status": "ausgelassen"
   },
+  "Tötungsmotiv": {
+   "beleg": "…Klarstellung beim Mordmerkmal der niedrigen Beweggründe, wodurch geschlechtsspezifische Tötungsmotive ausdrücklich erfasst werden.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Dietmar Bartsch"
+   },
+   "form": "Tötungsmotive",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/T%C3%B6tungsmotiv"
+   },
+   "status": "wartet"
+  },
   "Türkei-EU-Flüchtlingsabkommen": {
    "erste": {
     "fraktion": "AfD",
@@ -47199,6 +49742,22 @@
    },
    "status": "ausgelassen"
   },
+  "Umlagetopf": {
+   "beleg": "…der Geburt des Kindes, bezahlt über die Umlage U2, also durch Unternehmen, die in einen Umlagetopf einzahlen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Felix Döring"
+   },
+   "form": "Umlagetopf",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Umlagetopf"
+   },
+   "status": "wartet"
+  },
   "Umleiter": {
    "erste": {
     "fraktion": "AfD",
@@ -47757,6 +50316,22 @@
    },
    "status": "ausgelassen"
   },
+  "Unternehmensgründungsbooster": {
+   "beleg": "Wir kommen in den Unternehmensgründungsbooster, den wir brauchen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sepp Müller"
+   },
+   "form": "Unternehmensgründungsbooster",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Unternehmensgr%C3%BCndungsbooster"
+   },
+   "status": "wartet"
+  },
   "Unterprüfauftrag": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -47844,6 +50419,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Unterst%C3%BCtzerteam"
    },
    "status": "ausgelassen"
+  },
+  "Untertext": {
+   "beleg": "Bei Ihnen laufen die kyrillischen Untertexte jeweils mit.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Fiedler"
+   },
+   "form": "Untertexte",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Untertext"
+   },
+   "status": "wartet"
   },
   "Upsides": {
    "erste": {
@@ -48394,6 +50985,22 @@
    },
    "status": "ausgelassen"
   },
+  "Vergleichsannahme": {
+   "beleg": "Ich weiß nicht, was Sie träumen, dass Sie zu solchen Vergleichsannahmen kommen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nina Scheer"
+   },
+   "form": "Vergleichsannahmen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vergleichsannahme"
+   },
+   "status": "wartet"
+  },
   "Vergünstigen": {
    "beleg": "Hier wird eine Reform – offenbar nur von Teilen der Koalition – als großes Vergünstigen des Führerscheins verkauft.",
    "erste": {
@@ -48453,6 +51060,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verhinderungsbudget"
    },
    "status": "ausgelassen"
+  },
+  "Verhinderungsmodus": {
+   "beleg": "…selbst bei diesem 20-Plätze-Projekt schaltet Ihr Koalitionspartner SPD umgehend in den Verhinderungsmodus.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcus Bühl"
+   },
+   "form": "Verhinderungsmodus",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verhinderungsmodus"
+   },
+   "status": "wartet"
   },
   "Verkehrswegeinvestitionsbericht": {
    "erste": null,
@@ -48703,6 +51326,22 @@
    },
    "status": "ausgelassen"
   },
+  "Verschrottungsanreiz": {
+   "beleg": "…eine Zukunftsperspektive haben für die Krabben- und Plattfischerei und keine weiteren Verschrottungsanreize.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Dario Seifert"
+   },
+   "form": "Verschrottungsanreize",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verschrottungsanreiz"
+   },
+   "status": "wartet"
+  },
   "Verschuldungstrend": {
    "beleg": "Wenn wir den gegenwärtigen Verschuldungstrend nicht brechen, droht dem Bund zwischen 2025 und 2033 eine zusätzliche Schuldenlast in einer Größenordnung von 1,7 Billionen Euro.",
    "erste": {
@@ -48785,6 +51424,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21108.pdf",
     "titel": "Protokoll der 108. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Versicherungsmarge"
+   },
+   "status": "ausgelassen"
+  },
+  "Versicherungssubvention": {
+   "beleg": "…des Landwirtschaftsministers in Bezug auf die Hitzewelle des Sommers aus Krediten und Versicherungssubventionen bestehen, also nur aus Instrumenten, die am Status quo festhalten, keine Klimaanpassung…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Leon Eckert"
+   },
+   "form": "Versicherungssubventionen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Versicherungssubvention"
    },
    "status": "ausgelassen"
   },
@@ -49460,6 +52115,22 @@
    },
    "status": "ausgelassen"
   },
+  "Voodoo-Tanz": {
+   "beleg": "Das ist nicht nur chaotisch, das ist haushaltspolitischer Voodoo-Tanz.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Ladzinski"
+   },
+   "form": "Voodoo-Tanz",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Voodoo-Tanz"
+   },
+   "status": "ausgelassen"
+  },
   "Vorausstationierung": {
    "beleg": "…Sie mir eine Bemerkung: Wie wichtig klare Aufträge sind, haben wir zuletzt bei der Vorausstationierung der Marineeinheiten „Fulda“ und „Mosel“ für einen möglichen Einsatz an der Straße von…",
    "erste": {
@@ -49937,6 +52608,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wahlkampfparty"
+   },
+   "status": "ausgelassen"
+  },
+  "Wahlmann (Name)": {
+   "beleg": "Ich hoffe nur, dass das Schicksal von Frau Wahlmann, der SPD-Justizministerin in Niedersachsen, –",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Wahlmann (Name)",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wahlmann%20%28Name%29"
    },
    "status": "ausgelassen"
   },
@@ -50643,6 +53330,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wetterforscher": {
+   "beleg": "Dabei haben wesentlich klügere Leute, nämlich Wetterforscher, gesagt, dass man in diesem Jahr nicht mit so einem Extremwetter gerechnet habe.",
+   "erste": {
+    "name": "Alois Rainer",
+    "rolle": "Bundesminister für Landwirtschaft, Ernährung und Heimat"
+   },
+   "form": "Wetterforscher",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wetterforscher"
+   },
+   "status": "wartet"
+  },
   "Whatsapp-Status": {
    "beleg": "…im potenzierten Bereich der digitalen Welt taugt heute maximal dazu, dass im Whatsapp-Status der Familiengruppe dieser Beitrag eine Halbwertszeit von 3 Sekunden Kenntnisnahme und…",
    "erste": {
@@ -51088,6 +53791,38 @@
    },
    "status": "ausgelassen"
   },
+  "Wohngeldchaosreform": {
+   "beleg": "Das Geld für diese Korrektur Ihrer Wohngeldchaosreform ist also nicht nur zu wenig, es ist nicht da.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Ladzinski"
+   },
+   "form": "Wohngeldchaosreform",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wohngeldchaosreform"
+   },
+   "status": "wartet"
+  },
+  "Wohngeldtitel": {
+   "beleg": "Und selbst diese Mittel stehen nicht unmittelbar im Wohngeldtitel, sondern werden über eine globale Mehrausgabe im Haushalt abgesichert.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Sascha Wagner"
+   },
+   "form": "Wohngeldtitel",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wohngeldtitel"
+   },
+   "status": "wartet"
+  },
   "Wohninvestor": {
    "erste": {
     "fraktion": "AfD",
@@ -51375,6 +54110,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wäschewagen": {
+   "beleg": "Berlin-Ost, Normannenstraße 20: Ein Wäschewagen fährt vor, gefolgt von einem Campingwagen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Knuth Meyer-Soltau"
+   },
+   "form": "Wäschewagen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/W%C3%A4schewagen"
+   },
+   "status": "wartet"
+  },
   "XL1": {
    "beleg": "Ich war seinerzeit gerade mit meinem kleinen Anteil an der Entwicklung des XL1 fertig, einem 1-Liter-Plug-in-Hybrid von Volkswagen, der es damals in eine Kleinserie von 200…",
    "erste": {
@@ -51463,6 +54214,22 @@
    },
    "status": "ausgelassen"
   },
+  "ZEV": {
+   "beleg": "Besonders freue ich mich über die Entwicklung beim ZEV, dem Zentrum für Europäischen Verbraucherschutz.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nadine Heselhaus"
+   },
+   "form": "ZEV",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ZEV"
+   },
+   "status": "ausgelassen"
+  },
   "ZFG": {
    "erste": {
     "fraktion": "Die Linke",
@@ -51487,6 +54254,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ZIM-f%C3%B6rdern"
    },
    "status": "ausgelassen"
+  },
+  "Zahlmeisterpolitik": {
+   "beleg": "– Das ist Ihre traurige Zahlmeisterpolitik auf Kosten des deutschen Steuerzahlers.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Dario Seifert"
+   },
+   "form": "Zahlmeisterpolitik",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zahlmeisterpolitik"
+   },
+   "status": "wartet"
   },
   "Zahlungsoption": {
    "erste": {
@@ -51648,6 +54431,22 @@
    },
    "status": "wartet"
   },
+  "Zellendurchsuchung": {
+   "beleg": "…dass 21 Autos von ihnen durch Clanmitglieder angezündet worden sind, nachdem eine Zellendurchsuchung stattgefunden hat?",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Tijen Ataoğlu"
+   },
+   "form": "Zellendurchsuchung",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zellendurchsuchung"
+   },
+   "status": "wartet"
+  },
   "Zerspanen": {
    "erste": {
     "fraktion": "AfD",
@@ -51772,6 +54571,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zocker-Asset"
    },
    "status": "ausgelassen"
+  },
+  "Zollankündigung": {
+   "beleg": "Die USA verfolgen eine aggressive Wirtschaftspolitik; die Zollankündigungen von Donald Trump machen das noch einmal deutlich.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Armand Zorn"
+   },
+   "form": "Zollankündigungen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zollank%C3%BCndigung"
+   },
+   "status": "wartet"
   },
   "Zollfahnderin": {
    "erste": {
@@ -52541,6 +55356,22 @@
    },
    "status": "ausgelassen"
   },
+  "allermeistern": {
+   "beleg": "Aber immerhin: Für die allermeistern Alleinerziehenden konnten wir schon jetzt den Unterhaltsvorschuss unverändert sichern.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Truels Reichardt"
+   },
+   "form": "allermeistern",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/allermeistern"
+   },
+   "status": "wartet"
+  },
   "angefunkt": {
    "erste": {
     "fraktion": "AfD",
@@ -52568,6 +55399,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/angekitschten"
    },
    "status": "ausgelassen"
+  },
+  "angepiekst": {
+   "beleg": "Die AfD hat gerade mit der letzten Rede die Algorithmen mal wieder angepiekst, indem sie die Wörter „Gehässigkeit“ und „AfD“ in einen Satz gebracht hat.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Nina Scheer"
+   },
+   "form": "angepiekst",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/angepiekst"
+   },
+   "status": "wartet"
   },
   "antisemitischste": {
    "erste": null,
@@ -52741,6 +55588,22 @@
    },
    "status": "ausgelassen"
   },
+  "bildlichste": {
+   "beleg": "Der Vorfall am Leipziger Flughafen war sozusagen nur der bildlichste Teil dessen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Fiedler"
+   },
+   "form": "bildlichste",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/bildlichste"
+   },
+   "status": "wartet"
+  },
   "biotopübergreifend": {
    "erste": {
     "name": "Carsten Schneider",
@@ -52754,6 +55617,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/biotop%C3%BCbergreifend"
    },
    "status": "ausgelassen"
+  },
+  "bioverfügbar": {
+   "beleg": "Was in Eiern an guten Proteinen – bioverfügbar –",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Peter Felser"
+   },
+   "form": "bioverfügbar",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/bioverf%C3%BCgbar"
+   },
+   "status": "wartet"
   },
   "borrow": {
    "erste": {
@@ -52807,6 +55686,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/b%C3%BCrgerlich-abendl%C3%A4ndisch"
    },
    "status": "ausgelassen"
+  },
+  "bürokratiestark": {
+   "beleg": "Da ist vieles gut gemeint, aber oftmals in der Umsetzung viel zu schwierig und viel zu bürokratiestark.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Josef Oster"
+   },
+   "form": "bürokratiestark",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/b%C3%BCrokratiestark"
+   },
+   "status": "wartet"
   },
   "challengen": {
    "erste": {
@@ -53344,6 +56239,22 @@
    },
    "status": "ausgelassen"
   },
+  "dürrebetroffen": {
+   "beleg": "…fünf Jahre stärken wir die Liquiditätsprogramme II und III und unterstützen damit dürrebetroffene Betriebe und unsere Schweinehalter.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Benedikt Büdenbender"
+   },
+   "form": "dürrebetroffene",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/d%C3%BCrrebetroffen"
+   },
+   "status": "wartet"
+  },
   "ederim": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -53704,6 +56615,22 @@
    },
    "status": "ausgelassen"
   },
+  "friesischsprachig": {
+   "beleg": "Das ist die Grundlage für friesischsprachige Jugendtreffs, Ferienfreizeiten, Sport- oder Kulturangebote auf dem Festland und den Inseln, damit Kinder Friesisch nicht nur im…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Truels Reichardt"
+   },
+   "form": "friesischsprachige",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/friesischsprachig"
+   },
+   "status": "wartet"
+  },
   "frischgedruckt": {
    "beleg": "Sie können noch so viel frischgedrucktes Geld in Forschung und Entwicklung kippen: Solange Sie den Unternehmen mit Ihrem Klimawahn ins Handwerk pfuschen, solange die…",
    "erste": {
@@ -53903,6 +56830,22 @@
    },
    "status": "ausgelassen"
   },
+  "giants": {
+   "beleg": "Dafür haben sie auch einen Namen: „little giants“, also „kleine Giganten“.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Klaus Wiener"
+   },
+   "form": "giants",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/giants"
+   },
+   "status": "wartet"
+  },
   "gibtֹ": {
    "erste": null,
    "protokoll": {
@@ -53911,6 +56854,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/gibt%D6%B9"
+   },
+   "status": "ausgelassen"
+  },
+  "grün-links-unverdächtig": {
+   "beleg": "Die grün-links-unverdächtige Unternehmensberatung PwC hat jüngst veröffentlicht, dass acht von zehn Beschäftigten sagen: Nur Topverdiener können sich noch eine Wohnung in der…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lisa Paus"
+   },
+   "form": "grün-links-unverdächtige",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/gr%C3%BCn-links-unverd%C3%A4chtig"
    },
    "status": "ausgelassen"
   },
@@ -54142,6 +57101,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hirngel%C3%A4hmte"
    },
    "status": "ausgelassen"
+  },
+  "hitzetoten": {
+   "beleg": "Vielleicht haben Sie ja den Hitzesommer, die Dürre, die Ernteausfälle und die hitzetoten Tiere mittlerweile vergessen.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Ina Latendorf"
+   },
+   "form": "hitzetoten",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hitzetoten"
+   },
+   "status": "wartet"
   },
   "hochaufgelöst": {
    "erste": null,
@@ -54789,6 +57764,23 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21100.pdf",
     "titel": "Protokoll der 100. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/linkenwillig"
+   },
+   "status": "ausgelassen"
+  },
+  "links-grüne-rot": {
+   "beleg": "Das sind doch links-grüne-rote Vorfeldorganisationen, die Sie hier finanzieren!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Hess",
+    "zwischenruf": true
+   },
+   "form": "links-grüne-rote",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/links-gr%C3%BCne-rot"
    },
    "status": "ausgelassen"
   },
@@ -55478,6 +58470,22 @@
    },
    "status": "wartet"
   },
+  "rausrupfen": {
+   "beleg": "Jetzt, nach 30, 35 Jahren, können Sie alles wieder rausrupfen, weil sich die technischen Vorgaben geändert haben, weil natürlich auch die Bedürfnisse andere sind.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Volker Scheurell"
+   },
+   "form": "rausrupfen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/rausrupfen"
+   },
+   "status": "wartet"
+  },
   "reformlos": {
    "erste": {
     "fraktion": "AfD",
@@ -55770,6 +58778,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/rumzuschustern"
    },
    "status": "ausgelassen"
+  },
+  "runterklappen": {
+   "beleg": "Da ist sogar dem Bundesrechnungshof die Kinnlade runtergeklappt, und er konnte sich einen Verweis auf die Verfassungsmäßigkeit nicht verkneifen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Sebastian Maack"
+   },
+   "form": "runtergeklappt",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/runterklappen"
+   },
+   "status": "wartet"
   },
   "runterreißen": {
    "erste": null,
@@ -56152,6 +59176,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/shady"
+   },
+   "status": "wartet"
+  },
+  "sichtwortartig": {
+   "beleg": "Ich möchte auch noch mal einige sichtwortartig nennen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Wolfgang Dahler"
+   },
+   "form": "sichtwortartig",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/sichtwortartig"
    },
    "status": "wartet"
   },
@@ -57855,6 +60895,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberschusspreis"
    },
    "status": "ausgelassen"
+  },
+  "Überschwemmungssituation": {
+   "beleg": "Wir stellen Mittel für die Anschaffung von Sonderfahrzeugen in Überschwemmungssituationen sowie für 15 leistungsfähige Großpumpen zur Bekämpfung von Wald- und Vegetationsbränden…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Klaus-Peter Willsch"
+   },
+   "form": "Überschwemmungssituationen",
+   "protokoll": {
+    "datum": "26.11.2026",
+    "iso_datum": "2026-11-26",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
+    "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberschwemmungssituation"
+   },
+   "status": "wartet"
   },
   "Übersetzungsförderung": {
    "erste": {
