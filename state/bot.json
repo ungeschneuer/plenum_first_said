@@ -2035,6 +2035,22 @@
    },
    "status": "ausgelassen"
   },
+  "Abstimmungsverhaltung": {
+   "beleg": "…heutiges Abstimmungsverhalten mit Enthaltung mein Recht in Anspruch, mein abweichendes Abstimmungsverhaltung schriftlich zu begründen: Der Deutsche Bundestag hat am 1.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Bettina Hagedorn"
+   },
+   "form": "Abstimmungsverhaltung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Abstimmungsverhaltung"
+   },
+   "status": "ausgelassen"
+  },
   "Abwanderungstradition": {
    "erste": {
     "fraktion": "AfD",
@@ -2180,6 +2196,38 @@
    },
    "status": "ausgelassen"
   },
+  "Adventsmusik": {
+   "beleg": "Spezifisch genannt wird in der Begründung der UNESCO die Adventsmusik.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Adventsmusik",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Adventsmusik"
+   },
+   "status": "wartet"
+  },
+  "AfD-Backbuch": {
+   "beleg": "Abschließend möchte ich gern mitteilen, dass der Kollege Matzerath ein wunderbares AfD-Backbuch herausgebracht hat.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Knuth Meyer-Soltau"
+   },
+   "form": "AfD-Backbuch",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Backbuch"
+   },
+   "status": "ausgelassen"
+  },
   "AfD-Bildungsminister": {
    "erste": {
     "fraktion": "AfD",
@@ -2191,6 +2239,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21107.pdf",
     "titel": "Protokoll der 107. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Bildungsminister"
+   },
+   "status": "ausgelassen"
+  },
+  "AfD-Brötchen": {
+   "beleg": "…sich vom Buffet eines AfD-Parteitags wörtlich: „Ich schaffe es einfach nicht, in ein AfD-Brötchen zu beißen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Bernd Baumann"
+   },
+   "form": "AfD-Brötchen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Br%C3%B6tchen"
    },
    "status": "ausgelassen"
   },
@@ -2268,6 +2332,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Gesamtkonzept"
+   },
+   "status": "ausgelassen"
+  },
+  "AfD-Grundfunk": {
+   "beleg": "…der als Korrektiv für Exekutive, Legislative und Judikative wirkt, hat der „AfD-Grundfunk“, bei dem das BSW willfährig mitmacht, nichts zu tun.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "David Schliesing"
+   },
+   "form": "AfD-Grundfunk",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Grundfunk"
    },
    "status": "ausgelassen"
   },
@@ -2361,6 +2441,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21114.pdf",
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Landespartei"
+   },
+   "status": "ausgelassen"
+  },
+  "AfD-Landesregierung": {
+   "beleg": "Warum nimmt die AfD-Landesregierung in Sachsen-Anhalt als erste Amtshandlung die Medien ins Visier?",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Anna Lührmann"
+   },
+   "form": "AfD-Landesregierung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/AfD-Landesregierung"
    },
    "status": "ausgelassen"
   },
@@ -3236,6 +3332,22 @@
    },
    "status": "wartet"
   },
+  "Altparteienblock": {
+   "beleg": "Der Entwurf des Altparteienblocks aus Union, SPD und Grünen hat aber erhebliche Schwächen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Markus Matzerath"
+   },
+   "form": "Altparteienblocks",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Altparteienblock"
+   },
+   "status": "ausgelassen"
+  },
   "Altparteienklüngel": {
    "erste": {
     "fraktion": "AfD",
@@ -3261,6 +3373,22 @@
    },
    "status": "ausgelassen"
   },
+  "Altparteienägide": {
+   "beleg": "Meine Damen und Herren, ich frage Sie: Warum wird unter der Altparteienägide seit Jahrzehnten geduldet, dass 300 000 in Werkstätten tätige Menschen mit Behinderung zum Teil bis zu…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Altparteienägide",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Altparteien%C3%A4gide"
+   },
+   "status": "wartet"
+  },
   "Altparteiler": {
    "erste": {
     "fraktion": "AfD",
@@ -3272,6 +3400,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21106.pdf",
     "titel": "Protokoll der 106. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Altparteiler"
+   },
+   "status": "ausgelassen"
+  },
+  "Amateurchor": {
+   "beleg": "Chormusik in deutschen Amateurchören ist bereits im Bundesweiten Verzeichnis Immaterielles Kulturerbe gelistet – ich danke Herrn Volkmann, dass er das schon ausgeführt hat – und…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Franziska Kersten"
+   },
+   "form": "Amateurchören",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Amateurchor"
    },
    "status": "ausgelassen"
   },
@@ -3526,6 +3670,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Angeh%C3%B6rigenentlastungsbudget"
    },
    "status": "ausgelassen"
+  },
+  "Angelusgebet": {
+   "beleg": "Papst Leo hat im Angelusgebet am 06.12.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Robin Wagener"
+   },
+   "form": "Angelusgebet",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Angelusgebet"
+   },
+   "status": "wartet"
   },
   "Angestelltenheer": {
    "erste": {
@@ -5266,6 +5426,22 @@
    },
    "status": "ausgelassen"
   },
+  "Ausprobierphase": {
+   "beleg": "Aktuell sind wir noch in der Ausprobierphase.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Ausprobierphase",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ausprobierphase"
+   },
+   "status": "wartet"
+  },
   "Ausrüstungsverpflichtung": {
    "erste": null,
    "protokoll": {
@@ -5322,6 +5498,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ausschreibungszuschlag"
    },
    "status": "ausgelassen"
+  },
+  "Ausstechform": {
+   "beleg": "Oder anders gesagt: Dem Netz schmeckt jeder Batteriekeks, egal aus welcher Ausstechform er kommt.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Ausstechform",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ausstechform"
+   },
+   "status": "wartet"
   },
   "Ausstiegskonferenz": {
    "beleg": "Das wäre die Voraussetzung dafür, dass Deutschland mit einer starken Position an der Ausstiegskonferenz für fossile Energien teilnehmen kann, die 2027 stattfinden wird.",
@@ -5462,6 +5654,22 @@
    },
    "status": "wartet"
   },
+  "Autobahnbahnprivatisierung": {
+   "beleg": "Mai 2017 unter dem Titel „Autobahnbahnprivatisierung im Grundgesetz ausschließen“",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Bettina Hagedorn"
+   },
+   "form": "Autobahnbahnprivatisierung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Autobahnbahnprivatisierung"
+   },
+   "status": "wartet"
+  },
   "Autobahnpartei": {
    "beleg": "Sind die Grünen jetzt eine Autobahnpartei?",
    "erste": {
@@ -5478,6 +5686,54 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Autobahnpartei"
    },
    "status": "wartet"
+  },
+  "Autobahnschulde": {
+   "beleg": "Die gleicht dann wohl auch die Autobahnschulden aus.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Autobahnschulden",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Autobahnschulde"
+   },
+   "status": "wartet"
+  },
+  "Autobahnverschuldungsgesetz": {
+   "beleg": "Das Autobahnverschuldungsgesetz der Koalition wird die Autofahrer noch mehr belasten, aber wir brauchen im Gegenteil eine Entlastung.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Autobahnverschuldungsgesetz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Autobahnverschuldungsgesetz"
+   },
+   "status": "ausgelassen"
+  },
+  "Automotive-Branche": {
+   "beleg": "Über 691 000 Menschen arbeiten in der Automotive-Branche, 5,8 Prozent weniger als im letzten Jahr.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Automotive-Branche",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Automotive-Branche"
+   },
+   "status": "ausgelassen"
   },
   "Autorenstimme": {
    "erste": {
@@ -5517,6 +5773,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Autotransfusion"
    },
    "status": "ausgelassen"
+  },
+  "Außenadministration": {
+   "beleg": "mit der russischen Außenadministration und den russischen Geheimdiensten kooperiert.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Fiedler"
+   },
+   "form": "Außenadministration",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Au%C3%9Fenadministration"
+   },
+   "status": "wartet"
   },
   "Awareness-Konzept": {
    "erste": {
@@ -6026,6 +6298,22 @@
    },
    "status": "ausgelassen"
   },
+  "Backbuch": {
+   "beleg": "Ich werde ihn bitten, dieses Backbuch der Justizministerin zu übersenden, dann können Sie sich ein AfD-Verbot backen, mehr kommt eh nicht dabei heraus.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Knuth Meyer-Soltau"
+   },
+   "form": "Backbuch",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Backbuch"
+   },
+   "status": "wartet"
+  },
   "Badelaune": {
    "beleg": "Schnell warnte man vor fingierten rechtsextremen Bedrohungen, um den Schwarzen die Badelaune zu nehmen.",
    "erste": {
@@ -6357,6 +6645,22 @@
    },
    "status": "ausgelassen"
   },
+  "Batterieautoproduktion": {
+   "beleg": "Fakt ist aber, dass gerade das Ford-Werk in Köln für über 2 Milliarden Euro komplett auf Batterieautoproduktion umgebaut wurde.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marc Bernhard"
+   },
+   "form": "Batterieautoproduktion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Batterieautoproduktion"
+   },
+   "status": "ausgelassen"
+  },
   "Batteriebestand": {
    "erste": null,
    "protokoll": {
@@ -6367,6 +6671,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Batteriebestand"
    },
    "status": "ausgelassen"
+  },
+  "Batteriekeks": {
+   "beleg": "Oder anders gesagt: Dem Netz schmeckt jeder Batteriekeks, egal aus welcher Ausstechform er kommt.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Batteriekeks",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Batteriekeks"
+   },
+   "status": "wartet"
+  },
+  "Batterienutzung": {
+   "beleg": "Bei Porsche beispielsweise liegt die Batterienutzung bei etwa null Prozent.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Lorenz Gösta Beutin"
+   },
+   "form": "Batterienutzung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Batterienutzung"
+   },
+   "status": "wartet"
   },
   "Batteriespeicherfirma": {
    "beleg": "Es werden Beispiele gebracht für Batteriespeicherfirmen – RCT Power, Enerparc, die bereits ihren Betrieb eingestellt haben.",
@@ -6454,6 +6790,22 @@
    },
    "status": "ausgelassen"
   },
+  "Bauflop": {
+   "beleg": "Schon jetzt zeichnet sich außerdem ab, dass der sogenannte Bauturbo eher ein Bauflop wird.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Bauflop",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bauflop"
+   },
+   "status": "wartet"
+  },
   "Baugesetzbuch-Novellierung": {
    "beleg": "…eines rechtssicheren kommunalen Vorkaufsrechts in Milieuschutzgebieten im Zuge der Baugesetzbuch-Novellierung, und inwieweit will die Bundesregierung die Regelungen der §§ 26 und 27 des…",
    "erste": null,
@@ -6482,6 +6834,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Baugesetzbuchvorschrift"
    },
    "status": "wartet"
+  },
+  "Baukausten": {
+   "beleg": "Denn das Völkerrecht ist kein Baukausten, aus dem man sich gerade die Regeln herausnimmt, die einem politisch passen.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Lea Reisner"
+   },
+   "form": "Baukausten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Baukausten"
+   },
+   "status": "ausgelassen"
   },
   "Baukoordinierung": {
    "erste": {
@@ -6705,6 +7073,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bayen"
    },
    "status": "wartet"
+  },
+  "Beal": {
+   "beleg": "In diesem Sinne wünsche ich uns allen Ruhus Beal Lidet und ein gesegnetes Weihnachtsfest.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Awet Tesfaiesus"
+   },
+   "form": "Beal",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Beal"
+   },
+   "status": "ausgelassen"
   },
   "Beamtenjobs": {
    "erste": {
@@ -7852,6 +8236,38 @@
    },
    "status": "wartet"
   },
+  "BiDi-Laden": {
+   "beleg": "Ein weiterer Punkt, der für den Hochlauf des BiDi-Ladens wertvoller ist als Gold, Weihrauch und Myrrhe zusammen, ist die Herstelleroffenheit.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "BiDi-Ladens",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/BiDi-Laden"
+   },
+   "status": "ausgelassen"
+  },
+  "Bibra": {
+   "beleg": "In Bad Bibra fiel der traditionelle Märchenumzug aus, weil die erforderlichen Schutzmaßnahmen nicht finanzierbar waren.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Bibra",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bibra"
+   },
+   "status": "wartet"
+  },
   "Bienenfreund": {
    "beleg": "Echte Bienenfreunde handeln so nicht, meine Damen und Herren.",
    "erste": {
@@ -8239,6 +8655,22 @@
    },
    "status": "ausgelassen"
   },
+  "Blindenschriftkundige": {
+   "beleg": "…kleinere Klassen und sonderpädagogisch ausgebildetes Fachpersonal – Gehörlosenpädagogen, Blindenschriftkundige, Sprachheilpädagogen usw.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Gereon Bollmann"
+   },
+   "form": "Blindenschriftkundige",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Blindenschriftkundige"
+   },
+   "status": "wartet"
+  },
   "Blindstarren": {
    "erste": {
     "fraktion": "Die Linke",
@@ -8370,6 +8802,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bodensatzwachstum"
    },
    "status": "ausgelassen"
+  },
+  "Bodenverein": {
+   "beleg": "Einer nennt sie einen „widerlichen Blut- und Bodenverein“.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Bernd Baumann"
+   },
+   "form": "Bodenverein",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bodenverein"
+   },
+   "status": "wartet"
   },
   "Boek (Name)": {
    "beleg": "…Heiko Teggatz, dem Bundesvorsitzenden der Deutschen Polizeigewerkschaft, Herrn Matthias Boek, dem Bundesvorsitzenden des Deutschen Gerichtsvollzieher Bundes, und René Müller, dem…",
@@ -8602,6 +9050,38 @@
    },
    "status": "ausgelassen"
   },
+  "Brandbesichtigung": {
+   "beleg": "…als wenn ein Brandstifter für das Gebäude, das er gerade selber abgefackelt hat, zur Brandbesichtigung kommt und Fördergelder für den Wiederaufbau fordert.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marc Bernhard"
+   },
+   "form": "Brandbesichtigung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brandbesichtigung"
+   },
+   "status": "wartet"
+  },
+  "Brandmauer-Partei": {
+   "beleg": "Die Brandmauer-Parteien sind Glücksspieler.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Adam Balten"
+   },
+   "form": "Brandmauer-Parteien",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brandmauer-Partei"
+   },
+   "status": "ausgelassen"
+  },
   "Brandmauer-Politik": {
    "erste": {
     "fraktion": "AfD",
@@ -8751,6 +9231,38 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21117.pdf",
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bratwurstduft"
+   },
+   "status": "wartet"
+  },
+  "Bratwurstessen": {
+   "beleg": "Liebe Kolleginnen und Kollegen der AfD, jetzt mal ernsthaft: Bratwurstessen und Glühweintrinken als Akt der von Artikel 4 Grundgesetz geschützten Religionsfreiheit?",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "Bratwurstessen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bratwurstessen"
+   },
+   "status": "ausgelassen"
+  },
+  "Bratwurstesser": {
+   "beleg": "Weihnachtsmärkte quasi einfach nur als Treffen von Bratwurstessern abzutun, das schockt mich.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Rainer Rothfuß"
+   },
+   "form": "Bratwurstessern",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bratwurstesser"
    },
    "status": "wartet"
   },
@@ -9117,6 +9629,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Budget%C3%BCbertragung"
    },
    "status": "wartet"
+  },
+  "Bullshit-Bingo-liken": {
+   "beleg": "…mit langer demokratischer Tradition als Altparteien verunglimpft, die ihnen stetig Bullshit-Bingo-like Arroganz, Machtmissbrauch und Destruktion vorwirft, ausgerechnet diese Partei, die AfD,…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Holger Mann"
+   },
+   "form": "Bullshit-Bingo-like",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bullshit-Bingo-liken"
+   },
+   "status": "ausgelassen"
   },
   "Bund-Land-Schlüssel": {
    "erste": null,
@@ -10326,6 +10854,23 @@
    },
    "status": "ausgelassen"
   },
+  "CDU-Tanker": {
+   "beleg": "CDU-Tanker sozusagen!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Dr. Götz Frömming",
+    "zwischenruf": true
+   },
+   "form": "CDU-Tanker",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/CDU-Tanker"
+   },
+   "status": "ausgelassen"
+  },
   "CDU-Tennistruppe": {
    "erste": {
     "fraktion": "Die Linke",
@@ -11147,6 +11692,22 @@
    },
    "status": "ausgelassen"
   },
+  "Christkindlesmarkt": {
+   "beleg": "Die Wurzeln des Nürnberger Christkindlesmarktes liegen im 16.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Christkindlesmarktes",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Christkindlesmarkt"
+   },
+   "status": "wartet"
+  },
   "Christusfigur": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -11277,6 +11838,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21108.pdf",
     "titel": "Protokoll der 108. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Cleantech-Sektor"
+   },
+   "status": "ausgelassen"
+  },
+  "Cloud-Konstruktion": {
+   "beleg": "Für E-Mails und Videotelefonie mag das reichen, für Fernwartung, Cloud-Konstruktion und Datenaustausch mit Kunden nicht.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Lars Haise"
+   },
+   "form": "Cloud-Konstruktion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Cloud-Konstruktion"
    },
    "status": "ausgelassen"
   },
@@ -11555,6 +12132,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Coronanotlagenkredit"
    },
    "status": "wartet"
+  },
+  "Correctiv-Lüge": {
+   "beleg": "Man darf sogar von der „dreckigen Correctiv-Lüge“ sprechen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Bernd Baumann"
+   },
+   "form": "Correctiv-Lüge",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Correctiv-L%C3%BCge"
+   },
+   "status": "ausgelassen"
+  },
+  "Costa (Name)": {
+   "beleg": "…durch die Unterschrift gestern von Premierminister Modi, Frau von der Leyen und Herrn Costa.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Jürgen Hardt"
+   },
+   "form": "Costa (Name)",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Costa%20%28Name%29"
+   },
+   "status": "ausgelassen"
   },
   "Coxon": {
    "erste": {
@@ -12120,6 +12729,22 @@
    },
    "status": "ausgelassen"
   },
+  "Damian": {
+   "beleg": "…Serie „Maxton Hall“ sind zwei junge deutsche Schauspieler – Harriet Herbig-Matten und Damian Hardung – über Nacht international berühmt geworden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Damian",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Damian"
+   },
+   "status": "ausgelassen"
+  },
   "Dankesphrase": {
    "beleg": "Ihre Dankesphrasen und Ihre Durchhalteparolen immer wieder hier am Rednerpult, die kann ich nicht mehr hören!",
    "erste": {
@@ -12459,6 +13084,22 @@
    },
    "status": "ausgelassen"
   },
+  "Dauergrinser": {
+   "beleg": "Man muss ganz ehrlich sagen: Dass bei Ihrem Dauergrinser Siegmund heute Morgen eine Kehrtwende vollzogen worden ist, ist nur dem zuzurechnen, dass es enormen öffentlichen Druck…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Carolin Wagner"
+   },
+   "form": "Dauergrinser",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dauergrinser"
+   },
+   "status": "ausgelassen"
+  },
   "Dauerhaushalt": {
    "erste": {
     "fraktion": "AfD",
@@ -12500,6 +13141,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dauerliebelei"
    },
    "status": "ausgelassen"
+  },
+  "Dauerreinruf": {
+   "beleg": "Ganz kurz: – Man kann ja reinrufen, aber jetzt ist es auch mal gut mit Dauerreinrufen.",
+   "erste": {
+    "name": "Julia Klöckner",
+    "rolle": "Präsidentin"
+   },
+   "form": "Dauerreinrufen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dauerreinruf"
+   },
+   "status": "wartet"
   },
   "Dauerreparaturbetrieb": {
    "erste": {
@@ -12955,6 +13612,22 @@
    },
    "status": "ausgelassen"
   },
+  "Denunziationsinstanz": {
+   "beleg": "Wir brauchen auch keine staatlich finanzierten oder beauftragten Denunziationsinstanzen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Erwin Renner"
+   },
+   "form": "Denunziationsinstanzen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Denunziationsinstanz"
+   },
+   "status": "wartet"
+  },
   "Department-Struktur": {
    "erste": {
     "fraktion": "AfD",
@@ -13007,6 +13680,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21115.pdf",
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Depoter%C3%B6ffnung"
+   },
+   "status": "wartet"
+  },
+  "Depotladen": {
+   "beleg": "Auch die Mautbefreiung für E-Lkws wurde verlängert, und wir fördern den Ausbau des Depotladens.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Depotladens",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Depotladen"
    },
    "status": "wartet"
   },
@@ -14026,6 +14715,22 @@
    },
    "status": "ausgelassen"
   },
+  "Doppelinteresse": {
+   "beleg": "Dieses Gesetz zeigt wie kaum ein anderes, wie fatal ein BlackRock-Kanzler mit Doppelinteressen an der Spitze dieses Landes sein kann.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Jorrit Bosch"
+   },
+   "form": "Doppelinteressen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Doppelinteresse"
+   },
+   "status": "wartet"
+  },
   "Doppelte Staatsbürgerschaft": {
    "beleg": "Ich habe auch die doppelte Staatsbürgerschaft!",
    "erste": {
@@ -14054,6 +14759,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21106.pdf",
     "titel": "Protokoll der 106. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dorfb%C3%A4ckerei"
+   },
+   "status": "ausgelassen"
+  },
+  "Dorfweihnachtsmarkt": {
+   "beleg": "Veranstaltungen wie ein Dorfweihnachtsmarkt sind nur möglich, wenn Infrastruktur für Kultur bereitsteht – ein Stromanschluss auf dem Festplatz oder das renovierte Bürgerhaus –,…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Franziska Kersten"
+   },
+   "form": "Dorfweihnachtsmarkt",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dorfweihnachtsmarkt"
    },
    "status": "ausgelassen"
   },
@@ -14145,6 +14866,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dreiraumansatz"
    },
    "status": "ausgelassen"
+  },
+  "Drieselmann": {
+   "beleg": "…416 Jastimmen, 87 Neinstimmen, 36 Enthaltungen, 12 ungültige Stimmen, auf Jörg Drieselmann für die AfD – ordentliches Mitglied – 140 Jastimmen, 375 Neinstimmen, 18 Enthaltungen,…",
+   "erste": {
+    "name": "Bodo Ramelow",
+    "rolle": "Vizepräsident"
+   },
+   "form": "Drieselmann",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Drieselmann"
+   },
+   "status": "wartet"
   },
   "Dritteleigner": {
    "beleg": "Der nächste Dritteleigner ist Fearless Democracy e.",
@@ -14568,6 +15305,38 @@
    },
    "status": "ausgelassen"
   },
+  "E-Auto-Bestand": {
+   "beleg": "Allein im E-Auto-Bestand haben wir aktuell Speicherkapazitäten von 142 Gigawattstunden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "E-Auto-Bestand",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/E-Auto-Bestand"
+   },
+   "status": "ausgelassen"
+  },
+  "E-Auto-Neuzulassung": {
+   "beleg": "108 000 E-Auto-Neuzulassungen innerhalb eines Jahres: Ich denke, das ist eine Erfolgsgeschichte.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "E-Auto-Neuzulassungen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/E-Auto-Neuzulassung"
+   },
+   "status": "ausgelassen"
+  },
   "E-Auto-Zulassung": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -14725,6 +15494,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21104.pdf",
     "titel": "Protokoll der 104. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/E4-R4-Format"
+   },
+   "status": "ausgelassen"
+  },
+  "ECF": {
+   "beleg": "Der Wettbewerbsfähigkeitsfonds im nächsten EU-Haushalt, der ECF, bietet eine große Chance für neuen Wohlstand und neues Wachstum.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Chantal Kopf"
+   },
+   "form": "ECF",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ECF"
    },
    "status": "ausgelassen"
   },
@@ -15314,6 +16099,22 @@
    },
    "status": "ausgelassen"
   },
+  "EU-Industriegesetz": {
+   "beleg": "Und es geht um das EU-Industriegesetz, den Förderfonds.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nicklas Kappe"
+   },
+   "form": "EU-Industriegesetz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/EU-Industriegesetz"
+   },
+   "status": "ausgelassen"
+  },
   "EU-Kanzler": {
    "erste": {
     "fraktion": "AfD",
@@ -15509,6 +16310,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21108.pdf",
     "titel": "Protokoll der 108. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/EU-Verteidigungsarchitektur"
+   },
+   "status": "ausgelassen"
+  },
+  "EU-Warenausfuhr": {
+   "beleg": "Insgesamt rechnet die Kommission damit, dass sich die EU-Warenausfuhren nach Indien bis 2032 verdoppeln können.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "EU-Warenausfuhren",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/EU-Warenausfuhr"
    },
    "status": "ausgelassen"
   },
@@ -16027,6 +16844,22 @@
    },
    "status": "ausgelassen"
   },
+  "Einkaufskanal": {
+   "beleg": "Gibt es eigentlich noch den Einkaufskanal, diesen Fernsehkanal, auf dem abends und nachts ununterbrochen seltsame Produkte auf unfreiwillig lustige Art angepriesen werden?",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Fabian Jacobi"
+   },
+   "form": "Einkaufskanal",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einkaufskanal"
+   },
+   "status": "wartet"
+  },
   "Einkommenskatalog": {
    "beleg": "…Gesetz auch aktiv Bürokratie ab: Pauschalen statt Einzelnachweise, ein schlankerer Einkommenskatalog, elektronische Anträge.",
    "erste": {
@@ -16466,6 +17299,22 @@
    },
    "status": "ausgelassen"
   },
+  "Elektroanteil": {
+   "beleg": "Im ersten Halbjahr lag der Elektroanteil bei rund 25 Prozent, im gesamten Vorjahr noch bei 19 Prozent.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Elektroanteil",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Elektroanteil"
+   },
+   "status": "ausgelassen"
+  },
   "Elektroautoflotte": {
    "erste": {
     "fraktion": "AfD",
@@ -16577,6 +17426,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Elektroporsche"
    },
    "status": "ausgelassen"
+  },
+  "Elektroversion": {
+   "beleg": "Statt eine Elektroversion davon rauszubringen, hat sich das Unternehmen bei der Elektromobilität auf Luxuswagen konzentriert, die sich offenbar niemand leisten konnte.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Agnes Conrad"
+   },
+   "form": "Elektroversion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Elektroversion"
+   },
+   "status": "wartet"
   },
   "Elektrozwang": {
    "erste": {
@@ -18757,6 +19622,22 @@
    },
    "status": "ausgelassen"
   },
+  "Fahrassistenz": {
+   "beleg": "…ihn nicht; aber wir setzen uns dafür ein, für neue Batterietechnik, autonomes Fahren, Fahrassistenz, Circular Economy, für die Zukunft und – wie ich schon sagte – mit den richtigen…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Fahrassistenz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fahrassistenz"
+   },
+   "status": "wartet"
+  },
   "Fahrerstuhl": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -18983,6 +19864,23 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fake-News-basieren"
    },
    "status": "ausgelassen"
+  },
+  "Fakeantrag": {
+   "beleg": "Das ist ein Fakeantrag!",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Leon Eckert",
+    "zwischenruf": true
+   },
+   "form": "Fakeantrag",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fakeantrag"
+   },
+   "status": "wartet"
   },
   "Fakedeckel": {
    "beleg": "Und wer soll diesen Fakedeckel kontrollieren?",
@@ -19262,6 +20160,19 @@
    },
    "status": "ausgelassen"
   },
+  "Fantasiererei": {
+   "beleg": "Zuruf von der SPD: Was ist denn das für eine Fantasiererei hier?)",
+   "erste": null,
+   "form": "Fantasiererei",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fantasiererei"
+   },
+   "status": "wartet"
+  },
   "Fantasiesteuer": {
    "erste": {
     "fraktion": "AfD",
@@ -19343,6 +20254,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Fehmarnbelt-Hinterlandanbindung"
    },
    "status": "ausgelassen"
+  },
+  "Feiertagspause": {
+   "beleg": "Wir sind nun fast alle in der Weihnachts- und Feiertagspause angelangt.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jeanne Dillschneider"
+   },
+   "form": "Feiertagspause",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Feiertagspause"
+   },
+   "status": "wartet"
   },
   "Felgenreiniger": {
    "erste": {
@@ -19507,6 +20434,38 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Filmbooster"
+   },
+   "status": "wartet"
+  },
+  "Filmcrew": {
+   "beleg": "Aus 1 Euro Förderung werden ganz schnell 7 Euro Wertschöpfung, die neben den Filmcrews auch in lokale Caterer, in den Handel, in Hotels und Handwerksbetriebe vor Ort fließen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Filmcrews",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Filmcrew"
+   },
+   "status": "wartet"
+  },
+  "Filmförderinstitut": {
+   "beleg": "Ein paar Zeilen weiter heißt es dann, dass die Sonderabgabe die Kosten für die Filmförderinstitute und für die Produktionen decken soll.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "Filmförderinstitute",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Filmf%C3%B6rderinstitut"
    },
    "status": "wartet"
   },
@@ -19869,6 +20828,22 @@
    },
    "status": "ausgelassen"
   },
+  "Flammlachs": {
+   "beleg": "Bei aller Liebe, aber wo in der Weihnachtsgeschichte steht irgendetwas von Flammlachs und Schmalzkuchen?",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Franziska Kersten"
+   },
+   "form": "Flammlachs",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Flammlachs"
+   },
+   "status": "wartet"
+  },
   "Flaschendeckel": {
    "erste": {
     "fraktion": "AfD",
@@ -20071,6 +21046,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Floskelgewitter"
    },
    "status": "ausgelassen"
+  },
+  "Flottenquote": {
+   "beleg": "Ich habe dort reingeguckt: Von der Flottenquote bis hin zum Böllerstopp – überall steckt mehr Staat im Geschenk.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nicklas Kappe"
+   },
+   "form": "Flottenquote",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Flottenquote"
+   },
+   "status": "wartet"
   },
   "Fluggastdatenverarbeitung": {
    "beleg": "Verstehen Sie mich nicht falsch: Die Fluggastdatenverarbeitung, die Verwaltung von Bildungsdarlehen und das Reisemanagement von Bundesbeamten sind wichtige Aufgaben.",
@@ -20547,6 +21538,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Frederiksen%20%28Name%29"
    },
    "status": "ausgelassen"
+  },
+  "Freihandelskapitalismus": {
+   "beleg": "…der USA lässt sich zum Beispiel nicht ohne die negativen Folgen erklären, die der Freihandelskapitalismus für die US-amerikanische Industrie hatte.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "Freihandelskapitalismus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Freihandelskapitalismus"
+   },
+   "status": "wartet"
   },
   "Freiheitsabbau": {
    "erste": {
@@ -21887,6 +22894,19 @@
    },
    "status": "wartet"
   },
+  "Ganzjahrestourismus": {
+   "beleg": "…GRÜNEN Wintertourismus ohne Schnee – Für einen umweltfreundlichen und klimaneutralen Ganzjahrestourismus Drucksache 21/9892 Überweisungsvorschlag: Ausschuss für Tourismus",
+   "erste": null,
+   "form": "Ganzjahrestourismus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ganzjahrestourismus"
+   },
+   "status": "wartet"
+  },
   "Gaob": {
    "erste": {
     "fraktion": "Die Linke",
@@ -22513,6 +23533,23 @@
    },
    "status": "wartet"
   },
+  "Gegockel": {
+   "beleg": "Was für ein Gegockel!",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dr. Carolin Wagner",
+    "zwischenruf": true
+   },
+   "form": "Gegockel",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gegockel"
+   },
+   "status": "wartet"
+  },
   "Geh-denken": {
    "erste": {
     "fraktion": "SPD",
@@ -22939,6 +23976,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21115.pdf",
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gendersprechblase"
+   },
+   "status": "ausgelassen"
+  },
+  "Genderstudien-Absolventin": {
+   "beleg": "Wenn der Wähler sich für einen Herrn Banaszak entscheidet, muss man das aushalten, samt Genderstudien-Absolventin im Büro.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Markus Matzerath"
+   },
+   "form": "Genderstudien-Absolventin",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Genderstudien-Absolventin"
    },
    "status": "ausgelassen"
   },
@@ -23548,6 +24601,22 @@
    },
    "status": "ausgelassen"
   },
+  "Gesinnungsschulung": {
+   "beleg": "Eine politische Gesinnungsschulung hat in ihrer Ausbildung rein gar nichts zu suchen, meine Damen und Herren!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ingo Hahn"
+   },
+   "form": "Gesinnungsschulung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gesinnungsschulung"
+   },
+   "status": "wartet"
+  },
   "Gesinnungswirtschaft": {
    "erste": {
     "fraktion": "AfD",
@@ -23809,6 +24878,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gewerbefl%C3%A4chenbedarf"
    },
    "status": "ausgelassen"
+  },
+  "Gewerkkosten": {
+   "beleg": "Aufgrund steigender Zinsen und Gewerkkosten ist auch weiterhin keine signifikante Verbesserung in Sicht.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Gewerkkosten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gewerkkosten"
+   },
+   "status": "wartet"
   },
   "Gewerkschaftsaktivistin": {
    "beleg": "Ich stand dort als Fachpflegekraft, als Gewerkschaftsaktivistin und als Sprecherin vom Bündnis Pflegeaufstand Rheinland-Pfalz.",
@@ -24111,6 +25196,22 @@
    },
    "status": "ausgelassen"
   },
+  "Glaubwürdigkeitsrate": {
+   "beleg": "…Ihrer Fraktion, Herr Mann, gehört haben, zu den diversen Zahlen über die ach so hohen Glaubwürdigkeitsraten des öffentlich-rechtlichen Rundfunks – wahrscheinlich vom ZDF in Auftrag gegeben –,…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "Glaubwürdigkeitsraten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Glaubw%C3%BCrdigkeitsrate"
+   },
+   "status": "wartet"
+  },
   "Gleichgewichtstraining": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -24210,6 +25311,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21117.pdf",
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gl%C3%BChweintasse"
+   },
+   "status": "wartet"
+  },
+  "Glühweintrinken": {
+   "beleg": "Liebe Kolleginnen und Kollegen der AfD, jetzt mal ernsthaft: Bratwurstessen und Glühweintrinken als Akt der von Artikel 4 Grundgesetz geschützten Religionsfreiheit?",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "Glühweintrinken",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gl%C3%BChweintrinken"
    },
    "status": "wartet"
   },
@@ -24511,6 +25628,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21113.pdf",
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Grenznutzungsgeb%C3%BChr"
+   },
+   "status": "wartet"
+  },
+  "Grinch": {
+   "beleg": "…meiner Kollegin Rebecca Lenhard –; aber auch vor Weihnachten müssen wir ein bisschen den Grinch spielen und auf ein paar Kritikpunkte hinweisen, die Sie nicht ausreichend bedacht haben.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jeanne Dillschneider"
+   },
+   "form": "Grinch",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Grinch"
    },
    "status": "wartet"
   },
@@ -25010,6 +26143,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21110.pdf",
     "titel": "Protokoll der 110. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gurkenkr%C3%BCmmungsgrad"
+   },
+   "status": "wartet"
+  },
+  "Gutachtenpflicht": {
+   "beleg": "…diese Kinder anhand von bürokratischen Schikanen wie etwa einer nicht enden wollenden Gutachtenpflicht in den Regelschulbetrieb gedrängt werden, auch wenn ihr sonderpädagogischer Förderbedarf…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Gutachtenpflicht",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gutachtenpflicht"
    },
    "status": "wartet"
   },
@@ -25714,6 +26863,22 @@
    },
    "status": "wartet"
   },
+  "Hardung": {
+   "beleg": "…„Maxton Hall“ sind zwei junge deutsche Schauspieler – Harriet Herbig-Matten und Damian Hardung – über Nacht international berühmt geworden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Hardung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hardung"
+   },
+   "status": "wartet"
+  },
   "Hardwaresicherheit": {
    "erste": {
     "fraktion": "AfD",
@@ -25741,6 +26906,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Harfenspiel"
+   },
+   "status": "wartet"
+  },
+  "Harriet": {
+   "beleg": "Durch die deutsche Serie „Maxton Hall“ sind zwei junge deutsche Schauspieler – Harriet Herbig-Matten und Damian Hardung – über Nacht international berühmt geworden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Harriet",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Harriet"
    },
    "status": "wartet"
   },
@@ -25789,6 +26970,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hassnachrichten%20%28Name%29"
    },
    "status": "ausgelassen"
+  },
+  "Hauptangreifer": {
+   "beleg": "Dabei haben wir auch im Blick, dass es einen Mechanismus gibt, der von dem Hauptangreifer Putin, der einen Schattenkrieg gegen uns führt, aber auch von anderen betrieben wird.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Fiedler"
+   },
+   "form": "Hauptangreifer",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hauptangreifer"
+   },
+   "status": "ausgelassen"
+  },
+  "Hauptkäufer": {
+   "beleg": "Indien ist einer der Hauptkäufer von russischem Erdöl und finanziert damit den Angriffskrieg Russlands auf die Ukraine und die Sabotage Russlands gegen viele europäische Länder.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Anton Hofreiter"
+   },
+   "form": "Hauptkäufer",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hauptk%C3%A4ufer"
+   },
+   "status": "wartet"
   },
   "Hauptpullfaktor": {
    "beleg": "…quasi gesetzlich verankern, indem Sie die Grundsicherung über diesen Haushaltsplan als Hauptpullfaktor de facto ungeschmälert gewähren.",
@@ -26367,6 +27580,22 @@
    },
    "status": "ausgelassen"
   },
+  "Herbig-Matte": {
+   "beleg": "Durch die deutsche Serie „Maxton Hall“ sind zwei junge deutsche Schauspieler – Harriet Herbig-Matten und Damian Hardung – über Nacht international berühmt geworden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Herbig-Matten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Herbig-Matte"
+   },
+   "status": "ausgelassen"
+  },
   "Herbst-Agrarministerkonferenz": {
    "erste": null,
    "protokoll": {
@@ -26402,6 +27631,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hereon"
    },
    "status": "ausgelassen"
+  },
+  "Herkunftsstempel": {
+   "beleg": "Kein Herkunftsstempel ersetzt einen wettbewerbsfähigen Standort.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nicklas Kappe"
+   },
+   "form": "Herkunftsstempel",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Herkunftsstempel"
+   },
+   "status": "wartet"
+  },
+  "Herstelleroffenheit": {
+   "beleg": "…Hochlauf des BiDi-Ladens wertvoller ist als Gold, Weihrauch und Myrrhe zusammen, ist die Herstelleroffenheit.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Herstelleroffenheit",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Herstelleroffenheit"
+   },
+   "status": "wartet"
   },
   "Herstellerverordnung": {
    "erste": {
@@ -26945,6 +28206,22 @@
    },
    "status": "wartet"
   },
+  "Hollywoodblockbuster": {
+   "beleg": "…Teil von „Die Tribute von Panem“ findet man derzeit das Berliner Olympiastadion in einem Hollywoodblockbuster wieder.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Hollywoodblockbuster",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Hollywoodblockbuster"
+   },
+   "status": "wartet"
+  },
   "Honic": {
    "beleg": "Erst Beratung des Ministeriums, und anschließend gründen sie mit Honic zufällig ein Gesundheitsdatenunternehmen.",
    "erste": {
@@ -27377,6 +28654,22 @@
    },
    "status": "wartet"
   },
+  "Höhlenkloster": {
+   "beleg": "Erst im Sommer hat Russland das für die orthodoxen Kirchen wichtige Höhlenkloster in Kyjiw bei einem Angriff schwer beschädigt, eines von vielen Gotteshäusern, die Russland im…",
+   "erste": {
+    "name": "Thomas Rachel",
+    "rolle": "Beauftragter der Bundesregierung für Religions- und Weltanschauungsfreiheit"
+   },
+   "form": "Höhlenkloster",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/H%C3%B6hlenkloster"
+   },
+   "status": "wartet"
+  },
   "Höllenritt": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -27390,6 +28683,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/H%C3%B6llenritt"
    },
    "status": "ausgelassen"
+  },
+  "Hörquote": {
+   "beleg": "…dann stellen Sie fest, dass die Vertrauenswürdigkeit sowie die Einschalt- und Hörquote sehr hoch sind.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Jürgen Coße"
+   },
+   "form": "Hörquote",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/H%C3%B6rquote"
+   },
+   "status": "wartet"
   },
   "Hühnerfuß": {
    "beleg": "Ich erwähne oft die Hühnerfüße, die wir jetzt wieder nach China exportieren können.",
@@ -27666,6 +28975,22 @@
    },
    "status": "ausgelassen"
   },
+  "IT-Chef": {
+   "beleg": "„Ich mag keine Frauen“, denkt sich der IT-Chef einer großen Personalfirma.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Marvin Schulz"
+   },
+   "form": "IT-Chef",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/IT-Chef"
+   },
+   "status": "ausgelassen"
+  },
   "IT-Einkauf": {
    "erste": {
     "fraktion": "Die Linke",
@@ -27887,6 +29212,22 @@
    },
    "status": "wartet"
   },
+  "Ikea-Schrank": {
+   "beleg": "…jetzt für eine Vollmöblierung, was das auch immer sein mag – vielleicht ein alter Ikea-Schrank und ein Bett von „Kleinanzeigen“ –,",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Caren Lay"
+   },
+   "form": "Ikea-Schrank",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ikea-Schrank"
+   },
+   "status": "ausgelassen"
+  },
   "Illustratorin": {
    "erste": {
     "fraktion": "SPD",
@@ -28065,6 +29406,22 @@
    },
    "status": "wartet"
   },
+  "In-Ear-System": {
+   "beleg": "Das sind die gleichen Frequenzen, auf denen auch die Mikrofone und In-Ear-Systeme in Theatern, Konzertsälen oder auf Festivals funken.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jeanne Dillschneider"
+   },
+   "form": "In-Ear-Systeme",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/In-Ear-System"
+   },
+   "status": "ausgelassen"
+  },
   "In-silico-Methode": {
    "erste": {
     "name": "Dorothee Bär",
@@ -28093,6 +29450,22 @@
    },
    "status": "ausgelassen"
   },
+  "Indexmietenregelung": {
+   "beleg": "Bei der Indexmietenregelung für die vielzitierten Kleinvermieter zum Beispiel ist die Frage, warum man das so kompliziert macht und ob es mit einer Kappungsgrenze nicht viel…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Hanna Steinmüller"
+   },
+   "form": "Indexmietenregelung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Indexmietenregelung"
+   },
+   "status": "ausgelassen"
+  },
   "Indizienkatalog": {
    "erste": {
     "fraktion": "SPD",
@@ -28106,6 +29479,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Indizienkatalog"
    },
    "status": "ausgelassen"
+  },
+  "Indoniesen": {
+   "beleg": "Ob Mercosur, ob Mexiko, ob Indoniesen oder auch nun Indien oder Australien, wir sind geeint.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Günter Baumgartner"
+   },
+   "form": "Indoniesen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Indoniesen"
+   },
+   "status": "wartet"
   },
   "Industriedrohne": {
    "beleg": "Staatssekretärs Michael Schrodi: Für das Jahr 2027 ist die Beschaffung von Industriedrohnen für die Seehäfen Bremerhaven und Wilhelmshaven zur Kontrolle in Schiffen vorgesehen.",
@@ -28220,6 +29609,22 @@
    },
    "status": "ausgelassen"
   },
+  "Info-Monitor": {
+   "beleg": "Dazu vielleicht ein paar Zahlen: Nach dem Info-Monitor von 2026 halten 80 Prozent der Befragten die Angebote von ARD und ZDF für sehr oder überwiegend vertrauenswürdig.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Jürgen Coße"
+   },
+   "form": "Info-Monitor",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Info-Monitor"
+   },
+   "status": "ausgelassen"
+  },
   "Informatiksprache": {
    "beleg": "Denn unsere Gesellschaft ist nicht schwarz oder weiß – oder um es in der Informatiksprache zu sagen: nicht null oder eins –; unsere Gesellschaft ist vielfältig.",
    "erste": {
@@ -28236,6 +29641,22 @@
    },
    "status": "wartet"
   },
+  "Informationsskelett": {
+   "beleg": "Zu ahnen ist, dass es ein abgemagertes Informationsskelett sein wird, ohne Kultur, ohne Sport, ohne echte Tiefe.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Martin Rabanus"
+   },
+   "form": "Informationsskelett",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Informationsskelett"
+   },
+   "status": "wartet"
+  },
   "Informationsverfälschung": {
    "erste": {
     "fraktion": "AfD",
@@ -28249,6 +29670,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Informationsverf%C3%A4lschung"
    },
    "status": "ausgelassen"
+  },
+  "Informationszugangsversorgung": {
+   "beleg": "Aber den Menschen zu versprechen, man könne über Nacht grundlegende Prinzipien der Informationszugangsversorgung und das Recht auf zweifelsfreie Information einfach so vom Tisch wischen, ist wirklich…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Michael Frieser"
+   },
+   "form": "Informationszugangsversorgung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Informationszugangsversorgung"
+   },
+   "status": "wartet"
   },
   "Infrarotsensorik": {
    "erste": {
@@ -28361,6 +29798,38 @@
    },
    "status": "ausgelassen"
   },
+  "Inhouse-Ausbau": {
+   "beleg": "Deswegen war es vollkommen richtig, dass wir den Inhouse-Ausbau in diesem Gesetz massiv gestärkt haben.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Johannes Schätzl"
+   },
+   "form": "Inhouse-Ausbau",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Inhouse-Ausbau"
+   },
+   "status": "ausgelassen"
+  },
+  "Inhouseanlage": {
+   "beleg": "Das wird ein sehr, sehr großer Schritt nach vorn sein für viele alte Inhouseanlagen.",
+   "erste": {
+    "name": "Thomas Jarzombek",
+    "rolle": "Parl. Staatssekretär beim Bundesminister für Digitales und Staatsmodernisierung"
+   },
+   "form": "Inhouseanlagen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Inhouseanlage"
+   },
+   "status": "wartet"
+  },
   "Injection": {
    "beleg": "In der IT-Sicherheit nennen wir das eine Prompt Injection.",
    "erste": {
@@ -28385,6 +29854,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21101.pdf",
     "titel": "Protokoll der 101. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Injektor"
+   },
+   "status": "ausgelassen"
+  },
+  "Inklusionskosten": {
+   "beleg": "…selbst beweihräuchern, während Sie im Dunst der Selbstbeweihräucherung den Großteil der Inklusionskosten klammheimlich den Kommunen aufgedrückt haben, zum Teil bis zur totalen Erschöpfung der…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Inklusionskosten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Inklusionskosten"
    },
    "status": "ausgelassen"
   },
@@ -28980,6 +30465,22 @@
    },
    "status": "ausgelassen"
   },
+  "Irrlichtern": {
+   "beleg": "…wird die deutsche Filmbranche nicht retten – schon gar nicht angesichts des aktuellen Irrlichterns in der Filmpolitik der Bundesregierung.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sven Lehmann"
+   },
+   "form": "Irrlichterns",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Irrlichtern"
+   },
+   "status": "wartet"
+  },
   "Irrsinnspolitik": {
    "erste": {
     "fraktion": "AfD",
@@ -29303,6 +30804,22 @@
    },
    "status": "ausgelassen"
   },
+  "Jahrhundertphänomen": {
+   "beleg": "Extremwetterereignisse sind keine Jahrhundertphänomene mehr, sondern kommen regelmäßig vor.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Jahrhundertphänomene",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jahrhundertph%C3%A4nomen"
+   },
+   "status": "wartet"
+  },
   "Jahrhundertüberschwemmung": {
    "beleg": "Gleichzeitig kämpfen Länder in Ostafrika wie Kenia und Somalia mit Jahrhundertüberschwemmungen.",
    "erste": {
@@ -29332,6 +30849,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jahrzehntprogramm"
    },
    "status": "ausgelassen"
+  },
+  "Jaishankar": {
+   "beleg": "August, dem Unabhängigkeitstag, in Indien – und hatte die Gelegenheit, mit Außenminister Jaishankar auch über dieses Handelsabkommen zu sprechen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Jürgen Hardt"
+   },
+   "form": "Jaishankar",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jaishankar"
+   },
+   "status": "wartet"
   },
   "Japankäfer": {
    "beleg": "…Schädlingen wie der Schilf-Glasflügelzikade, aber auch anderer invasiver Arten, wie des Japankäfers, mit rund 3 Millionen Euro, um innovativen Pflanzenschutz voranzubringen.",
@@ -29405,6 +30938,22 @@
    },
    "status": "ausgelassen"
   },
+  "Jetdrohne": {
+   "beleg": "Umgerechnet auf die Produktionskosten moderner russischer Jetdrohnen wären das fast 170 000 Drohnen pro Monat, über 2 Millionen Jetdrohnen im Jahr.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Robin Wagener"
+   },
+   "form": "Jetdrohnen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jetdrohne"
+   },
+   "status": "wartet"
+  },
   "Job-to-Job": {
    "beleg": "Job-to-Job zum Beispiel ist ein Instrument, das wir neu einführen.",
    "erste": {
@@ -29462,6 +31011,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Job%C3%BCbergang"
    },
    "status": "ausgelassen"
+  },
+  "Jubelmedium": {
+   "beleg": "Das konnten wir natürlich nicht in den deutschen Jubelmedien lesen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Markus Frohnmaier"
+   },
+   "form": "Jubelmedien",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jubelmedium"
+   },
+   "status": "wartet"
   },
   "Judenhassende": {
    "erste": {
@@ -29636,6 +31201,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21102.pdf",
     "titel": "Protokoll der 102. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KDV-Turbo"
+   },
+   "status": "ausgelassen"
+  },
+  "KGB-Nachfolger": {
+   "beleg": "ein Bundespolizist, der für Klüngelrunden zum KGB-Nachfolger reist, einer Moskau-Connection der besonderen Art, ein Stelldichein mit dem russischen Repressionsapparat – man muss…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Robin Wagener"
+   },
+   "form": "KGB-Nachfolger",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KGB-Nachfolger"
    },
    "status": "ausgelassen"
   },
@@ -30892,6 +32473,22 @@
    },
    "status": "ausgelassen"
   },
+  "Karlsruhe-Oberreut": {
+   "beleg": "Ein Ehepaar in Karlsruhe-Oberreut zahlt für 100 Quadratmeter 550 Euro kalt.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Paul Schmidt"
+   },
+   "form": "Karlsruhe-Oberreut",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Karlsruhe-Oberreut"
+   },
+   "status": "ausgelassen"
+  },
   "Karrierechatbot": {
    "erste": {
     "fraktion": "AfD",
@@ -31116,6 +32713,22 @@
    },
    "status": "ausgelassen"
   },
+  "Kastenzugehörigkeit": {
+   "beleg": "Menschen werden aufgrund ihrer Kastenzugehörigkeit diskriminiert.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "Kastenzugehörigkeit",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kastenzugeh%C3%B6rigkeit"
+   },
+   "status": "wartet"
+  },
   "Kati (Name)": {
    "beleg": "…hat – egal ob von dort oder von hier –, wurde von meiner sehr geschätzten Kollegin Kati Gebel sehr passend mit einer sehr empfindlichen Klitoris verglichen.",
    "erste": {
@@ -31233,6 +32846,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21114.pdf",
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kaulitz"
+   },
+   "status": "wartet"
+  },
+  "Kayman": {
+   "beleg": "In „Wo der Weg zur Gewalt beginnt“ beschreibt der muslimische Publizist Murat Kayman, wie Vorstellungen von islamischer Überlegenheit zu Extremismus und Terror führen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Kayman",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kayman"
    },
    "status": "wartet"
   },
@@ -31641,6 +33270,38 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kinderwunschrealisierung"
+   },
+   "status": "wartet"
+  },
+  "Kinobonus": {
+   "beleg": "Wir begrüßen, dass die Koalition in ihrem Änderungsantrag den Kinobonus von Faktor 1,5 auf Faktor 1,75 anheben will.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "David Schliesing"
+   },
+   "form": "Kinobonus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kinobonus"
+   },
+   "status": "wartet"
+  },
+  "Kinoquote": {
+   "beleg": "Ja, es gibt kleine Anreize, liebe Kollegin Weisgerber, aber eine Kinoquote wie zum Beispiel in Frankreich wird es nicht geben.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sven Lehmann"
+   },
+   "form": "Kinoquote",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kinoquote"
    },
    "status": "wartet"
   },
@@ -32545,6 +34206,22 @@
    },
    "status": "ausgelassen"
   },
+  "Klimatransformationsmittel": {
+   "beleg": "Sehr geehrte Kolleginnen und Kollegen, sehr geehrte Damen und Herren, KTF-Mittel, Klimatransformationsmittel, sind keine Steuergelder, sondern sie kommen aus der EU und aus nationalen Bereichen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Klimatransformationsmittel",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Klimatransformationsmittel"
+   },
+   "status": "wartet"
+  },
   "Klimatrip": {
    "erste": {
     "fraktion": "AfD",
@@ -33082,6 +34759,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Konvergenz-Phase"
    },
    "status": "ausgelassen"
+  },
+  "Konvertitenstatus": {
+   "beleg": "Übrigens ist es so, dass bei mir der Konvertitenstatus noch ganz weit weg ist.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Konrad Körner"
+   },
+   "form": "Konvertitenstatus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Konvertitenstatus"
+   },
+   "status": "wartet"
   },
   "Konzeptmaßnahme": {
    "erste": {
@@ -34987,6 +36680,22 @@
    },
    "status": "ausgelassen"
   },
+  "Landesradio": {
+   "beleg": "…bedeutet das Aus von „Sachsen-Anhalt heute“, dann bedeutet das das Aus für das Landesradio, dann bedeutet das das Aus für unabhängige Berichterstattung aus den Städten und Dörfern.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Martin Rabanus"
+   },
+   "form": "Landesradio",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Landesradio"
+   },
+   "status": "wartet"
+  },
   "Landestierschutzbeauftragter": {
    "beleg": "…das sagen die Bundestierärztekammer, die Tierärztliche Vereinigung für Tierschutz, die Landestierschutzbeauftragten und auch der Deutsche Landkreistag, die alle davor warnen, dass das Tierschutzniveau…",
    "erste": {
@@ -35000,6 +36709,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21117.pdf",
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Landestierschutzbeauftragter"
+   },
+   "status": "wartet"
+  },
+  "Landkreiskosten": {
+   "beleg": "…nahezu komplett, während die Eingliederungshilfe inzwischen bis zu einem Viertel aller Landkreiskosten ausmacht.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Landkreiskosten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Landkreiskosten"
    },
    "status": "wartet"
   },
@@ -35271,6 +36996,22 @@
    },
    "status": "ausgelassen"
   },
+  "Laurens": {
+   "beleg": "Laurens Nothdurft, ehemaliger Funktionär einer Neonazijugendorganisation, leitet heute die Staatskanzlei.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Aaron Valent"
+   },
+   "form": "Laurens",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Laurens"
+   },
+   "status": "wartet"
+  },
   "Lauterhofen": {
    "erste": {
     "fraktion": "SPD",
@@ -35421,6 +37162,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Leckwitz"
    },
    "status": "wartet"
+  },
+  "Lederkultur": {
+   "beleg": "…dass Beatrix von Storch Judith Butler liest oder sich mit Klassikern der schwulen Lederkultur auseinandersetzt.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "Lederkultur",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lederkultur"
+   },
+   "status": "ausgelassen"
   },
   "Leernummer": {
    "erste": {
@@ -35688,6 +37445,22 @@
    },
    "status": "wartet"
   },
+  "Lidet": {
+   "beleg": "In diesem Sinne wünsche ich uns allen Ruhus Beal Lidet und ein gesegnetes Weihnachtsfest.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Awet Tesfaiesus"
+   },
+   "form": "Lidet",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lidet"
+   },
+   "status": "wartet"
+  },
   "Lieblingsantwort": {
    "erste": {
     "name": "Dorothee Bär",
@@ -35715,6 +37488,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lieblingsautobahn"
    },
    "status": "ausgelassen"
+  },
+  "Lieblingsbundeskanzlerin": {
+   "beleg": "Das ist eine gute Idee, so gut sogar, dass wir sie unter unserer und Ihrer Lieblingsbundeskanzlerin bereits umgesetzt haben.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Lieblingsbundeskanzlerin",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lieblingsbundeskanzlerin"
+   },
+   "status": "wartet"
   },
   "Lieblingsindex": {
    "erste": {
@@ -35756,6 +37545,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lieferantenverpflichtung"
    },
    "status": "ausgelassen"
+  },
+  "Lieferkettenwahnsinn": {
+   "beleg": "Die Abschaffung von diesem Lieferkettenwahnsinn steht zwar in Ihrem Koalitionsvertrag, abgeschafft wurde jedoch noch nichts.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Micha Fehre"
+   },
+   "form": "Lieferkettenwahnsinn",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lieferkettenwahnsinn"
+   },
+   "status": "wartet"
   },
   "Lifestyle-Teilzeithobby": {
    "erste": {
@@ -36587,6 +38392,38 @@
    },
    "status": "ausgelassen"
   },
+  "MDR-Staatsvertrag": {
+   "beleg": "Wenn Sachsen-Anhalt aus dem MDR-Staatsvertrag aussteigt, bedeutet das Aus von „Sachsen-Anhalt heute“, dann bedeutet das das Aus für das Landesradio, dann bedeutet das das Aus für…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Martin Rabanus"
+   },
+   "form": "MDR-Staatsvertrag",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/MDR-Staatsvertrag"
+   },
+   "status": "ausgelassen"
+  },
+  "MDR-Zitat": {
+   "beleg": "MDR-Zitat: „AfD: Neuer Verdachtsfall von Vetternwirtschaft“.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Anna Lührmann"
+   },
+   "form": "MDR-Zitat",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/MDR-Zitat"
+   },
+   "status": "ausgelassen"
+  },
   "MI6": {
    "beleg": "Unsere Partnerdienste wie CIA, Mossad und MI6 müssen erwarten können,",
    "erste": {
@@ -37413,6 +39250,22 @@
    },
    "status": "wartet"
   },
+  "Maxton": {
+   "beleg": "Durch die deutsche Serie „Maxton Hall“ sind zwei junge deutsche Schauspieler – Harriet Herbig-Matten und Damian Hardung – über Nacht international berühmt geworden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Pascal Reddig"
+   },
+   "form": "Maxton",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Maxton"
+   },
+   "status": "wartet"
+  },
   "Mayer-Runge": {
    "erste": {
     "name": "Carsten Linnemann",
@@ -37705,6 +39558,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mehrbem%C3%BChung"
    },
    "status": "ausgelassen"
+  },
+  "Meinungsaufsicht": {
+   "beleg": "…Staatsvertrag, wir brauchen keine halbstaatlichen Medienanstalten als zensierende Meinungsaufsicht im Netz.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Martin Erwin Renner"
+   },
+   "form": "Meinungsaufsicht",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Meinungsaufsicht"
+   },
+   "status": "wartet"
   },
   "Meinungsfreiheitsverfolgung": {
    "erste": {
@@ -38131,6 +40000,22 @@
    },
    "status": "ausgelassen"
   },
+  "Metropolenraum": {
+   "beleg": "Aber wir haben eben auch den weiteren Metropolenraum.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sebastian Steineke"
+   },
+   "form": "Metropolenraum",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Metropolenraum"
+   },
+   "status": "wartet"
+  },
   "Mhh": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -38357,6 +40242,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mietmafia"
    },
    "status": "ausgelassen"
+  },
+  "Mietneubau": {
+   "beleg": "Und dann kommen Sie mit Sachen um die Ecke, mit denen Sie den Mietneubau auch noch drangsalieren.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Otto Strauß"
+   },
+   "form": "Mietneubau",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mietneubau"
+   },
+   "status": "wartet"
   },
   "Mietpauschale": {
    "erste": {
@@ -38845,6 +40746,22 @@
    },
    "status": "ausgelassen"
   },
+  "Milliarden-CO2-Strafzahlung": {
+   "beleg": "Wir setzen auf ein geringeres Risiko für Milliarden-CO2-Strafzahlungen, auf eine Zukunftsperspektive für profitable Produkte made in Europe und auf die gezielte Förderung von…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Alexander Jordan"
+   },
+   "form": "Milliarden-CO2-Strafzahlungen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Milliarden-CO2-Strafzahlung"
+   },
+   "status": "ausgelassen"
+  },
   "Milliarden-Versprechung": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -39038,6 +40955,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Millionenm%C3%A4rchen"
+   },
+   "status": "wartet"
+  },
+  "Mimosenpartei": {
+   "beleg": "Gerade eben hat die Mimosenpartei für Deutschland rumgeheult, weil zu wenig deutsche Weihnachtslieder auf Weihnachtsmärkten gesungen werden.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "Mimosenpartei",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mimosenpartei"
    },
    "status": "wartet"
   },
@@ -39351,6 +41284,23 @@
    },
    "status": "wartet"
   },
+  "Mitkollegin": {
+   "beleg": "Hallo, Mitkollegin!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner",
+    "zwischenruf": true
+   },
+   "form": "Mitkollegin",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mitkollegin"
+   },
+   "status": "wartet"
+  },
   "Mitkomplize": {
    "erste": null,
    "protokoll": {
@@ -39623,6 +41573,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Moderationsregel"
    },
    "status": "ausgelassen"
+  },
+  "Modernisierungsverfahren": {
+   "beleg": "Die Anhebung der Wertgrenze für das vereinfachte Modernisierungsverfahren von 10 000 auf 20 000 Euro ist angesichts der gestiegenen Handwerker- und Materialkosten durchaus…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Otto Strauß"
+   },
+   "form": "Modernisierungsverfahren",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Modernisierungsverfahren"
+   },
+   "status": "wartet"
   },
   "Mogok": {
    "erste": {
@@ -40113,6 +42079,22 @@
    },
    "status": "ausgelassen"
   },
+  "Mutterdisziplin": {
+   "beleg": "…soziologischen, medizinischen und naturwissenschaftlichen Methoden ihrer jeweiligen Mutterdisziplinen – von der Genomforschung über die Strafrechtswissenschaft bis hin zur quantitativen…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Maja Wallstein"
+   },
+   "form": "Mutterdisziplinen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mutterdisziplin"
+   },
+   "status": "wartet"
+  },
   "Mutterschaftslohn": {
    "erste": {
     "fraktion": "Die Linke",
@@ -40216,6 +42198,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/M%C3%A4rchensteuer"
    },
    "status": "ausgelassen"
+  },
+  "Märchenumzug": {
+   "beleg": "In Bad Bibra fiel der traditionelle Märchenumzug aus, weil die erforderlichen Schutzmaßnahmen nicht finanzierbar waren.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Märchenumzug",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/M%C3%A4rchenumzug"
+   },
+   "status": "wartet"
   },
   "Märtyrerheld": {
    "erste": {
@@ -41046,6 +43044,22 @@
    },
    "status": "wartet"
   },
+  "Namaste": {
+   "beleg": "In diesem Sinne: Namaste und Frohe Weihnachten.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Tilman Kuban"
+   },
+   "form": "Namaste",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Namaste"
+   },
+   "status": "wartet"
+  },
   "Namensvettergesellschaft": {
    "beleg": "In dieser Zeit wuchs die Günstlingsversorgung für die Namensvettergesellschaft auf stolze 70 Millionen Euro an.",
    "erste": {
@@ -41339,6 +43353,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Neonazijugend"
    },
    "status": "ausgelassen"
+  },
+  "Neonazijugendorganisation": {
+   "beleg": "Laurens Nothdurft, ehemaliger Funktionär einer Neonazijugendorganisation, leitet heute die Staatskanzlei.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Aaron Valent"
+   },
+   "form": "Neonazijugendorganisation",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Neonazijugendorganisation"
+   },
+   "status": "wartet"
   },
   "Neonazimarsch": {
    "beleg": "Und dann ist er mutmaßlich selbst bei einem Neonazimarsch mitgelaufen.",
@@ -42257,6 +44287,22 @@
    },
    "status": "wartet"
   },
+  "Notstromregel": {
+   "beleg": "…abgelehnt und auf die Bundesnetzagentur verwiesen, die wiederum schon 2022 einheitliche Notstromregeln vorgeschlagen hat.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Lars Haise"
+   },
+   "form": "Notstromregeln",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Notstromregel"
+   },
+   "status": "wartet"
+  },
   "Notstromreserve": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -43123,6 +45169,22 @@
    },
    "status": "ausgelassen"
   },
+  "Optionenschleife": {
+   "beleg": "Sie will raus aus der „Verbotsschleife“ und rein in die „Optionenschleife“.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Agnes Conrad"
+   },
+   "form": "Optionenschleife",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Optionenschleife"
+   },
+   "status": "wartet"
+  },
   "Optogenetik": {
    "erste": {
     "name": "Dorothee Bär",
@@ -43330,6 +45392,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ostdeutschlandpartei"
    },
    "status": "wartet"
+  },
+  "Osterchoral": {
+   "beleg": "Wir haben auch wunderbare Osterchoräle oder Pfingstchoräle.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Osterchoräle",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Osterchoral"
+   },
+   "status": "ausgelassen"
   },
   "Ostkongo-Konflikt": {
    "beleg": "Zeitgleich hat das Entwicklungsministerium wegen Ruandas Rolle im Ostkongo-Konflikt die Zusammenarbeit und sämtliche Neuzusagen ausgesetzt.",
@@ -44118,6 +46196,22 @@
    },
    "status": "ausgelassen"
   },
+  "Panikmaßnahme": {
+   "beleg": "Das ist auch nichts anderes als eine umverteilende Panikmaßnahme.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Micha Fehre"
+   },
+   "form": "Panikmaßnahme",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Panikma%C3%9Fnahme"
+   },
+   "status": "wartet"
+  },
   "Pankratius": {
    "erste": {
     "fraktion": "AfD",
@@ -44863,6 +46957,22 @@
    },
    "status": "wartet"
   },
+  "Pfingstchoral": {
+   "beleg": "Wir haben auch wunderbare Osterchoräle oder Pfingstchoräle.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Pfingstchoräle",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pfingstchoral"
+   },
+   "status": "wartet"
+  },
   "Pflanzenschutz-Sachkundenachweis": {
    "beleg": "Beim Pflanzenschutz-Sachkundenachweis verlängern wir das Fortbildungsintervall von drei auf sechs Jahre.",
    "erste": {
@@ -45143,6 +47253,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Phantomwohnung"
    },
    "status": "wartet"
+  },
+  "Pharisäer-Fraktion": {
+   "beleg": "Sie von der AfD sind die Pharisäer-Fraktion in diesem Haus, meine sehr verehrten Damen und Herren.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ralf Stegner"
+   },
+   "form": "Pharisäer-Fraktion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pharis%C3%A4er-Fraktion"
+   },
+   "status": "ausgelassen"
   },
   "Pharmalobbypolitiker": {
    "erste": {
@@ -45758,6 +47884,22 @@
    },
    "status": "wartet"
   },
+  "Polizeipräsidentin (Name)": {
+   "beleg": "Sehr geehrte Frau Polizeipräsidentin!",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Irene Mihalic"
+   },
+   "form": "Polizeipräsidentin (Name)",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Polizeipr%C3%A4sidentin%20%28Name%29"
+   },
+   "status": "ausgelassen"
+  },
   "Polizeisonderermittlungsgruppe": {
    "erste": {
     "fraktion": "AfD",
@@ -45994,6 +48136,22 @@
    },
    "status": "ausgelassen"
   },
+  "Preisbeschränkung": {
+   "beleg": "…Auch hier wird ein großer Reibach gemacht; denn hier galten gar keine Preisbeschränkungen.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Caren Lay"
+   },
+   "form": "Preisbeschränkungen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Preisbeschr%C3%A4nkung"
+   },
+   "status": "ausgelassen"
+  },
   "Preisgemenge": {
    "erste": {
     "fraktion": "Die Linke",
@@ -46035,6 +48193,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Premiumpaket"
    },
    "status": "ausgelassen"
+  },
+  "Presseakkreditierung": {
+   "beleg": "…soll für Personen gelten, die einen Hausausweis besitzen oder eine Presseakkreditierung haben.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Presseakkreditierung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Presseakkreditierung"
+   },
+   "status": "wartet"
   },
   "Presseenthüllung": {
    "erste": {
@@ -46138,6 +48312,22 @@
    },
    "status": "wartet"
   },
+  "Priorisierter": {
+   "beleg": "…weiteren Präzisierung des überragenden öffentlichen Interesses wie auch bei dem Thema „Priorisierter Stromanschluss für Mobilfunksender“.",
+   "erste": {
+    "name": "Thomas Jarzombek",
+    "rolle": "Parl. Staatssekretär beim Bundesminister für Digitales und Staatsmodernisierung"
+   },
+   "form": "Priorisierter",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Priorisierter"
+   },
+   "status": "ausgelassen"
+  },
   "Priorisierungsentscheidung": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -46178,6 +48368,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Private-Altersvorsorge-Rechner"
    },
    "status": "ausgelassen"
+  },
+  "Privatglaube": {
+   "beleg": "…nicht verstanden haben, dass Religion – nehmen wir das Christentum – nicht irgendwie Privatglaube ist, sondern mit einem gemeindlichen Leben zu tun hat.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Privatglaube",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Privatglaube"
+   },
+   "status": "wartet"
+  },
+  "Privatisierungslogik": {
+   "beleg": "Diese krasse Privatisierungslogik, die dazu geführt hat, dass dieser Wohnsektor so sehr dereguliert und auf den Markt geworfen wurde, ist nicht normal.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Katalin Gennburg"
+   },
+   "form": "Privatisierungslogik",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Privatisierungslogik"
+   },
+   "status": "wartet"
   },
   "Pro-Haltung": {
    "erste": {
@@ -46328,6 +48550,22 @@
    },
    "status": "wartet"
   },
+  "Produktionsbüro": {
+   "beleg": "…an die vielen Menschen hinter der Kamera, in den Studios, an den Drehorten und in den Produktionsbüros: Eure Arbeit hat Zukunft hier bei uns.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Produktionsbüros",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Produktionsb%C3%BCro"
+   },
+   "status": "wartet"
+  },
   "Produktionsüberwachung": {
    "beleg": "Der Rechnungshof nennt auch ein konkretes Projekt: lasergetriebene Röntgenquellen zur Produktionsüberwachung und Analytik.",
    "erste": {
@@ -46457,6 +48695,22 @@
    },
    "status": "wartet"
   },
+  "Programmanstalt": {
+   "beleg": "Ich finde, ein großer Vorteil der Programmanstalten in den Ländern ist, dass vor allen Dingen das regionale Programm gut abgebildet wird; das ist ein wichtiger Bestandteil unserer…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Ellen Demuth"
+   },
+   "form": "Programmanstalten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Programmanstalt"
+   },
+   "status": "wartet"
+  },
   "Programmierungsaufwand": {
    "beleg": "Und ja, die Umsetzung in den Bundesländern ist mit Programmierungsaufwand verbunden.",
    "erste": {
@@ -46558,6 +48812,22 @@
    },
    "status": "ausgelassen"
   },
+  "Propagandakanal": {
+   "beleg": "Der radikale Umbau der Medienlandschaft zu Propagandakanälen ist also kein abstraktes Gedankenspiel mehr.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "David Schliesing"
+   },
+   "form": "Propagandakanälen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Propagandakanal"
+   },
+   "status": "wartet"
+  },
   "Protestkulisse": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -46585,6 +48855,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Provinztheaterst%C3%BCck"
+   },
+   "status": "wartet"
+  },
+  "Provokateurin": {
+   "beleg": "Eigentlich müsste es „Provokateurin“ heißen.",
+   "erste": {
+    "name": "Josephine Ortleb",
+    "rolle": "Vizepräsidentin"
+   },
+   "form": "Provokateurin",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Provokateurin"
    },
    "status": "wartet"
   },
@@ -46783,6 +49069,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pseudonymit%C3%A4tsfunktion"
    },
    "status": "ausgelassen"
+  },
+  "Pseudosenkung": {
+   "beleg": "Aber auch diese Pseudosenkung ist die reinste Augenwischerei.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Micha Fehre"
+   },
+   "form": "Pseudosenkung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pseudosenkung"
+   },
+   "status": "wartet"
   },
   "Pseudowahrheit": {
    "erste": {
@@ -47098,6 +49400,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Qualifikationsanerkennung"
    },
    "status": "ausgelassen"
+  },
+  "Qualifizierungsentgelt": {
+   "beleg": "Qualifizierungsentgelte, Weiterbildung, Mitbestimmung: Viele Forderungen des Antrags tragen wir natürlich mit.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Qualifizierungsentgelte",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Qualifizierungsentgelt"
+   },
+   "status": "wartet"
   },
   "Qualitäts-Monitoring": {
    "erste": {
@@ -47691,6 +50009,22 @@
    },
    "status": "ausgelassen"
   },
+  "Raumänderung": {
+   "beleg": "Auf diesen Handys und auf diesen iPads lassen sich neue Tagesordnungspunkte und Raumänderungen nachlesen.",
+   "erste": {
+    "name": "Julia Klöckner",
+    "rolle": "Präsidentin"
+   },
+   "form": "Raumänderungen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Raum%C3%A4nderung"
+   },
+   "status": "wartet"
+  },
   "Ravioli-Reserve": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -47858,6 +50192,22 @@
    },
    "status": "ausgelassen"
   },
+  "Rechterückbehalt": {
+   "beleg": "…20 Prozent der bei uns erzielten Nettoumsätze hier zu investieren, einen wirksamen Rechterückbehalt und überprüfbare Nachweise.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "David Schliesing"
+   },
+   "form": "Rechterückbehalt",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rechter%C3%BCckbehalt"
+   },
+   "status": "wartet"
+  },
   "Rechtfertigungshaltung": {
    "beleg": "Aber durch den Vorrang kommen Familien in eine Rechtfertigungshaltung.",
    "erste": {
@@ -47990,6 +50340,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21117.pdf",
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rechtsstaatlosigkeit"
+   },
+   "status": "wartet"
+  },
+  "Rechtsstaatsenthusiastin": {
+   "beleg": "Theresia Crone beschreibt sich selbst als Jurastudentin, und sie beschreibt sich als Rechtsstaatsenthusiastin.",
+   "erste": {
+    "name": "Stefanie Hubig",
+    "rolle": "Bundesministerin der Justiz und für Verbraucherschutz"
+   },
+   "form": "Rechtsstaatsenthusiastin",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rechtsstaatsenthusiastin"
    },
    "status": "wartet"
   },
@@ -48249,6 +50615,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Regenbogenleuchte"
    },
    "status": "ausgelassen"
+  },
+  "Regenbogenzug": {
+   "beleg": "Wegen der AfD haben wir dieses Jahr im Bundestag über Pornoheftchen oder Regenbogenzüge bei der Bahn sprechen müssen.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "Regenbogenzüge",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Regenbogenzug"
+   },
+   "status": "wartet"
   },
   "Regenwaldfinanzierung": {
    "erste": {
@@ -48759,6 +51141,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rekordleistungsverschlechterung"
    },
    "status": "ausgelassen"
+  },
+  "Rekordrendite": {
+   "beleg": "…irgendwann muss man sich entscheiden, ob der Konzern ums Überleben kämpft oder ob man Rekordrenditen will.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Rekordrenditen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rekordrendite"
+   },
+   "status": "wartet"
   },
   "Rekordspritpreis": {
    "beleg": "…Rekordabgabenlasten sowie neue und höhere Rekordsteuern, Rekordstromrechnungen und Rekordspritpreise.",
@@ -49817,6 +52215,22 @@
    },
    "status": "wartet"
   },
+  "Rostkahn": {
+   "beleg": "Und trotzdem schippern Tag für Tag Putins Rostkähne ihre dreckige Fracht ungestört durch Nord- und Ostsee.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Robin Wagener"
+   },
+   "form": "Rostkähne",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rostkahn"
+   },
+   "status": "wartet"
+  },
   "Roswall": {
    "erste": {
     "fraktion": "SPD",
@@ -49936,6 +52350,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rudling"
    },
    "status": "ausgelassen"
+  },
+  "Ruhus": {
+   "beleg": "In diesem Sinne wünsche ich uns allen Ruhus Beal Lidet und ein gesegnetes Weihnachtsfest.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Awet Tesfaiesus"
+   },
+   "form": "Ruhus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ruhus"
+   },
+   "status": "wartet"
   },
   "Rumgealber": {
    "beleg": "Das Rumgealber, das Getue, diese Zwischenrufe – ich hoffe, die Menschen sehen das –: So verhält man sich nicht als anständiger Konservativer, meine Damen und Herren.",
@@ -50093,6 +52523,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/R%C3%A4wel"
    },
    "status": "ausgelassen"
+  },
+  "Röllig": {
+   "beleg": "Von den abgegebenen Stimmen entfielen auf Mario Röllig für die CDU/CSU – ordentliches Mitglied – 412 Jastimmen, 90 Neinstimmen, 38 Enthaltungen, 11 ungültige Stimmen, auf Arnold…",
+   "erste": {
+    "name": "Bodo Ramelow",
+    "rolle": "Vizepräsident"
+   },
+   "form": "Röllig",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/R%C3%B6llig"
+   },
+   "status": "wartet"
   },
   "Rörtgen": {
    "erste": {
@@ -50471,6 +52917,22 @@
    },
    "status": "ausgelassen"
   },
+  "SPD-Automobilexperte": {
+   "beleg": "Ihr SPD-Automobilexperte Karl Lauterbach hat doch allen Ernstes behauptet, es räche sich jetzt, dass die Konzernspitze von Ford kaum in Elektroautos investiert habe.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marc Bernhard"
+   },
+   "form": "SPD-Automobilexperte",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/SPD-Automobilexperte"
+   },
+   "status": "ausgelassen"
+  },
   "SPD-Bauministerin": {
    "beleg": "Die Genossin Geywitz, SPD-Bauministerin in der letzten Wahlperiode, hatte mantraartig 400 000 Wohnungen – ich glaube sogar, pro Jahr – vor sich her getragen.",
    "erste": {
@@ -50500,6 +52962,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/SPD-Dienstherrin"
+   },
+   "status": "ausgelassen"
+  },
+  "SPD-Helferindustrie": {
+   "beleg": "Profitiert da etwa jemand, vielleicht die SPD-Helferindustrie,",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "SPD-Helferindustrie",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/SPD-Helferindustrie"
    },
    "status": "ausgelassen"
   },
@@ -50806,6 +53284,22 @@
    },
    "status": "ausgelassen"
   },
+  "Sanktionsrepertoire": {
+   "beleg": "Und das gesamte Sanktionsrepertoire, das die Europäische Union in gemeinsamer Anstrengung beschlossen hat – danke an den Bundesinnenminister, dass er sich in diesen Fragen mit…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Fiedler"
+   },
+   "form": "Sanktionsrepertoire",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sanktionsrepertoire"
+   },
+   "status": "wartet"
+  },
   "Santos-Wintz (Name)": {
    "erste": {
     "fraktion": "SPD",
@@ -51106,6 +53600,22 @@
    },
    "status": "ausgelassen"
   },
+  "Schaltknüppel": {
+   "beleg": "Sie solle – Zitat – den Schaltknüppel mit Gefühl anfassen wie bei ihrem Freund.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Schaltknüppel",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schaltkn%C3%BCppel"
+   },
+   "status": "wartet"
+  },
   "Schariagesellschaft": {
    "beleg": "– ist die Integration in solch eine Schariagesellschaft perfekt – ein einziger Etikettenschwindel!",
    "erste": {
@@ -51209,6 +53719,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schauspieltechnik"
    },
    "status": "ausgelassen"
+  },
+  "Schaustellerkultur": {
+   "beleg": "…hinaus: Die Vernetzung und Weiterentwicklung des Kunsthandwerks im Erzgebirge und die Schaustellerkultur auf Volksfesten in Deutschland sind schon Teil des immateriellen Weltkulturerbes der…",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Gregor Gysi"
+   },
+   "form": "Schaustellerkultur",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schaustellerkultur"
+   },
+   "status": "wartet"
   },
   "Scheidungsfolgenvereinbarung": {
    "erste": {
@@ -51398,6 +53924,22 @@
    },
    "status": "ausgelassen"
   },
+  "Schiffseinziehung": {
+   "beleg": "…und SPD, unter anderem neue Straftatbestände, Schiffskontrollen und die Prüfung von Schiffseinziehungen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Anna Rathert"
+   },
+   "form": "Schiffseinziehungen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schiffseinziehung"
+   },
+   "status": "wartet"
+  },
   "Schiffsinspektion": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -51555,6 +54097,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schloss-Spiel"
    },
    "status": "ausgelassen"
+  },
+  "Schmalzkuchen": {
+   "beleg": "Bei aller Liebe, aber wo in der Weihnachtsgeschichte steht irgendetwas von Flammlachs und Schmalzkuchen?",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Franziska Kersten"
+   },
+   "form": "Schmalzkuchen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schmalzkuchen"
+   },
+   "status": "wartet"
   },
   "Schmuggelkriminalität": {
    "erste": {
@@ -52295,6 +54853,22 @@
    },
    "status": "wartet"
   },
+  "Schwurbelwort": {
+   "beleg": "…aber vorschreiben, wen sie auf ihre Listen wählen dürfen, verbrämt mit dem linken Schwurbelwort „Parität“.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Markus Matzerath"
+   },
+   "form": "Schwurbelwort",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schwurbelwort"
+   },
+   "status": "wartet"
+  },
   "Schöffengesetz": {
    "beleg": "Dafür müssen wir das Schöffengesetz, das Notargesetz, aber auch das Deutsche Richtergesetz anpassen.",
    "erste": {
@@ -52410,6 +54984,22 @@
    },
    "status": "ausgelassen"
   },
+  "Seavers": {
+   "beleg": "Der vor wenigen Tagen verstorbene Schauspieler Lee Majors, der Colt Seavers aus „Ein Colt für alle Fälle“, ist genauso eine Figur.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Seavers",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Seavers"
+   },
+   "status": "wartet"
+  },
   "Sechs-plus-sechs-Systematik": {
    "beleg": "Die Sechs-plus-sechs-Systematik bleibt also im Wesentlichen bestehen.",
    "erste": {
@@ -52423,6 +55013,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sechs-plus-sechs-Systematik"
+   },
+   "status": "ausgelassen"
+  },
+  "Security-Unternehmen": {
+   "beleg": "…sondern auch die regionale Kreativwirtschaft oder aber die Catering- oder Security-Unternehmen vor Ort.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Holger Mann"
+   },
+   "form": "Security-Unternehmen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Security-Unternehmen"
    },
    "status": "ausgelassen"
   },
@@ -52674,6 +55280,22 @@
    },
    "status": "wartet"
   },
+  "Selbstdarstellungsfiasko": {
+   "beleg": "…Selbstbeweihräucherung tatsächlich hinterrücks sabotieren, dieses behindertenpolitische Selbstdarstellungsfiasko werden wir beenden:",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Selbstdarstellungsfiasko",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Selbstdarstellungsfiasko"
+   },
+   "status": "wartet"
+  },
   "Selbstdarstellungszwecke": {
    "beleg": "Die Opfer zu Selbstdarstellungszwecken zu instrumentalisieren und die Täter zu hofieren – na, schönen Dank auch!",
    "erste": {
@@ -52883,6 +55505,38 @@
    },
    "status": "ausgelassen"
   },
+  "Serienfigur": {
+   "beleg": "…dass Geschichten aus Deutschland entstehen und international erfolgreich sind, damit Serienfiguren geschaffen werden, an die sich die Menschen so gerne erinnern wie an Colt Seavers.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Serienfiguren",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Serienfigur"
+   },
+   "status": "wartet"
+  },
+  "Serienheld": {
+   "beleg": "Manche Serienhelden aus dem Fernsehen vergisst man nicht.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Serienhelden",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Serienheld"
+   },
+   "status": "wartet"
+  },
   "Serienlandschaft": {
    "beleg": "…Sie den Anbietern damit, sich der vollen Verantwortung für eine vielfältige Film- und Serienlandschaft zu entziehen.",
    "erste": {
@@ -52981,6 +55635,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Serviettenhersteller"
+   },
+   "status": "wartet"
+  },
+  "Seuring": {
+   "beleg": "…Homogenisierung, schulische Leistungen und soziale Bildungsungleichheit“ von Esser und Seuring ergibt sich, dass die Differenzierung der Bildungssysteme nach den kognitiven…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Gereon Bollmann"
+   },
+   "form": "Seuring",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Seuring"
    },
    "status": "wartet"
   },
@@ -53414,6 +56084,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21105.pdf",
     "titel": "Protokoll der 105. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Skrupellosere"
+   },
+   "status": "ausgelassen"
+  },
+  "Smart-Home-System": {
+   "beleg": "…sollte es egal sein, von welcher Marke mein Auto ist, welche Wallbox ich habe, welches Smart-Home-System ich besitze und – noch wichtiger – bei welchem Stromanbieter ich bin.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Smart-Home-System",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Smart-Home-System"
    },
    "status": "ausgelassen"
   },
@@ -54802,6 +57488,22 @@
    },
    "status": "ausgelassen"
   },
+  "Spritpreisexplosion": {
+   "beleg": "Wir wollen die Spritpreisexplosion zum Jahreswechsel verhindern.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Spritpreisexplosion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Spritpreisexplosion"
+   },
+   "status": "wartet"
+  },
   "Sprötau": {
    "erste": {
     "fraktion": "AfD",
@@ -55808,6 +58510,22 @@
    },
    "status": "wartet"
   },
+  "Stolperei": {
+   "beleg": "Unstrittig – Sie dürften das auch bei dieser peinlichen Stolperei Ihres Ministerpräsidenten in Sachsen-Anhalt aufgrund des Rechts des öffentlich-rechtlichen Rundfunks bemerkt…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carsten Müller"
+   },
+   "form": "Stolperei",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stolperei"
+   },
+   "status": "wartet"
+  },
   "Strafbarkeitsalter": {
    "erste": {
     "fraktion": "AfD",
@@ -56164,6 +58882,22 @@
    },
    "status": "ausgelassen"
   },
+  "Studienglück": {
+   "beleg": "…damit, dass junge Inderinnen und Inder im Ausland ihr berufliches Glück oder auch ihr Studienglück suchen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Jürgen Hardt"
+   },
+   "form": "Studienglück",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Studiengl%C3%BCck"
+   },
+   "status": "wartet"
+  },
   "Studierendenwohnheimplatz": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -56260,6 +58994,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Subventionsprofitinteresse"
    },
    "status": "ausgelassen"
+  },
+  "Subventionsregel": {
+   "beleg": "…beispielsweise Kapitel 11 des Vertrages liest, stellt fest, dass die dort vereinbarten Subventionsregeln ausdrücklich von der vertraglichen Streitbeilegung ausgenommen sind.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Malte Kaufmann"
+   },
+   "form": "Subventionsregeln",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Subventionsregel"
+   },
+   "status": "wartet"
   },
   "Subventionswünsch": {
    "erste": {
@@ -56851,6 +59601,22 @@
    },
    "status": "ausgelassen"
   },
+  "Talkshowanteil": {
+   "beleg": "…die hier neben uns sitzt: Sie wurde mit 28 Prozent gewählt, hat aber 43 Prozent der Talkshowanteile.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "René Springer"
+   },
+   "form": "Talkshowanteile",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Talkshowanteil"
+   },
+   "status": "wartet"
+  },
   "Tallinner": {
    "beleg": "– Heute können wir aus dem Bundestag die Botschaft in das Tallinner Schloss zurücksenden: Wir erfüllen den Auftrag.",
    "erste": {
@@ -57414,6 +60180,22 @@
    },
    "status": "ausgelassen"
   },
+  "Teilzeitverteidiger": {
+   "beleg": "Und weil wir keine Teilzeitverteidiger unserer christlichen Werte sind, kennen wir auch, anders als andere Antragsteller, den Unterschied zwischen Advents- und Weihnachtsmusik,…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Teilzeitverteidiger",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Teilzeitverteidiger"
+   },
+   "status": "wartet"
+  },
   "Telekom-Mast": {
    "erste": {
     "fraktion": "AfD",
@@ -57565,6 +60347,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tesfay"
+   },
+   "status": "wartet"
+  },
+  "Teske": {
+   "beleg": "– Seine langjährigen Erfahrungen hat Teske in einem Buch festgehalten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Bernd Baumann"
+   },
+   "form": "Teske",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Teske"
    },
    "status": "wartet"
   },
@@ -57983,6 +60781,38 @@
    },
    "status": "ausgelassen"
   },
+  "Tiktok-Algorithmus": {
+   "beleg": "Es mag jetzt auch nicht ganz in den Tiktok-Algorithmus passen, aber die Wahrheit ist: Von russischen Verhältnissen sind wir in der Bundesrepublik Deutschland Gott sei Dank…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Henri Schmidt"
+   },
+   "form": "Tiktok-Algorithmus",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tiktok-Algorithmus"
+   },
+   "status": "ausgelassen"
+  },
+  "Tiktok-Feed": {
+   "beleg": "…es ist eine gesamtgesellschaftliche Aufgabe – von Schulhöfen, über Moscheen, bis in die Tiktok-Feeds –, dafür zu sorgen, dass muslimische und deutsche Identitäten nicht als Gegensätze,…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Tiktok-Feeds",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tiktok-Feed"
+   },
+   "status": "ausgelassen"
+  },
   "Tiktok-Ideologe": {
    "beleg": "Und dann stoßen genau in diese Lücke Hassprediger und Tiktok-Ideologen.",
    "erste": {
@@ -58040,6 +60870,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tiktok-Seifenoper"
    },
    "status": "ausgelassen"
+  },
+  "Tilgungskonzept": {
+   "beleg": "Eine verbindliche Verschuldungsobergrenze und ein belastbares Tilgungskonzept wären aus meiner Sicht hierfür notwendige Voraussetzungen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Esther Dilcher"
+   },
+   "form": "Tilgungskonzept",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tilgungskonzept"
+   },
+   "status": "wartet"
   },
   "Tink": {
    "beleg": "– Papierbons produziert – Anbieter wie anybill und Tink bestätigen das –, und überwiegend sind diese Bons tatsächlich Sondermüll.",
@@ -58721,6 +61567,22 @@
    },
    "status": "ausgelassen"
   },
+  "Trimburg": {
+   "beleg": "…etwa der Christkindlmarkt in Kirchheim bei München oder der Markt im unterfränkischen Trimburg.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Trimburg",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Trimburg"
+   },
+   "status": "wartet"
+  },
   "Trisomie-Entscheidung": {
    "erste": {
     "fraktion": "Die Linke",
@@ -59101,6 +61963,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21092.pdf",
     "titel": "Protokoll der 92. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/UEFA-Direktorin"
+   },
+   "status": "ausgelassen"
+  },
+  "UHF-Spektrum": {
+   "beleg": "Die drahtlosen Mikrofone auf jeder Bühne und das Antennenfernsehen nutzen das UHF-Spektrum – ein Aspekt, den ich im Rahmen dieser Novelle hervorheben möchte.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jeanne Dillschneider"
+   },
+   "form": "UHF-Spektrum",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/UHF-Spektrum"
    },
    "status": "ausgelassen"
   },
@@ -60557,6 +63435,22 @@
    },
    "status": "ausgelassen"
   },
+  "VEB-Fahrzeugbau": {
+   "beleg": "Wir kommen dem VEB-Fahrzeugbau wieder ein Stück näher.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Leif-Erik Holm"
+   },
+   "form": "VEB-Fahrzeugbau",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/VEB-Fahrzeugbau"
+   },
+   "status": "ausgelassen"
+  },
   "VITREA": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -60622,6 +63516,22 @@
    },
    "status": "ausgelassen"
   },
+  "Vaunet": {
+   "beleg": "Die Branchenvertreter von Bitkom und Vaunet – Ihre Experten in der Anhörung – haben Ihnen doch klar zu verstehen gegeben, dass wahrscheinlich das Gegenteil von dem geschehen…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "Vaunet",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vaunet"
+   },
+   "status": "wartet"
+  },
   "Vega-C": {
    "erste": {
     "name": "Dorothee Bär",
@@ -60633,6 +63543,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vega-C"
+   },
+   "status": "ausgelassen"
+  },
+  "Vehicle-to-Grid-Vertrag": {
+   "beleg": "Ziel muss sein, dass der Abschluss eines Vehicle-to-Grid-Vertrages genauso einfach ist wie der Abschluss eines Stromvertrages.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Vanessa Zobel"
+   },
+   "form": "Vehicle-to-Grid-Vertrages",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vehicle-to-Grid-Vertrag"
    },
    "status": "ausgelassen"
   },
@@ -60707,6 +63633,38 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verbl%C3%B6dungs-NGOs"
    },
    "status": "ausgelassen"
+  },
+  "Verblödungsprogramm": {
+   "beleg": "…Hochschulen sind der freien Wissenschaft verpflichtet und nicht der Durchsetzung linker Verblödungsprogramme.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ingo Hahn"
+   },
+   "form": "Verblödungsprogramme",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verbl%C3%B6dungsprogramm"
+   },
+   "status": "wartet"
+  },
+  "Verbotsschleife": {
+   "beleg": "Sie will raus aus der „Verbotsschleife“ und rein in die „Optionenschleife“.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Agnes Conrad"
+   },
+   "form": "Verbotsschleife",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verbotsschleife"
+   },
+   "status": "wartet"
   },
   "Verbraucherschutzlücke": {
    "beleg": "…Schmidt (BÜNDNIS 90/DIE GRÜNEN): Hat die Bundesregierung Kenntnis von den berichteten Verbraucherschutzlücken in Bezug auf die reformierte staatlich geförderte private Altersvorsorge, unter anderem…",
@@ -61018,6 +63976,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verf%C3%BCgbarkeitszeitraum"
    },
    "status": "ausgelassen"
+  },
+  "Verfügungsmonopol": {
+   "beleg": "In einer freiheitlichen Ordnung kann es zudem zu Recht kein Verfügungsmonopol des Staates über Wohnraum geben und damit auch kein entsprechendes Recht.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sebastian Steineke"
+   },
+   "form": "Verfügungsmonopol",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verf%C3%BCgungsmonopol"
+   },
+   "status": "wartet"
   },
   "Vergabekette": {
    "erste": {
@@ -61364,6 +64338,22 @@
    },
    "status": "ausgelassen"
   },
+  "Vermieterschutz": {
+   "beleg": "…auch ganz eindeutig selbst, dass es Ihnen gar nicht so sehr um Mieterschutz, sondern um Vermieterschutz geht, und das ist das eigentliche Problem.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Caren Lay"
+   },
+   "form": "Vermieterschutz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vermieterschutz"
+   },
+   "status": "wartet"
+  },
   "Vermietungsmodell": {
    "erste": {
     "fraktion": "SPD",
@@ -61508,6 +64498,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verschrottungsanreiz"
+   },
+   "status": "wartet"
+  },
+  "Verschuldungsgesetz": {
+   "beleg": "Deshalb lehnen wir nicht nur das Verschuldungsgesetz ab, sondern genauso die Entschließungen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Verschuldungsgesetz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verschuldungsgesetz"
    },
    "status": "wartet"
   },
@@ -62135,6 +65141,22 @@
    },
    "status": "ausgelassen"
   },
+  "Vierfaserregelung": {
+   "beleg": "Mit der Vierfaserregelung können mehrere Anbieter dieselbe Wohnung technisch erreichen, ohne dass neue Kabel gezogen werden müssen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Carolin Wagner"
+   },
+   "form": "Vierfaserregelung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vierfaserregelung"
+   },
+   "status": "wartet"
+  },
   "Vierraumkonzept": {
    "erste": {
     "fraktion": "AfD",
@@ -62305,6 +65327,22 @@
    },
    "status": "ausgelassen"
   },
+  "Vollausbaurecht": {
+   "beleg": "…für alle Mieterinnen und Mieter, beziehen Sie sich auf § 144 des Gesetzentwurfs, das Vollausbaurecht.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Johannes Schätzl"
+   },
+   "form": "Vollausbaurecht",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vollausbaurecht"
+   },
+   "status": "wartet"
+  },
   "Vollkrankenversicherung": {
    "erste": {
     "fraktion": "AfD",
@@ -62335,6 +65373,22 @@
    },
    "status": "wartet"
   },
+  "Vollmöblierung": {
+   "beleg": "Aber Ihr Gesetz erlaubt jetzt für eine Vollmöblierung, was das auch immer sein mag – vielleicht ein alter Ikea-Schrank und ein Bett von „Kleinanzeigen“ –,",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Caren Lay"
+   },
+   "form": "Vollmöblierung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vollm%C3%B6blierung"
+   },
+   "status": "wartet"
+  },
   "Vollschaden": {
    "beleg": "Deswegen sind Sie beide gleichermaßen ein Vollschaden für die Demokratie in Deutschland, meine Damen und Herren.",
    "erste": {
@@ -62348,6 +65402,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vollschaden"
+   },
+   "status": "wartet"
+  },
+  "Vollständigkeitsfiktion": {
+   "beleg": "Wir verkürzen die Genehmigungsfiktion und führen eine Vollständigkeitsfiktion ein.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Hansjörg Durz"
+   },
+   "form": "Vollständigkeitsfiktion",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vollst%C3%A4ndigkeitsfiktion"
    },
    "status": "wartet"
   },
@@ -62723,6 +65793,22 @@
    },
    "status": "ausgelassen"
   },
+  "Völkerrechtsvorwand": {
+   "beleg": "…dann hier die Argumentation von ganz links und ganz rechts hören, dass es vermeintlich Völkerrechtsvorwände gibt, dann möchte ich den Perspektivwechsel aus Sicht des Kremls machen: Was müsste ich…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Tobias Winkler"
+   },
+   "form": "Völkerrechtsvorwände",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/V%C3%B6lkerrechtsvorwand"
+   },
+   "status": "wartet"
+  },
   "WABEO": {
    "beleg": "Die Organisation WABEO ist eine Initiative zur Wahlbeobachtung, überparteilich und ehrenamtlich tätig.",
    "erste": {
@@ -62782,6 +65868,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wachdienstgesetz"
    },
    "status": "ausgelassen"
+  },
+  "Wachstumsabkommen": {
+   "beleg": "Deswegen ist dieses Abkommen auch ein Wachstumsabkommen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Tilman Kuban"
+   },
+   "form": "Wachstumsabkommen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wachstumsabkommen"
+   },
+   "status": "wartet"
   },
   "Wachstumsfinanzierungsrunde": {
    "erste": {
@@ -63250,6 +66352,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wehrunfähigkeit": {
+   "beleg": "…schwebt dabei weiter über uns, während wir uns in den Bankrott und damit in die Wehrunfähigkeit rüsten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Beatrix von Storch"
+   },
+   "form": "Wehrunfähigkeit",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wehrunf%C3%A4higkeit"
+   },
+   "status": "wartet"
+  },
   "Weichenverbindung": {
    "beleg": "– schnellere Weichen in Stelle – eine neue Weichenverbindung im Rangierbahnhof Maschen – fünf neue Überleitstellen, darunter in Radbruch – neuer Lärmschutz auf über…",
    "erste": null,
@@ -63312,6 +66430,22 @@
    },
    "status": "wartet"
   },
+  "Weihnachtsliedgut": {
+   "beleg": "Die AfD-Fraktion beantragt heute die Aufnahme des deutschen Weihnachtsliedgutes in das Immaterielle Kulturerbe der UNESCO.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Weihnachtsliedgutes",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsliedgut"
+   },
+   "status": "ausgelassen"
+  },
   "Weihnachtsmarktbesucherin": {
    "beleg": "…ich aber zum Ausdruck bringen, dass laut den Zahlen jedes Jahr ungefähr 170 Millionen Weihnachtsmarktbesucherinnen und -besucher zu verzeichnen sind.",
    "erste": {
@@ -63342,6 +66476,38 @@
    },
    "status": "ausgelassen"
   },
+  "Weihnachtsmusik": {
+   "beleg": "…kennen wir auch, anders als andere Antragsteller, den Unterschied zwischen Advents- und Weihnachtsmusik, meine Damen und Herren.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "Weihnachtsmusik",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsmusik"
+   },
+   "status": "ausgelassen"
+  },
+  "Weihnachtsmärke": {
+   "beleg": "…hat erst am 15.12.2026 auf X etwas zu den Beton- und Sicherheitshochburgen, die unsere Weihnachtsmärke heute darstellen geschrieben.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Rainer Rothfuß"
+   },
+   "form": "Weihnachtsmärke",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsm%C3%A4rke"
+   },
+   "status": "ausgelassen"
+  },
   "Weihnachtsshow": {
    "beleg": "Das ist einfach nur eine billige politische Weihnachtsshow.",
    "erste": {
@@ -63358,6 +66524,22 @@
    },
    "status": "wartet"
   },
+  "Weihnachtssingen": {
+   "beleg": "weil wir gerade das Weihnachtssingen unter der Kuppel hatten.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Katalin Gennburg"
+   },
+   "form": "Weihnachtssingen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtssingen"
+   },
+   "status": "ausgelassen"
+  },
   "Weihnachtssternwerbekampagne": {
    "erste": {
     "fraktion": "AfD",
@@ -63371,6 +66553,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtssternwerbekampagne"
    },
    "status": "ausgelassen"
+  },
+  "Weihnachtsthema": {
+   "beleg": "Schnelles Internet steht bei uns allen auf dem Wunschzettel – ich folge ein bisschen dem Weihnachtsthema meiner Kollegin Rebecca Lenhard –; aber auch vor Weihnachten müssen wir ein bisschen den…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Jeanne Dillschneider"
+   },
+   "form": "Weihnachtsthema",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsthema"
+   },
+   "status": "wartet"
   },
   "Weihwasserbecken": {
    "erste": {
@@ -63614,6 +66812,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wenn-dann-Rechnung"
    },
    "status": "ausgelassen"
+  },
+  "Wenzelsmarkt": {
+   "beleg": "Die Anfänge des Bautzener Wenzelsmarkts gehen auf das Jahr 1384 zurück.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Wenzelsmarkts",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wenzelsmarkt"
+   },
+   "status": "wartet"
   },
   "Werbebotschafter": {
    "erste": {
@@ -64280,6 +67494,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wirtschaftshindernis": {
+   "beleg": "Noch wichtiger wäre es aber, dass Sie endlich die Wirtschaftshindernisse im eigenen Land, in Deutschland, abbauen!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Malte Kaufmann"
+   },
+   "form": "Wirtschaftshindernisse",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wirtschaftshindernis"
+   },
+   "status": "wartet"
+  },
   "Wirtschaftsverwaltungsgericht": {
    "erste": null,
    "protokoll": {
@@ -64514,6 +67744,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wohnraumagentur": {
+   "beleg": "…Quotenregelungen in öffentlich geförderten Bauprojekten oder soziale Wohnraumagenturen, die diesen Menschen helfen, Zugang zu einer eigenen Wohnung zu finden.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sylvia Rietenberg"
+   },
+   "form": "Wohnraumagenturen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wohnraumagentur"
+   },
+   "status": "wartet"
+  },
   "Wohnraumarisierung": {
    "erste": {
     "fraktion": "Die Linke",
@@ -64555,6 +67801,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wohnraumstrategie"
    },
    "status": "ausgelassen"
+  },
+  "Wohnungslosenverband": {
+   "beleg": "Seit vielen Jahren fordern Mieter- und Wohnungslosenverbände hier eine Verbesserung.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Caren Lay"
+   },
+   "form": "Wohnungslosenverbände",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wohnungslosenverband"
+   },
+   "status": "wartet"
   },
   "Wokeness-Fantasie": {
    "erste": {
@@ -64925,6 +68187,22 @@
    },
    "status": "ausgelassen"
   },
+  "Yılmaz": {
+   "beleg": "Und wer Yılmaz heißt und nicht Müller, wird oft gar nicht erst zur Besichtigung eingeladen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Carmen Wegge"
+   },
+   "form": "Yılmaz",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Y%C4%B1lmaz"
+   },
+   "status": "wartet"
+  },
   "ZDF-Hitparade": {
    "erste": {
     "fraktion": "AfD",
@@ -64979,6 +68257,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ZIM-f%C3%B6rdern"
    },
    "status": "ausgelassen"
+  },
+  "Zahlknecht": {
+   "beleg": "…vor allem die mit Benziner und Diesel, und die Wirtschaft mit den Lkw sind die Zahlknechte der Regierung.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Wolfgang Wiehle"
+   },
+   "form": "Zahlknechte",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zahlknecht"
+   },
+   "status": "wartet"
   },
   "Zahlmeisterpolitik": {
    "beleg": "– Das ist Ihre traurige Zahlmeisterpolitik auf Kosten des deutschen Steuerzahlers.",
@@ -65204,6 +68498,22 @@
    },
    "status": "wartet"
   },
+  "Zellwerk": {
+   "beleg": "Es ist das erste eigene Zellwerk eines europäischen Autobauers, mitten in meinem Wahlkreis.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Dunja Kreiser"
+   },
+   "form": "Zellwerk",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zellwerk"
+   },
+   "status": "wartet"
+  },
   "Zentralisierungsdividende": {
    "beleg": "Für den Staat eröffnet sie die Chance auf eine echte Zentralisierungsdividende.",
    "erste": {
@@ -65288,6 +68598,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zettelwust"
    },
    "status": "ausgelassen"
+  },
+  "Zielerreichungsquote": {
+   "beleg": "…wurden tatsächlich nur noch etwa 207 000 Wohneinheiten fertiggestellt; gemessen an der Zielerreichungsquote von 400 000 Wohnungen pro Jahr eine blamable Bilanz.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Zielerreichungsquote",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zielerreichungsquote"
+   },
+   "status": "wartet"
   },
   "Zielvereinbarungsperiode": {
    "erste": null,
@@ -65510,6 +68836,22 @@
    },
    "status": "ausgelassen"
   },
+  "Zollsenkungsabkommen": {
+   "beleg": "…Wiener sagen: Es ist aus unserer grünen Sicht ganz zentral, dass das Ganze nicht nur ein Zollsenkungsabkommen ist.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sandra Detzer"
+   },
+   "form": "Zollsenkungsabkommen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zollsenkungsabkommen"
+   },
+   "status": "wartet"
+  },
   "Zolltour": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -65580,6 +68922,22 @@
    },
    "status": "wartet"
   },
+  "Zufahrtssperre": {
+   "beleg": "Heute gehören massive Betonbarrieren, Zufahrtssperren, Sicherheitsdienste und sogar Polizisten mit Maschinenpistolen zum Erscheinungsbild.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "Zufahrtssperren",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zufahrtssperre"
+   },
+   "status": "wartet"
+  },
   "Zufallsenergielobby": {
    "erste": {
     "fraktion": "AfD",
@@ -65646,6 +69004,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zugtrasse"
+   },
+   "status": "wartet"
+  },
+  "Zukaufteil": {
+   "beleg": "…dass früher aus Managementetagen Sätze fielen wie: Die Batterie für Elektroautos ist ein Zukaufteil wie der Reifen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Zukaufteil",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zukaufteil"
    },
    "status": "wartet"
   },
@@ -65856,6 +69230,22 @@
    },
    "status": "ausgelassen"
   },
+  "Zuschauerland": {
+   "beleg": "Wir wollen nicht nur Zuschauerland, wir wollen Produktionsland sein.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Anja Weisgerber"
+   },
+   "form": "Zuschauerland",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zuschauerland"
+   },
+   "status": "wartet"
+  },
   "Zuschlagsquote": {
    "beleg": "Insbesondere die zuletzt auf rund zwei Prozent gesunkenen Zuschlagsquoten verdeutlichen die akute Problematik: Die hohen Anforderungen an Sicherheitsleistungen binden erhebliche…",
    "erste": null,
@@ -65931,6 +69321,22 @@
    },
    "status": "ausgelassen"
   },
+  "Zutrittsgenehmigung": {
+   "beleg": "…darauf nehmen, dass nur ihr genehme Pressevertreter oder Mitarbeiter der MdBs die Zutrittsgenehmigung für den Bundestag erhalten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Steffen Janich"
+   },
+   "form": "Zutrittsgenehmigung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zutrittsgenehmigung"
+   },
+   "status": "wartet"
+  },
   "Zuträge": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -65983,6 +69389,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zuweisungsprozess"
    },
    "status": "ausgelassen"
+  },
+  "Zwangsdurchsetzung": {
+   "beleg": "wenn es um die Zwangsdurchsetzung Ihrer Fantastereien geht.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jan Feser"
+   },
+   "form": "Zwangsdurchsetzung",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zwangsdurchsetzung"
+   },
+   "status": "wartet"
   },
   "Zwangsfahrt": {
    "erste": null,
@@ -66848,6 +70270,22 @@
    },
    "status": "ausgelassen"
   },
+  "chauvinistisch-nationalistisch": {
+   "beleg": "…für alle, das ist der Punkt, aber eben nicht das, was Sie betreiben, nämlich chauvinistisch-nationalistischer Missbrauch dieses Themas gegen Muslime.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "chauvinistisch-nationalistischer",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/chauvinistisch-nationalistisch"
+   },
+   "status": "ausgelassen"
+  },
   "christlich-konservativ-nationalistisch": {
    "erste": {
     "fraktion": "SPD",
@@ -67319,6 +70757,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/dreitausendste"
    },
    "status": "ausgelassen"
+  },
+  "drittmittelgefördert": {
+   "beleg": "Sämtliche drittmittelgeförderte Projekte durchlaufen strenge Peer-Review-Verfahren durch unabhängige Gutachterinnen und Gutachter.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Maja Wallstein"
+   },
+   "form": "drittmittelgeförderte",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/drittmittelgef%C3%B6rdert"
+   },
+   "status": "wartet"
   },
   "drüberschlittern": {
    "erste": {
@@ -68356,6 +71810,22 @@
    },
    "status": "ausgelassen"
   },
+  "hellgelb": {
+   "beleg": "In der Abgeordnetenlobby erhalten Sie eine Stimmkarte in der Farbe Hellgelb für die Wahl der Mitglieder der Stiftung „Humanitäre Hilfe für durch Blutprodukte HIV-infizierte…",
+   "erste": {
+    "name": "Josephine Ortleb",
+    "rolle": "Vizepräsidentin"
+   },
+   "form": "Hellgelb",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hellgelb"
+   },
+   "status": "wartet"
+  },
   "heranschmeißen": {
    "erste": {
     "fraktion": "AfD",
@@ -68443,6 +71913,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21099.pdf",
     "titel": "Protokoll der 99. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/herumzuheulen"
+   },
+   "status": "wartet"
+  },
+  "herunterbitten": {
+   "beleg": "Ansonsten würde ich alternativ vorschlagen, dass wir Vicky Leandros herunterbitten.",
+   "erste": {
+    "name": "Bodo Ramelow",
+    "rolle": "Vizepräsident"
+   },
+   "form": "herunterbitten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/herunterbitten"
    },
    "status": "wartet"
   },
@@ -68562,6 +72048,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21109.pdf",
     "titel": "Protokoll der 109. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hinterherbaut"
+   },
+   "status": "wartet"
+  },
+  "hinweggebastelt": {
+   "beleg": "Hier haben Sie das weitgehend über die Köpfe der Länder hinweggebastelt.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Götz Frömming"
+   },
+   "form": "hinweggebastelt",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hinweggebastelt"
    },
    "status": "wartet"
   },
@@ -69090,6 +72592,22 @@
    },
    "status": "wartet"
   },
+  "katholoscher": {
+   "beleg": "Freikirchliche Gemeinden in Leipzig, die beschmiert und beschädigt werden, ein katholoscher Gottesdienst in Hanau, auf den mit Stahlkugeln geschossen wird, ein Mann, der in…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Johannes Volkmann"
+   },
+   "form": "katholoscher",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/katholoscher"
+   },
+   "status": "wartet"
+  },
   "kerkeling-wird-stargast-afd-politiker-muessen-draussen-bleiben": {
    "erste": null,
    "protokoll": {
@@ -69424,6 +72942,22 @@
    },
    "status": "ausgelassen"
   },
+  "links-kollektivistisch": {
+   "beleg": "Stattdessen hat sie sich mit dem Eifer des Konvertiten dem links-kollektivistischen Projekt der Antidiskriminierung verschrieben.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Fabian Jacobi"
+   },
+   "form": "links-kollektivistischen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/links-kollektivistisch"
+   },
+   "status": "ausgelassen"
+  },
   "links-migrantisch": {
    "erste": {
     "fraktion": "AfD",
@@ -69645,6 +73179,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/mi-mi-mi"
    },
    "status": "ausgelassen"
+  },
+  "migrantisiert": {
+   "beleg": "…ein Problem auf vielen anderen Baustellen, wo eben genau die Notlage von Menschen, die migrantisiert sind, die zum Teil keine deutsche Staatsangehörigkeit haben, die hierher zum Arbeiten…",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Sonja Lemke"
+   },
+   "form": "migrantisiert",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/migrantisiert"
+   },
+   "status": "wartet"
   },
   "mindertief": {
    "erste": {
@@ -69902,6 +73452,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21114.pdf",
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/netzf%C3%A4hig"
+   },
+   "status": "wartet"
+  },
+  "neunmalschlau": {
+   "beleg": "Wir brauchen keine neunmalschlauen Politiker, sondern wir brauchen endlich wieder –",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Leif-Erik Holm"
+   },
+   "form": "neunmalschlauen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/neunmalschlau"
    },
    "status": "wartet"
   },
@@ -70281,6 +73847,22 @@
    },
    "status": "wartet"
   },
+  "random": {
+   "beleg": "random irgendwo in Deutschland für 500 Millionen Euro ein neues Werk zu errichten.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "random",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/random"
+   },
+   "status": "wartet"
+  },
   "raushilft": {
    "beleg": "…hofft jetzt auf den schwarzen Schwan, auf irgendein Ereignis, das ihm aus dieser Nummer raushilft.",
    "erste": {
@@ -70477,6 +74059,22 @@
    },
    "status": "ausgelassen"
   },
+  "reinstellen": {
+   "beleg": "Da werden ein Bett, ein Stuhl, ein Tisch reingestellt und dafür mehrere Hundert Euro Aufschlag verlangt.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lukas Benner"
+   },
+   "form": "reingestellt",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/reinstellen"
+   },
+   "status": "wartet"
+  },
   "reinzuplärren": {
    "erste": {
     "name": "Andrea Lindholz",
@@ -70598,6 +74196,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/rumdiskutieren"
    },
    "status": "ausgelassen"
+  },
+  "rumgeheult": {
+   "beleg": "Gerade eben hat die Mimosenpartei für Deutschland rumgeheult, weil zu wenig deutsche Weihnachtslieder auf Weihnachtsmärkten gesungen werden.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Maik Brückner"
+   },
+   "form": "rumgeheult",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/rumgeheult"
+   },
+   "status": "wartet"
   },
   "rumgetippt": {
    "erste": null,
@@ -71793,6 +75407,22 @@
    },
    "status": "ausgelassen"
   },
+  "umhertragen": {
+   "beleg": "…wie „Freiheit“ und „Menschenwürde“ werden wie Heiligenbilder vor einer Prozession umhergetragen und zu allen möglichen Anlässen rituell angerufen, aber oftmals nicht mehr verstanden.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Fabian Jacobi"
+   },
+   "form": "umhergetragen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/umhertragen"
+   },
+   "status": "wartet"
+  },
   "unabschiebbar": {
    "beleg": "…mit aller Kraft, eine Wende zu verhindern, indem man die Leute so schnell wie möglich unabschiebbar macht – zuletzt wieder ein Höchststand von über 330 000 Einbürgerungen, vor allem Syrer,…",
    "erste": {
@@ -71936,6 +75566,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/unterperformen"
    },
    "status": "ausgelassen"
+  },
+  "veranstaltungsspezifisch": {
+   "beleg": "Und auch in den Ländern wird gehandelt, in Bayern zum Beispiel durch veranstaltungsspezifische Sicherheitskonzepte, durch polizeiliche Beratung von Kommunen und Veranstaltern, durch…",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "veranstaltungsspezifische",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/veranstaltungsspezifisch"
+   },
+   "status": "wartet"
   },
   "verbrauchsreduzierend": {
    "erste": null,
@@ -72231,6 +75877,23 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/videounterst%C3%BCtzen"
    },
    "status": "ausgelassen"
+  },
+  "vierundsechzigtausendste": {
+   "beleg": "Und das vierundsechzigtausendste Sanktionspaket!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Udo Theodor Hemmelgarn",
+    "zwischenruf": true
+   },
+   "form": "vierundsechzigtausendste",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/vierundsechzigtausendste"
+   },
+   "status": "wartet"
   },
   "vogelsicher": {
    "erste": {
@@ -72673,6 +76336,22 @@
    },
    "status": "wartet"
   },
+  "zeitungsähnlich": {
+   "beleg": "Lieber Herr Frieser, das Beispiel mit den zeitungsähnlichen Angeboten der öffentlich-rechtlichen Sender ist ja gerade eines der Themen, die man besprechen könnte.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "zeitungsähnlichen",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zeitungs%C3%A4hnlich"
+   },
+   "status": "wartet"
+  },
   "zerknüllt": {
    "erste": {
     "fraktion": "AfD",
@@ -72833,6 +76512,38 @@
    },
    "status": "wartet"
   },
+  "zustimmungsunwürdig": {
+   "beleg": "die absolut zustimmungsunwürdig sind.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "zustimmungsunwürdig",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zustimmungsunw%C3%BCrdig"
+   },
+   "status": "wartet"
+  },
+  "zwangsbeitragsfinanzieren": {
+   "beleg": "Bei einem zwangsbeitragsfinanzierten System erwarte ich 99 Prozent Zustimmung der Leute zu diesem System.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Ronald Gläser"
+   },
+   "form": "zwangsbeitragsfinanzierten",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zwangsbeitragsfinanzieren"
+   },
+   "status": "ausgelassen"
+  },
   "zwangsmobilisiert": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -72860,6 +76571,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21096.pdf",
     "titel": "Protokoll der 96. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zwangspr%C3%A4ventiv"
+   },
+   "status": "wartet"
+  },
+  "zwangsregieren": {
+   "beleg": "…gesagt hat: Entweder ihr verkauft jetzt euer öffentliches Eigentum, oder wir werden euch zwangsregieren.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Katalin Gennburg"
+   },
+   "form": "zwangsregieren",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zwangsregieren"
    },
    "status": "wartet"
   },
@@ -73133,6 +76860,22 @@
    },
    "status": "ausgelassen"
   },
+  "Ölstrände": {
+   "beleg": "Ein Leck, und aus Badestränden werden Ölstrände.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sebastian Schmidt"
+   },
+   "form": "Ölstrände",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%96lstr%C3%A4nde"
+   },
+   "status": "wartet"
+  },
   "ÜWI-Team": {
    "beleg": "Ich grüße ganz herzlich die beiden ÜWI-Teams, das 46.",
    "erste": {
@@ -73291,6 +77034,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberquerungsversuch"
    },
    "status": "ausgelassen"
+  },
+  "Überregelungswunsch": {
+   "beleg": "…Regel spricht dagegen, dass man sich mit Ihren kruden Thesen und Ihrem Regelungs- und Überregelungswunsch auseinandersetzen kann.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Carsten Müller"
+   },
+   "form": "Überregelungswunsch",
+   "protokoll": {
+    "datum": "17.12.2026",
+    "iso_datum": "2026-12-17",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberregelungswunsch"
+   },
+   "status": "wartet"
   },
   "Überschussmengenpreis": {
    "beleg": "Zudem muss die Gestaltung der Auktionen im Hinblick auf die Überschussmengenpreise so gestaltet sein, dass sie eine sachgerechte Zuteilung ermöglichen und keine Spekulationen und…",
