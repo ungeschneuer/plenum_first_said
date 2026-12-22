@@ -1672,6 +1672,22 @@
    },
    "status": "ausgelassen"
   },
+  "Abböllern": {
+   "beleg": "Ein Verbot, was in dieser Liste fehlt, betrifft das jährliche Abböllern von Silvesterfeuerwerk.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "Abböllern",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Abb%C3%B6llern"
+   },
+   "status": "wartet"
+  },
   "Abed (Name)": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -3216,6 +3232,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Alt-Schulenberg"
    },
    "status": "ausgelassen"
+  },
+  "Alternativinstrument": {
+   "beleg": "…Quick-Freeze-Verfahren, das jetzt kumulativ angewendet werden soll statt lediglich als Alternativinstrument, wie es zunächst diskutiert worden war.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Alternativinstrument",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Alternativinstrument"
+   },
+   "status": "wartet"
   },
   "Altersmerkmal": {
    "erste": {
@@ -6357,6 +6389,22 @@
    },
    "status": "wartet"
   },
+  "Balkonbrand": {
+   "beleg": "Hinzu kommen Balkonbrände, Wohnungsbrände, brennende Müllcontainer.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Marcel Emmerich"
+   },
+   "form": "Balkonbrände",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Balkonbrand"
+   },
+   "status": "wartet"
+  },
   "Balliet": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -8685,6 +8733,22 @@
    },
    "status": "ausgelassen"
   },
+  "Blitzknallsatz": {
+   "beleg": "Genau das ist das Problem: der sogenannte Blitzknallsatz.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Marc Henrichmann"
+   },
+   "form": "Blitzknallsatz",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Blitzknallsatz"
+   },
+   "status": "wartet"
+  },
   "Blumenwerbung": {
    "erste": {
     "fraktion": "AfD",
@@ -10162,6 +10226,22 @@
    },
    "status": "ausgelassen"
   },
+  "Böllerei": {
+   "beleg": "ans Sprengstoffrecht rangeht und endlich diese ausufernde Böllerei verbietet.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Marcel Emmerich"
+   },
+   "form": "Böllerei",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%B6llerei"
+   },
+   "status": "wartet"
+  },
   "Böllerstopp": {
    "beleg": "Zoe Mayer, weiterer Abgeordneter und der Fraktion BÜNDNIS 90/DIE GRÜNEN Böllerstopp jetzt – Für ein friedliches und farbenfrohes Silvester für alle Drucksache 21/9889 ZP 32 Zweite…",
    "erste": null,
@@ -10980,6 +11060,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21101.pdf",
     "titel": "Protokoll der 101. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/CISPA-Standort"
+   },
+   "status": "ausgelassen"
+  },
+  "CO2--Abgabe": {
+   "beleg": "Und auf der Fahrt zu den Großeltern sitzt die CO2--Abgabe mit im Auto, fast 19 Cent in jedem Liter Benzin.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcel Queckemeyer"
+   },
+   "form": "CO2--Abgabe",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/CO2--Abgabe"
    },
    "status": "ausgelassen"
   },
@@ -13370,6 +13466,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dekel"
    },
    "status": "ausgelassen"
+  },
+  "Delikttype": {
+   "beleg": "Intensivtäter ein, wenn sie mindestens drei Delikttypen und insgesamt über zehn Taten begangen haben.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ingo Vogel"
+   },
+   "form": "Delikttypen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Delikttype"
+   },
+   "status": "wartet"
   },
   "Delors-Maxime": {
    "erste": {
@@ -16359,6 +16471,22 @@
    },
    "status": "ausgelassen"
   },
+  "EU-gerichtlich": {
+   "beleg": "Zum einen war dieser Entwurf noch nie Gegenstand einer verfassungsgerichtlichen oder EU-gerichtlichen Überprüfung.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Rainer Galla"
+   },
+   "form": "EU-gerichtlichen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/EU-gerichtlich"
+   },
+   "status": "ausgelassen"
+  },
   "EU-sanktionieren": {
    "erste": {
     "name": "Gunther Krichbaum",
@@ -16978,6 +17106,22 @@
    },
    "status": "ausgelassen"
   },
+  "Einschneidendste": {
+   "beleg": "Opfer eines solchen Terroranschlags zu werden, ist mit das Einschneidendste, was Menschen erleben müssen.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Helge Limburg"
+   },
+   "form": "Einschneidendste",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einschneidendste"
+   },
+   "status": "wartet"
+  },
   "Einschüchterungsfall": {
    "erste": {
     "fraktion": "AfD",
@@ -17153,6 +17297,22 @@
    },
    "status": "wartet"
   },
+  "Einzelregelungsmöglichkeit": {
+   "beleg": "…auch auf Länderebene gibt es in der IMK, nüchtern formuliert, keine Einigkeit auf Einzelregelungsmöglichkeit.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Einzelregelungsmöglichkeit",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Einzelregelungsm%C3%B6glichkeit"
+   },
+   "status": "wartet"
+  },
   "Einzelrichter-Sache": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -17276,6 +17436,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Electron-Rakete"
    },
    "status": "ausgelassen"
+  },
+  "Elefantenfriedhof": {
+   "beleg": "…Euro plus im Jahr – das riecht schon sehr stark nach einem weiteren politischen Elefantenfriedhof.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stefan Möller"
+   },
+   "form": "Elefantenfriedhof",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Elefantenfriedhof"
+   },
+   "status": "wartet"
   },
   "Elektrizitätsverbindungsleitung": {
    "erste": null,
@@ -18933,6 +19109,22 @@
    },
    "status": "ausgelassen"
   },
+  "Europa-Kandidat": {
+   "beleg": "Ihr damaliger Europa-Kandidat Zimniok etwa beschrieb Schülerinnen und Schüler auf Demos als – ich zitiere – „protestierende, pubertierende Schulschwänzer, die Physik und Chemie…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lamya Kaddor"
+   },
+   "form": "Europa-Kandidat",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Europa-Kandidat"
+   },
+   "status": "ausgelassen"
+  },
   "Europa-Papier": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -20421,6 +20613,38 @@
    },
    "status": "wartet"
   },
+  "Feuerwerksbatterie": {
+   "beleg": "Aber genau den Familienvater, der seinem Kind mit einer Feuerwerksbatterie eine Freude machen will, treffen wir mit solchen Anträgen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "Feuerwerksbatterie",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Feuerwerksbatterie"
+   },
+   "status": "ausgelassen"
+  },
+  "Feuerwerksmüll": {
+   "beleg": "…schätzungsweise allein in der Silvesternacht, außerdem 30 000 bis 40 000 Tonnen Feuerwerksmüll.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Marcel Emmerich"
+   },
+   "form": "Feuerwerksmüll",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Feuerwerksm%C3%BCll"
+   },
+   "status": "wartet"
+  },
   "Filmbooster": {
    "beleg": "Die erste Maßnahme war, den sogenannten Filmbooster zu starten.",
    "erste": {
@@ -21536,6 +21760,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21114.pdf",
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Frederiksen%20%28Name%29"
+   },
+   "status": "ausgelassen"
+  },
+  "Freifunk-Community": {
+   "beleg": "Die Freifunk-Communitys haben uns sehr deutlich beschrieben, wo das Problem im Gesetzentwurf lag.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Carmen Wegge"
+   },
+   "form": "Freifunk-Communitys",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Freifunk-Community"
    },
    "status": "ausgelassen"
   },
@@ -24383,6 +24623,22 @@
    },
    "status": "ausgelassen"
   },
+  "Gesamtüberwachungsbetrachtung": {
+   "beleg": "…damaligen Urteil zur Vorratsdatenspeicherung mit Blick auf die Freiheit der Bürger eine Gesamtüberwachungsbetrachtung gefordert statt einer bloßen, isolierten Prüfung der jeweiligen Einzelmaßnahmen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Gesamtüberwachungsbetrachtung",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gesamt%C3%BCberwachungsbetrachtung"
+   },
+   "status": "wartet"
+  },
   "Geschlechtshopping": {
    "beleg": "Der nächste Schritt ist dann natürlich das mittlerweile jährliche Geschlechtshopping.",
    "erste": {
@@ -24466,6 +24722,23 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21111.pdf",
     "titel": "Protokoll der 111. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gesellschafterhand"
+   },
+   "status": "wartet"
+  },
+  "Gesellschaftsquatsch": {
+   "beleg": "Keine Naturwissenschaften, aber irgendwelchen Gesellschaftsquatsch!",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Jörn König",
+    "zwischenruf": true
+   },
+   "form": "Gesellschaftsquatsch",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gesellschaftsquatsch"
    },
    "status": "wartet"
   },
@@ -30168,6 +30441,22 @@
    },
    "status": "ausgelassen"
   },
+  "Intensivtäterprogramm": {
+   "beleg": "Übrigens: Auch strafunmündige Kinder können bereits heute in polizeiliche Intensivtäterprogramme aufgenommen werden.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Katja Strauss-Köster"
+   },
+   "form": "Intensivtäterprogramme",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Intensivt%C3%A4terprogramm"
+   },
+   "status": "wartet"
+  },
   "Interessenorientierung": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -30241,6 +30530,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Internatssch%C3%BClerin"
    },
    "status": "wartet"
+  },
+  "Internet-Fakeshop": {
+   "beleg": "Wer Kinder missbraucht und davon Bilder online verbreitet, wer mit Internet-Fakeshops Menschen um ihr Erspartes bringt, wer Drogen über Plattformen verkauft, wer Terror…",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Internet-Fakeshops",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Internet-Fakeshop"
+   },
+   "status": "ausgelassen"
   },
   "Internetscharlatan": {
    "erste": {
@@ -30762,6 +31067,22 @@
    },
    "status": "ausgelassen"
   },
+  "Jahresendspurt": {
+   "beleg": "Als SPD kämpfen wir nicht erst jetzt im Jahresendspurt dafür, dass die Menschen mehr Geld im Portemonnaie haben.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Sebastian Roloff"
+   },
+   "form": "Jahresendspurt",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jahresendspurt"
+   },
+   "status": "wartet"
+  },
   "Jahresersparnis": {
    "erste": {
     "fraktion": "Die Linke",
@@ -31082,6 +31403,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jugendhilfestrukturreform-Gesetz"
    },
    "status": "ausgelassen"
+  },
+  "Jugendklientel": {
+   "beleg": "Dabei sehen wir vor allem zwei Phänomene: Zum einen die migrantische Jugendklientel, die zu Silvester für die gesamte Öffentlichkeit unübersehbar negativ in Erscheinung tritt – in…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christopher Drößler"
+   },
+   "form": "Jugendklientel",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jugendklientel"
+   },
+   "status": "wartet"
   },
   "Jugendmediziner": {
    "erste": {
@@ -32136,6 +32473,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kackehaufen"
    },
    "status": "ausgelassen"
+  },
+  "Kaffeestand": {
+   "beleg": "…davon distanziert, sondern nach Berichten der Gewerkschaft der Polizei auch noch einen Kaffeestand aufbaut und den Krawallmachern Kaffee ausschenkt, ist wirklich unerhört.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "Kaffeestand",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kaffeestand"
+   },
+   "status": "wartet"
   },
   "Kalifatanhänger": {
    "erste": {
@@ -34365,6 +34718,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/KmB"
    },
    "status": "ausgelassen"
+  },
+  "Knallteufel": {
+   "beleg": "Niemand will Familien das Tischfeuerwerk oder Knallteufel verbieten.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Michael Arndt"
+   },
+   "form": "Knallteufel",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Knallteufel"
+   },
+   "status": "wartet"
   },
   "Kniffelrunde": {
    "erste": {
@@ -36680,6 +37049,39 @@
    },
    "status": "ausgelassen"
   },
+  "Landesopfer": {
+   "beleg": "…schreiben die Betroffenen nach einem Anschlag gemeinsam mit den jeweiligen Landesopfer",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stefan Möller",
+    "zitat": true
+   },
+   "form": "Landesopfer",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Landesopfer"
+   },
+   "status": "ausgelassen"
+  },
+  "Landesopferbeauftragter": {
+   "beleg": "Und es stellt sich überhaupt die Frage: Wozu braucht man den angesichts der vielen Landesopferbeauftragten?",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stefan Möller"
+   },
+   "form": "Landesopferbeauftragten",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Landesopferbeauftragter"
+   },
+   "status": "wartet"
+  },
   "Landesradio": {
    "beleg": "…bedeutet das Aus von „Sachsen-Anhalt heute“, dann bedeutet das das Aus für das Landesradio, dann bedeutet das das Aus für unabhängige Berichterstattung aus den Städten und Dörfern.",
    "erste": {
@@ -37442,6 +37844,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21117.pdf",
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lichtermeer"
+   },
+   "status": "wartet"
+  },
+  "Lichtshow": {
+   "beleg": "…brauchen Handlungen, und wir brauchen ein Konzept für wunderschöne, zentralorganisierte Lichtshows,",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "Lichtshows",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Lichtshow"
    },
    "status": "wartet"
   },
@@ -39559,6 +39977,70 @@
    },
    "status": "ausgelassen"
   },
+  "Mehrfachgewalttäterschaft": {
+   "beleg": "Und eine Studie zur Jugendkriminalität der Universität Köln aus 2025 definiert die Mehrfachgewalttäterschaft anhand von mindestens fünf selbstberichteten Gewaltdelikten innerhalb eines Jahres.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ingo Vogel"
+   },
+   "form": "Mehrfachgewalttäterschaft",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mehrfachgewaltt%C3%A4terschaft"
+   },
+   "status": "wartet"
+  },
+  "Mehrfachtatverdächtige": {
+   "beleg": "Und in dieser PKS Bund ist es übrigens bereits schon so, dass Mehrfachtatverdächtige nach Alter und Geschlecht erfasst werden.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ingo Vogel"
+   },
+   "form": "Mehrfachtatverdächtige",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mehrfachtatverd%C3%A4chtige"
+   },
+   "status": "ausgelassen"
+  },
+  "Mehrfachtatverdächtiger": {
+   "beleg": "Das Bundeskriminalamt wiederum definiert einen Mehrfachtatverdächtigen als eine Person, die innerhalb eines Berichtsjahres mindestens zweimal im jeweiligen Delikt oder…",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ingo Vogel"
+   },
+   "form": "Mehrfachtatverdächtigen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mehrfachtatverd%C3%A4chtiger"
+   },
+   "status": "ausgelassen"
+  },
+  "Mehrfachverdächtige": {
+   "beleg": "…selber, dass die Polizeiliche Kriminalstatistik bereits bundesweite Erkenntnisse über Mehrfachverdächtige führt.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Christian Moser"
+   },
+   "form": "Mehrfachverdächtige",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mehrfachverd%C3%A4chtige"
+   },
+   "status": "wartet"
+  },
   "Meinungsaufsicht": {
    "beleg": "…Staatsvertrag, wir brauchen keine halbstaatlichen Medienanstalten als zensierende Meinungsaufsicht im Netz.",
    "erste": {
@@ -40015,6 +40497,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Metropolenraum"
    },
    "status": "wartet"
+  },
+  "Mett (Name)": {
+   "beleg": "Mett“ Mario Voigt von Ihnen gestützt im Konsultationsmechanismus.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stephan Brandner"
+   },
+   "form": "Mett (Name)",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mett%20%28Name%29"
+   },
+   "status": "ausgelassen"
   },
   "Mhh": {
    "erste": {
@@ -41909,6 +42407,38 @@
    },
    "status": "ausgelassen"
   },
+  "Mukoviszidose-Ambulanz": {
+   "beleg": "…in der Poliklinik in meiner Heimatstadt Chemnitz und ein erwachsener Mann in der Mukoviszidose-Ambulanz der Uniklinik Tübingen gemeinsam?",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nora Seitz"
+   },
+   "form": "Mukoviszidose-Ambulanz",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mukoviszidose-Ambulanz"
+   },
+   "status": "ausgelassen"
+  },
+  "Mukoviszidose-Register": {
+   "beleg": "…beiden haben noch etwas anderes gemeinsam: Ihre Behandlungsdaten fließen in das Deutsche Mukoviszidose-Register ein und können dazu beitragen, die Therapie anderer Betroffener zu verbessern.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nora Seitz"
+   },
+   "form": "Mukoviszidose-Register",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mukoviszidose-Register"
+   },
+   "status": "ausgelassen"
+  },
   "Multi-Level-Governance-Prinzip": {
    "erste": {
     "fraktion": "SPD",
@@ -43735,6 +44265,22 @@
    },
    "status": "ausgelassen"
   },
+  "Never-Event-Register": {
+   "beleg": "…die Chance verpasst, unseren Vorschlag aufzugreifen, im Rahmen dieses Gesetzes ein Never-Event-Register in Deutschland einzuführen.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Linda Heitmann"
+   },
+   "form": "Never-Event-Register",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Never-Event-Register"
+   },
+   "status": "ausgelassen"
+  },
   "New-Space-Anbieter": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -45111,6 +45657,22 @@
    },
    "status": "ausgelassen"
   },
+  "Opferbeirat": {
+   "beleg": "Wir haben zumindest vorerst davon abgesehen, einen Opferbeirat einzurichten, weil die verschiedenen Opfergruppen eben doch zu unterschiedlich sind.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Johannes Fechner"
+   },
+   "form": "Opferbeirat",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Opferbeirat"
+   },
+   "status": "wartet"
+  },
   "Opfernachfahre": {
    "erste": {
     "fraktion": "SPD",
@@ -45124,6 +45686,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Opfernachfahre"
    },
    "status": "ausgelassen"
+  },
+  "Opferschutzsystem": {
+   "beleg": "Und wir werden noch weiter lernen müssen, um dieses Opferschutzsystem zu verbessern, so wie es sich die Bundesregierung in den letzten Monaten zur Aufgabe gemacht hat.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Christian Moser"
+   },
+   "form": "Opferschutzsystem",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Opferschutzsystem"
+   },
+   "status": "wartet"
   },
   "Oppositionsgrüne": {
    "erste": {
@@ -46954,6 +47532,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21113.pdf",
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pfandsiegel"
+   },
+   "status": "wartet"
+  },
+  "Pferdehof": {
+   "beleg": "Vernunft, Rücksicht auf Familien mit Kindern sowie Tierheime, Pferdehöfe etc.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "Pferdehöfe",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pferdehof"
    },
    "status": "wartet"
   },
@@ -48828,6 +49422,22 @@
    },
    "status": "wartet"
   },
+  "Prostata-OP": {
+   "beleg": "…Erektionsstörung behandeln oder haben ein schlechtes Spermiogramm oder leiden nach einer Prostata-OP unter Inkontinenz.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Stella Merendino"
+   },
+   "form": "Prostata-OP",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Prostata-OP"
+   },
+   "status": "ausgelassen"
+  },
   "Protestkulisse": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -49238,6 +49848,22 @@
    },
    "status": "ausgelassen"
   },
+  "Pyroparty-Akteur": {
+   "beleg": "Seitdem ist keine Stadt mehr von den Pyroparty-Akteuren sicher.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "Pyroparty-Akteuren",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Pyroparty-Akteur"
+   },
+   "status": "ausgelassen"
+  },
   "Pädophilievorwurf": {
    "beleg": "…SA-Mitglieder, NSDAP-Mitglieder, Springmann zusätzlich noch Mitglied in der SS und Vogel Pädophilievorwürfen ausgesetzt.",
    "erste": {
@@ -49338,6 +49964,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/QS-Plattform"
    },
    "status": "ausgelassen"
+  },
+  "Quadrupel": {
+   "beleg": "Eigentlich müsste man von einem sicherheitspolitischen Quadrupel sprechen.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Quadrupel",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Quadrupel"
+   },
+   "status": "wartet"
   },
   "Quagga": {
    "beleg": "…schwarz-weißen Streifen der Schale zurückgehen, die an das Fellmuster der Zebraart Quagga erinnern.",
@@ -50807,6 +51449,22 @@
    },
    "status": "ausgelassen"
   },
+  "Registerbetreiber": {
+   "beleg": "Gleichzeitig muss der Mehrwert der Qualifizierung für die Registerbetreiber auch spürbar sein.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Nora Seitz"
+   },
+   "form": "Registerbetreiber",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Registerbetreiber"
+   },
+   "status": "wartet"
+  },
   "Registrierungspotenzial": {
    "erste": null,
    "protokoll": {
@@ -51322,6 +51980,22 @@
    },
    "status": "ausgelassen"
   },
+  "Rentenfahrplan": {
+   "beleg": "Als Eisenbahner wünsche ich mir einen verlässlichen Rentenfahrplan für 2027.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Bernd Rützel"
+   },
+   "form": "Rentenfahrplan",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rentenfahrplan"
+   },
+   "status": "wartet"
+  },
   "Rentenkatalog": {
    "beleg": "das ist maximal ein Rentenkatalog: jede Saison eine neue Kollektion, und keine davon hält auch nur einen Winter durch.",
    "erste": {
@@ -51478,6 +52152,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Reservekorps"
    },
    "status": "ausgelassen"
+  },
+  "Resignationssignal": {
+   "beleg": "Unser Konzept verläuft sich nicht in Resignationssignalen, meine Damen und Herren, auch nicht in der Verwaltung von Opfern und Angehörigen, auch nicht flankiert von Pollern, von…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Stefan Möller"
+   },
+   "form": "Resignationssignalen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Resignationssignal"
+   },
+   "status": "wartet"
   },
   "Resilienzklausel": {
    "erste": {
@@ -53691,6 +54381,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schattenplatz"
    },
    "status": "ausgelassen"
+  },
+  "Schattenraum": {
+   "beleg": "Der Gesetzentwurf zur IP-Adressspeicherung bringt Licht in digitale Schattenräume.",
+   "erste": {
+    "name": "Alexander Dobrindt",
+    "rolle": "Bundesminister des Innern"
+   },
+   "form": "Schattenräume",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schattenraum"
+   },
+   "status": "wartet"
   },
   "Schattenweg": {
    "erste": {
@@ -55971,6 +56677,70 @@
    },
    "status": "wartet"
   },
+  "Silvesterböllerei": {
+   "beleg": "Denn die ausufernde Silvesterböllerei ist mit einer Gesellschaftsveränderung einhergegangen,",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christopher Drößler"
+   },
+   "form": "Silvesterböllerei",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Silvesterb%C3%B6llerei"
+   },
+   "status": "ausgelassen"
+  },
+  "Silvesterexzess": {
+   "beleg": "Sowohl die migrantischen Silvesterexzesse als auch die Rücksichtslosigkeit der restlichen Bevölkerung sind Verfallserscheinungen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Christopher Drößler"
+   },
+   "form": "Silvesterexzesse",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Silvesterexzess"
+   },
+   "status": "ausgelassen"
+  },
+  "Silvesterhimmel": {
+   "beleg": "Ein leuchtender Silvesterhimmel ist mehr als ein Schauspiel aus Farben und Lichtern.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Arne Raue"
+   },
+   "form": "Silvesterhimmel",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Silvesterhimmel"
+   },
+   "status": "ausgelassen"
+  },
+  "Silvesterknallerei": {
+   "beleg": "Rund um jeden Jahreswechsel sterben in Deutschland Menschen infolge der Silvesterknallerei – so auch im letzten Jahr, nachdem ich ein paar Tage vorher hier die erschreckenden…",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Michael Arndt"
+   },
+   "form": "Silvesterknallerei",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Silvesterknallerei"
+   },
+   "status": "wartet"
+  },
   "Sinwar": {
    "erste": {
     "fraktion": "AfD",
@@ -56012,6 +56782,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sitzungshandeln"
    },
    "status": "ausgelassen"
+  },
+  "Sitzungsvorsitz": {
+   "beleg": "Liebe Kolleginnen und Kollegen, es kommt jetzt gleich zum Wechsel im Sitzungsvorsitz; es kommt nun die Vizepräsidentin Lindholz.",
+   "erste": {
+    "name": "Julia Klöckner",
+    "rolle": "Präsidentin"
+   },
+   "form": "Sitzungsvorsitz",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sitzungsvorsitz"
+   },
+   "status": "wartet"
   },
   "Sitzungswechsel": {
    "beleg": "Ein kleiner Hinweis fürs Protokoll: Ich habe durch den Sitzungswechsel hier vorne nicht alles mitbekommen.",
@@ -57430,6 +58216,22 @@
    },
    "status": "ausgelassen"
   },
+  "Sprengstoffreferentin": {
+   "beleg": "…Mitwirkungsmöglichkeiten haben, in dem Prozess – und das ist der nächste Vorschlag – die Sprengstoffreferentinnen und -referenten der Länder miteinzubeziehen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Sprengstoffreferentinnen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sprengstoffreferentin"
+   },
+   "status": "wartet"
+  },
   "Sprengwurst": {
    "erste": {
     "fraktion": "AfD",
@@ -58606,6 +59408,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21113.pdf",
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stra%C3%9Fenbahnbaukosten"
+   },
+   "status": "wartet"
+  },
+  "Straßenmaler": {
+   "beleg": "Wer das meint, sollte lieber Straßenmaler werden.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Stephan"
+   },
+   "form": "Straßenmaler",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stra%C3%9Fenmaler"
    },
    "status": "wartet"
   },
@@ -59792,6 +60610,22 @@
    },
    "status": "ausgelassen"
   },
+  "Tatfrequenz": {
+   "beleg": "Wie werden Tatfrequenz und zeitliche Abstände berücksichtigt?",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Christian Moser"
+   },
+   "form": "Tatfrequenz",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tatfrequenz"
+   },
+   "status": "wartet"
+  },
   "Tatplanung": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -60306,6 +61140,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21105.pdf",
     "titel": "Protokoll der 105. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Terrorpilot"
+   },
+   "status": "wartet"
+  },
+  "Terrorpolizei": {
+   "beleg": "…können, wie die Zusammenführung von verschiedenen Überwachungsmethoden einer Terrorpolizei wie ICE dabei geholfen hat, unschuldige Menschen zu terrorisieren und zu verfolgen.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Luke Hoß"
+   },
+   "form": "Terrorpolizei",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Terrorpolizei"
    },
    "status": "wartet"
   },
@@ -61193,6 +62043,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tradierte"
    },
    "status": "ausgelassen"
+  },
+  "Traditionsaspekt": {
+   "beleg": "…sollte man nicht denunzieren –, dass mein Herz auch für die Freiheitsdimension und den Traditionsaspekt schlägt.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Traditionsaspekt",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Traditionsaspekt"
+   },
+   "status": "wartet"
   },
   "Traditionsstahlwerk": {
    "erste": {
@@ -65931,6 +66797,22 @@
    },
    "status": "wartet"
   },
+  "Waffenbesitzerlaubnis": {
+   "beleg": "…hat, eine Bund-Länder-Arbeitsgruppe einzurichten, die nicht nur den Umgang mit Waffenbesitzerlaubnissen für AfD-Mitglieder und Sicherheitsüberprüfungen prüfen soll, sondern auch die…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Helge Limburg"
+   },
+   "form": "Waffenbesitzerlaubnissen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Waffenbesitzerlaubnis"
+   },
+   "status": "wartet"
+  },
   "Waffenfetischist": {
    "erste": {
     "fraktion": "AfD",
@@ -66338,6 +67220,22 @@
    },
    "status": "ausgelassen"
   },
+  "Wegwerftäter": {
+   "beleg": "…Euro schwere Straftaten, und warum werden sie von den Hinterleuten als austauschbare Wegwerftäter benutzt?",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lamya Kaddor"
+   },
+   "form": "Wegwerftäter",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wegwerft%C3%A4ter"
+   },
+   "status": "wartet"
+  },
   "Wehrdienstdebatte": {
    "erste": {
     "fraktion": "BÜNDNIS 90/DIE GRÜNEN",
@@ -66413,6 +67311,22 @@
    },
    "status": "wartet"
   },
+  "Weihnachtsbonus": {
+   "beleg": "Ein Weihnachtsbonus per Gesetz; bezahlen sollen ihn die Betriebe.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Marcel Queckemeyer"
+   },
+   "form": "Weihnachtsbonus",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsbonus"
+   },
+   "status": "ausgelassen"
+  },
   "Weihnachtsbude": {
    "beleg": "(Filiz Polat [BÜNDNIS 90/DIE GRÜNEN]: Wer steht denn in den Weihnachtsbuden?",
    "erste": {
@@ -66429,6 +67343,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsbude"
    },
    "status": "wartet"
+  },
+  "Weihnachtsfriedlichkeit": {
+   "beleg": "…werden wir heute sehr stringent miteinander arbeiten und die Debatten in gewisser Weihnachtsfriedlichkeit führen.",
+   "erste": {
+    "name": "Julia Klöckner",
+    "rolle": "Präsidentin"
+   },
+   "form": "Weihnachtsfriedlichkeit",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsfriedlichkeit"
+   },
+   "status": "ausgelassen"
   },
   "Weihnachtsliedgut": {
    "beleg": "Die AfD-Fraktion beantragt heute die Aufnahme des deutschen Weihnachtsliedgutes in das Immaterielle Kulturerbe der UNESCO.",
@@ -66508,6 +67438,39 @@
    },
    "status": "ausgelassen"
   },
+  "Weihnachtspolitik": {
+   "beleg": "Das ist Ihre Weihnachtspolitik: Leute rausschmeißen und Frauenhäuser schließen!",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Michael Kellner",
+    "zwischenruf": true
+   },
+   "form": "Weihnachtspolitik",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtspolitik"
+   },
+   "status": "wartet"
+  },
+  "Weihnachtsschauermärchen": {
+   "beleg": "Mancher Traum ist ja auch ein Albtraum, und manches Weihnachtsmärchen ein Weihnachtsschauermärchen.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Helge Lindh"
+   },
+   "form": "Weihnachtsschauermärchen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsschauerm%C3%A4rchen"
+   },
+   "status": "ausgelassen"
+  },
   "Weihnachtsshow": {
    "beleg": "Das ist einfach nur eine billige politische Weihnachtsshow.",
    "erste": {
@@ -66567,6 +67530,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsthema"
+   },
+   "status": "wartet"
+  },
+  "Weihnachtsversprechen": {
+   "beleg": "Das sind keine Weihnachtsversprechen.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Georg Günther"
+   },
+   "form": "Weihnachtsversprechen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Weihnachtsversprechen"
    },
    "status": "wartet"
   },
@@ -66975,6 +67954,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wertungsl%C3%BCcke"
    },
    "status": "ausgelassen"
+  },
+  "Wesensidentität": {
+   "beleg": "…wenn Sie das aktuelle Vorhaben „IP-Adressspeicherung“ nennen, ändert das nichts an der Wesensidentität der altbekannten Vorratsdatenspeicherung.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Fetsch"
+   },
+   "form": "Wesensidentität",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wesensidentit%C3%A4t"
+   },
+   "status": "wartet"
   },
   "Wesensverwandtheit": {
    "beleg": "…Bundesführer der Heimattreuen Deutschen Jugend war, eines Vereins, der aufgrund seiner Wesensverwandtheit mit dem Nationalsozialismus vom Innenministerium verboten worden ist.",
@@ -67393,6 +68388,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Windw%C3%A4rmespeicher"
    },
    "status": "ausgelassen"
+  },
+  "Wintergas": {
+   "beleg": "…weil die Stadtwerke eine sehr langfristige Einkaufspolitik betreiben und jetzt das teure Wintergas kaufen.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Michael Kellner"
+   },
+   "form": "Wintergas",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wintergas"
+   },
+   "status": "wartet"
   },
   "Wintervorbereitung": {
    "erste": {
@@ -68672,6 +69683,22 @@
    },
    "status": "ausgelassen"
   },
+  "Zimniok": {
+   "beleg": "Ihr damaliger Europa-Kandidat Zimniok etwa beschrieb Schülerinnen und Schüler auf Demos als – ich zitiere – „protestierende, pubertierende Schulschwänzer, die Physik und Chemie…",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Lamya Kaddor"
+   },
+   "form": "Zimniok",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zimniok"
+   },
+   "status": "wartet"
+  },
   "Zinsflut": {
    "beleg": "Sie regieren allein nach dem Motto: Nach uns die Sintflut, nach uns die Zinsflut!",
    "erste": {
@@ -68951,6 +69978,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zufallsenergielobby"
    },
    "status": "ausgelassen"
+  },
+  "Zugangsniveau": {
+   "beleg": "Wir werden das Zugangsniveau weiter bei 48 Prozent halten.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Florian Dorn"
+   },
+   "form": "Zugangsniveau",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zugangsniveau"
+   },
+   "status": "wartet"
   },
   "Zugriffsmaßnahme": {
    "erste": {
@@ -69776,6 +70819,22 @@
    },
    "status": "ausgelassen"
   },
+  "allerallergrößten": {
+   "beleg": "…enorme Leistung, 45 Jahre versicherungspflichtig gearbeitet zu haben; davor habe ich allerallergrößten Respekt.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Sandra Carstensen"
+   },
+   "form": "allerallergrößten",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/allerallergr%C3%B6%C3%9Ften"
+   },
+   "status": "wartet"
+  },
   "allerkrass": {
    "beleg": "Weil der allerschnellste, allerkrasseste Fall, die Verflüssigung von Kohle, nicht eintritt, will sie alle Ziele aufgeben.",
    "erste": {
@@ -69985,6 +71044,22 @@
    },
    "status": "ausgelassen"
   },
+  "ausmerkeln": {
+   "beleg": "…bevor Sie von Alexander Schweitzer, Hubertus Heil oder Manuela Schwesig ausgemerzt und ausgemerkelt werden.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Thomas Stephan"
+   },
+   "form": "ausgemerkelt",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ausmerkeln"
+   },
+   "status": "wartet"
+  },
   "ausselektieren": {
    "erste": {
     "fraktion": "AfD",
@@ -70186,6 +71261,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/borrow"
    },
    "status": "ausgelassen"
+  },
+  "brandempfindlich": {
+   "beleg": "…möglich: In der Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen und besonders brandempfindlichen Gebäuden ist Feuerwerk schon heute verboten.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Heiko Hain"
+   },
+   "form": "brandempfindlichen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/brandempfindlich"
+   },
+   "status": "wartet"
   },
   "brick": {
    "erste": {
@@ -70804,6 +71895,23 @@
    },
    "status": "wartet"
   },
+  "durcheinandergeworfen": {
+   "beleg": "…zitiere, Herr Präsident: „Das erste Geschäft einer jeden Theorie ist das Aufräumen der durcheinandergeworfenen und ineinander verworrenen Begriffe und Vorstellungen, und erst, wenn man sich über…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Daniel Zerbin",
+    "zitat": true
+   },
+   "form": "durcheinandergeworfenen",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/durcheinandergeworfen"
+   },
+   "status": "wartet"
+  },
   "durchkärchern": {
    "beleg": "…auch in den Teppichetagen der Deutschen Bahn werden wir dann kräftig durchkärchern.",
    "erste": {
@@ -70974,6 +72082,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21114.pdf",
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/eingewilligen"
+   },
+   "status": "wartet"
+  },
+  "einkömmlicheres": {
+   "beleg": "Dafür brauchen wir ein gerechteres und einkömmlicheres Steuersystem.",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Armin Grau"
+   },
+   "form": "einkömmlicheres",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/eink%C3%B6mmlicheres"
    },
    "status": "wartet"
   },
@@ -71578,6 +72702,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/geschniegelt"
    },
    "status": "wartet"
+  },
+  "gesegnet-friedlich": {
+   "beleg": "Dafür wünsche ich uns allen erholsame und gesegnet-friedliche Weihnachten.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Stefan Nacke"
+   },
+   "form": "gesegnet-friedliche",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/gesegnet-friedlich"
+   },
+   "status": "ausgelassen"
   },
   "gesellschaftlich-ökologisch": {
    "erste": {
@@ -72772,6 +73912,22 @@
    },
    "status": "ausgelassen"
   },
+  "kriminalstrategisch": {
+   "beleg": "Daraus ergeben sich dann kriminaltaktisches Handeln der Polizeibeamten, kriminalstrategische Maßnahmen der Polizeiführung und kriminalpolitische Regelungen durch den Gesetzgeber –…",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Daniel Zerbin"
+   },
+   "form": "kriminalstrategische",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/kriminalstrategisch"
+   },
+   "status": "wartet"
+  },
   "kundschaften": {
    "erste": {
     "fraktion": "SPD",
@@ -73787,6 +74943,22 @@
    },
    "status": "wartet"
   },
+  "profitgeile": {
+   "beleg": "Denn nichts anderes ist es: ein weiteres Spielfeld für profitgeile Superreiche.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Heidi Reichinnek"
+   },
+   "form": "profitgeile",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/profitgeile"
+   },
+   "status": "wartet"
+  },
   "pseudosolidarisch": {
    "erste": {
     "fraktion": "AfD",
@@ -74240,6 +75412,22 @@
    },
    "status": "wartet"
   },
+  "rumkuscheln": {
+   "beleg": "die mit China und Russland rumkuscheln.",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Jürgen Coße"
+   },
+   "form": "rumkuscheln",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/rumkuscheln"
+   },
+   "status": "wartet"
+  },
   "rumzubölken": {
    "erste": {
     "fraktion": "CDU/CSU",
@@ -74297,6 +75485,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21112.pdf",
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/runterklappen"
+   },
+   "status": "wartet"
+  },
+  "runterrasselnd": {
+   "beleg": "Warum benenne ich diese Beispiele alle, runterrasselnd für Sie?",
+   "erste": {
+    "fraktion": "SPD",
+    "name": "Ingo Vogel"
+   },
+   "form": "runterrasselnd",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/runterrasselnd"
    },
    "status": "wartet"
   },
@@ -75567,6 +76771,22 @@
    },
    "status": "ausgelassen"
   },
+  "unvernetzt": {
+   "beleg": "Wir alle ärgern uns doch darüber, wie unvernetzt unser Alltag ist.",
+   "erste": {
+    "fraktion": "CDU/CSU",
+    "name": "Hendrik Streeck"
+   },
+   "form": "unvernetzt",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/unvernetzt"
+   },
+   "status": "wartet"
+  },
   "veranstaltungsspezifisch": {
    "beleg": "Und auch in den Ländern wird gehandelt, in Bayern zum Beispiel durch veranstaltungsspezifische Sicherheitskonzepte, durch polizeiliche Beratung von Kommunen und Veranstaltern, durch…",
    "erste": {
@@ -76090,6 +77310,22 @@
    },
    "status": "ausgelassen"
   },
+  "wegreformiert": {
+   "beleg": "…einen Satz gesetzt, der über jeder Rentendebatte stehen sollte: „Kosten können nicht wegreformiert werden – jede Reform führt zu Belastungen.",
+   "erste": {
+    "fraktion": "AfD",
+    "name": "Michael Espendiller"
+   },
+   "form": "wegreformiert",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/wegreformiert"
+   },
+   "status": "wartet"
+  },
   "wegzuholzen": {
    "beleg": "…sehr klar gezeigt, dass Sie bereit sind, für Ihre gefährlichen Aufrüstungspläne alles wegzuholzen, was keine Profite für Ihre Freunde auf der Kapitalseite bringt.",
    "erste": {
@@ -76349,6 +77585,22 @@
     "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zeitungs%C3%A4hnlich"
+   },
+   "status": "wartet"
+  },
+  "zentralorganisieren": {
+   "beleg": "Wir brauchen Handlungen, und wir brauchen ein Konzept für wunderschöne, zentralorganisierte Lichtshows,",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Zoe Mayer"
+   },
+   "form": "zentralorganisierte",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zentralorganisieren"
    },
    "status": "wartet"
   },
@@ -77121,6 +78373,22 @@
    },
    "status": "wartet"
   },
+  "Überwachungseifer": {
+   "beleg": "…an den Grundrechten und sorgen gleichzeitig dafür, dass Richter/-innen, die Sie in Ihrem Überwachungseifer etwas behindern könnten, gar nicht erst beteiligt werden.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Luke Hoß"
+   },
+   "form": "Überwachungseifer",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberwachungseifer"
+   },
+   "status": "wartet"
+  },
   "Überwachungsindustrie": {
    "erste": {
     "fraktion": "Die Linke",
@@ -77265,6 +78533,22 @@
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C4%8Cesk%C3%A1-Pistole"
    },
    "status": "ausgelassen"
+  },
+  "İbrahim": {
+   "beleg": "İbrahim Arslan war sieben Jahre alt, als er den rassistischen Brandanschlag in Mölln überlebte, dabei seine Großmutter, seine Schwester und seine Cousine verlor.",
+   "erste": {
+    "fraktion": "Die Linke",
+    "name": "Ferat Koçak"
+   },
+   "form": "İbrahim",
+   "protokoll": {
+    "datum": "18.12.2026",
+    "iso_datum": "2026-12-18",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
+    "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C4%B0brahim"
+   },
+   "status": "wartet"
   },
   "İsmail": {
    "erste": {
