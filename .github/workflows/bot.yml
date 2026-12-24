@@ -35,6 +35,8 @@ jobs:
         run: python parser/bot.py
 
       - name: Zustand sichern
+        # Also after a failed run, e.g. missing tokens, so that newly queued words are kept.
+        if: ${{ !cancelled() }}
         run: |
           git add state/bot.json
           if git diff --cached --quiet; then exit 0; fi

@@ -20,6 +20,7 @@ import logging
 import os
 import random
 import re
+import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -159,7 +160,7 @@ def post_one_word(state: dict) -> None:
     logging.info('„%s“ gepostet, nächster Post frühestens in %d Minuten.', lemma, pause)
 
 
-def main() -> None:
+def main() -> int:
     logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s', level=logging.INFO)
     state = load_state()
     first_run = state is None
@@ -170,13 +171,15 @@ def main() -> None:
     if first_run:
         logging.info('Erster Lauf: vorhandene Kandidaten wurden nur vermerkt, nicht gepostet.')
     elif not can_post:
-        logging.warning('Mastodon-Tokens fehlen, es wird nicht gepostet.')
+        logging.error('Mastodon-Tokens fehlen, es wird nicht gepostet.')
     elif now() >= datetime.datetime.fromisoformat(state['naechster_post_ab']):
         post_one_word(state)
     else:
         logging.info('Nächster Post erst ab %s.', state['naechster_post_ab'])
     save_state(state)
+    # Without tokens the run fails, so that GitHub reports it instead of the bot silently not posting.
+    return 0 if first_run or can_post else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
