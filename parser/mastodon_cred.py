@@ -2,7 +2,8 @@
 
 The word account posts the form said in the protocol, and the context reply uses it as hashtag; the context account replies in a thread: who said it and
 where (with the video of Open Parliament TV if there is one), the sentence of the protocol, and the links to the
-PDF and the word page. The Mastodon API fails now and then, so each post is tried again a few times.
+PDF and the word page. The Mastodon API fails now and then, so each post is tried again a few times, unless Mastodon
+rejects the token: that does not go away by waiting.
 """
 
 import hashlib
@@ -11,7 +12,7 @@ import os
 import re
 from time import sleep
 
-from mastodon import Mastodon
+from mastodon import Mastodon, MastodonAPIError
 
 MastodonAPI = Mastodon(access_token=os.environ.get('MASTODON_FIRST_ACCESSTOKEN'), api_base_url='https://mastodon.social')
 MastodonKontextAPI = Mastodon(access_token=os.environ.get('MASTODON_KONTEXT_ACCESSTOKEN'),
@@ -20,6 +21,7 @@ MastodonKontextAPI = Mastodon(access_token=os.environ.get('MASTODON_KONTEXT_ACCE
 MAXIMUM_ATTEMPTS = 11
 SECONDS_BETWEEN_ATTEMPTS = 60
 SECONDS_BEFORE_REPLIES = 5
+REJECTED_STATUS_CODES = {401, 403}
 SPEAKER_SENTENCES = {
     'rede': 'Es wurde im Rahmen der Rede von {} gesagt.',
     'zwischenruf': 'Es fiel in einem Zwischenruf von {}.',
@@ -62,12 +64,33 @@ def idempotency_key(word, kind):
     return hashlib.sha256((kind + ':' + word).encode('utf-8')).hexdigest()
 
 
+def is_rejected(error):
+    """Mastodon answered 401 or 403: the token is wrong, revoked or lacks the right to post."""
+    return isinstance(error, MastodonAPIError) and len(error.args) > 1 and error.args[1] in REJECTED_STATUS_CODES
+
+
+def rejected_accounts():
+    """Names of the accounts whose token Mastodon rejects; other errors, e.g. of the network, are raised."""
+    rejected = []
+    for name, account in (('Wort', MastodonAPI), ('Kontext', MastodonKontextAPI)):
+        try:
+            account.account_verify_credentials()
+        except MastodonAPIError as error:
+            if not is_rejected(error):
+                raise
+            rejected.append(name)
+    return rejected
+
+
 def post_with_retries(account, text, **options):
     for _attempt in range(MAXIMUM_ATTEMPTS):
         try:
             return account.status_post(text, **options)
         except Exception as error:
             logging.exception(error)
+            if is_rejected(error):
+                logging.error('Mastodon lehnt den Token ab, kein weiterer Versuch.')
+                return None
             sleep(SECONDS_BETWEEN_ATTEMPTS)
     logging.info('Maximale Versuche wurde überschritten.')
     return None

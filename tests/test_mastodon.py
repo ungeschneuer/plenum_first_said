@@ -6,6 +6,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'parser'))
 
 import mastodon_cred  # noqa: E402
+from mastodon import MastodonAPIError, MastodonUnauthorizedError  # noqa: E402
 
 PROTOCOL = {'titel': 'Protokoll der 108. Sitzung des 21. Deutschen Bundestages', 'datum': '12.11.2026',
             'pdf_url': 'https://example.org/21108.pdf',
@@ -89,6 +90,51 @@ class MastodonTest(unittest.TestCase):
                 raise ConnectionError('down')
         with mock.patch.object(mastodon_cred, 'MastodonAPI', FailingAccount()):
             self.assertFalse(mastodon_cred.toot_word('Wärmepumpenpflicht', PROTOCOL, False))
+
+    def test_rejected_token_is_not_tried_again(self):
+        for error in (MastodonUnauthorizedError('Mastodon API returned error', 401, 'Unauthorized', 'invalid token'),
+                      MastodonAPIError('Mastodon API returned error', 403, 'Forbidden', 'no write scope')):
+            attempts = []
+
+            class RejectingAccount:
+                def status_post(self, text, **options):
+                    attempts.append(text)
+                    raise error
+            with mock.patch.object(mastodon_cred, 'MastodonAPI', RejectingAccount()):
+                self.assertFalse(mastodon_cred.toot_word('Wärmepumpenpflicht', PROTOCOL, False))
+            self.assertEqual(len(attempts), 1)
+
+    def test_server_error_is_tried_again(self):
+        attempts = []
+
+        class FlakyAccount(RecordingAccount):
+            def status_post(self, text, **options):
+                attempts.append(text)
+                if len(attempts) == 1:
+                    raise MastodonAPIError('Mastodon API returned error', 502, 'Bad Gateway', '')
+                return super().status_post(text, **options)
+        with mock.patch.object(mastodon_cred, 'MastodonAPI', FlakyAccount(100)):
+            self.assertEqual(mastodon_cred.toot_word('Wärmepumpenpflicht', PROTOCOL, False), 101)
+        self.assertEqual(len(attempts), 2)
+
+    def test_rejected_accounts_names_the_account_with_the_bad_token(self):
+        class Account:
+            def __init__(self, error=None):
+                self.error = error
+
+            def account_verify_credentials(self):
+                if self.error:
+                    raise self.error
+                return {'id': 1}
+        rejected = Account(MastodonUnauthorizedError('Mastodon API returned error', 401, 'Unauthorized', ''))
+        with mock.patch.object(mastodon_cred, 'MastodonAPI', Account()), \
+                mock.patch.object(mastodon_cred, 'MastodonKontextAPI', rejected):
+            self.assertEqual(mastodon_cred.rejected_accounts(), ['Kontext'])
+        down = Account(MastodonAPIError('Mastodon API returned error', 503, 'Service Unavailable', ''))
+        with mock.patch.object(mastodon_cred, 'MastodonAPI', down):
+            with self.assertRaises(MastodonAPIError):
+                mastodon_cred.rejected_accounts()
+
 
 if __name__ == '__main__':
     unittest.main()

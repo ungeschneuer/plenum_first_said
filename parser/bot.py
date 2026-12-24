@@ -167,18 +167,36 @@ def main() -> int:
     state = state or {'words': {}, 'naechster_post_ab': now().isoformat()}
 
     queue_new_words(state, fetch_new_words(), post=not first_run)
-    can_post = os.getenv('MASTODON_FIRST_ACCESSTOKEN') and os.getenv('MASTODON_KONTEXT_ACCESSTOKEN')
+    # A missing or rejected token fails the run, so that GitHub reports it instead of the bot silently not posting.
+    tokens_ok = True
     if first_run:
         logging.info('Erster Lauf: vorhandene Kandidaten wurden nur vermerkt, nicht gepostet.')
-    elif not can_post:
+    elif not (os.getenv('MASTODON_FIRST_ACCESSTOKEN') and os.getenv('MASTODON_KONTEXT_ACCESSTOKEN')):
         logging.error('Mastodon-Tokens fehlen, es wird nicht gepostet.')
-    elif now() >= datetime.datetime.fromisoformat(state['naechster_post_ab']):
+        tokens_ok = False
+    else:
+        tokens_ok = check_tokens_and_post(state)
+    save_state(state)
+    return 0 if tokens_ok else 1
+
+
+def check_tokens_and_post(state: dict) -> bool:
+    """Checks the tokens on every run, also while waiting for the next post; False if Mastodon rejects one."""
+    from mastodon_cred import rejected_accounts
+
+    try:
+        rejected = rejected_accounts()
+    except Exception as error:
+        logging.warning('Tokens konnten nicht geprüft werden, es wird nicht gepostet: %s', error)
+        return True
+    if rejected:
+        logging.error('Mastodon lehnt den Token ab für: %s. Es wird nicht gepostet.', ', '.join(rejected))
+        return False
+    if now() >= datetime.datetime.fromisoformat(state['naechster_post_ab']):
         post_one_word(state)
     else:
         logging.info('Nächster Post erst ab %s.', state['naechster_post_ab'])
-    save_state(state)
-    # Without tokens the run fails, so that GitHub reports it instead of the bot silently not posting.
-    return 0 if first_run or can_post else 1
+    return True
 
 
 if __name__ == '__main__':
