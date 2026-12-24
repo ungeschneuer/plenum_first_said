@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-24T22:36:29.488002+00:00",
+ "naechster_post_ab": "2026-12-25T00:18:09.749606+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -1985,7 +1985,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Abschiebezusammenarbeit"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Abschiedsprozess": {
    "beleg": "Dabei ist der nicht aktiv eingewilligte Eingriff in Abschiedsprozesse im Sterbefall und die damit verbundenen Folgen für Angehörige unter anthropologischen Gesichtspunkten…",
@@ -2017,7 +2017,7 @@
     "titel": "Protokoll der 110. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Abschlussentwurf"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Abstimmungsablauf": {
    "beleg": "Und hier noch einige Hinweise zum Abstimmungsablauf: Die einfache Abstimmung über den Gesetzentwurf in der zweiten Beratung sowie die namentliche Schlussabstimmung erfolgen erst…",
@@ -2795,7 +2795,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Aimovig"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Aksoy": {
    "erste": {
@@ -2925,7 +2925,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Akuttermin"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Alaattin": {
    "erste": {
@@ -4594,7 +4594,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Arbitragehandel"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Arche-Sprecher": {
    "erste": {
@@ -4693,7 +4693,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Arztzugang"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Ashausen": {
    "beleg": "…Lärmschutz auf über 8 Kilometern – Prüfung neuer Weichen in Radbruch, Winsen und Ashausen sowie von zusätzlichen Überholgleisen – Ausrüstung der Bestandsstrecke mit ETCS Level 2…",
@@ -5640,7 +5640,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Auszahlungsjahr"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Auszahlungsposten": {
    "erste": {
@@ -6387,7 +6387,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bahnmitarbeitende"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Balkonbrand": {
    "beleg": "Hinzu kommen Balkonbrände, Wohnungsbrände, brennende Müllcontainer.",
@@ -7264,7 +7264,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Befallsunabh%C3%A4ngiger"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Befähigungsmaßnahme": {
    "erste": null,
@@ -7403,7 +7403,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Beh%C3%B6rdenkapitel"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Behördenlast": {
    "erste": {
@@ -8079,7 +8079,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Betriebsumgebung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Betrugserkennung": {
    "erste": {
@@ -8333,8 +8333,12 @@
    "status": "wartet"
   },
   "Bierbude": {
-   "beleg": "Britta Haßelmann [BÜNDNIS 90/DIE GRÜNEN], an die AfD gewandt: Wir sind hier nicht in der Bierbude!",
-   "erste": null,
+   "beleg": "Wir sind hier nicht in der Bierbude!",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Britta Haßelmann",
+    "zwischenruf": true
+   },
    "form": "Bierbude",
    "protokoll": {
     "datum": "09.12.2026",
@@ -9461,7 +9465,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Brennpunktstruktur"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Brexit-Anhänger": {
    "erste": {
@@ -9842,7 +9846,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Bundesl%C3%A4nderdifferenzierung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Bundesnachrichtendient": {
    "beleg": "Und ich danke besonders den Frauen und Männern im Bundesnachrichtendient: Sie arbeiten oft unter Gefahr und fast immer ohne öffentliche Anerkennung.",
@@ -10146,7 +10150,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Buxheim"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Buzzer-Druck": {
    "beleg": "Da erwarte ich einen ordentlichen Buzzer-Druck.",
@@ -10253,7 +10257,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/B%C3%B6llerstopp"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Börsengaspreis": {
    "erste": {
@@ -12286,7 +12290,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Crackkonsum"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Crime-as-a-Service-Attacke": {
    "beleg": "Wir sehen einen florierenden Markt für Crime-as-a-Service-Attacken, wir sehen staatliches und halbstaatliches Agieren und solches Agieren von Organisierter Kriminalität und…",
@@ -13118,7 +13122,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dauerbek%C3%B6derung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Dauerdiktator": {
    "beleg": "…anguckt, die ja schon erste Erfahrungen bei Verhandlungen mit Taliban und Dauerdiktatoren wie in Ruanda gesammelt hat, ist es für uns keine Lösung, diesen Weg zu beschreiten.",
@@ -13793,7 +13797,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Depoter%C3%B6ffnung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Depotladen": {
    "beleg": "Auch die Mautbefreiung für E-Lkws wurde verlängert, und wir fördern den Ausbau des Depotladens.",
@@ -14346,7 +14350,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Differenzierte"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Digit": {
    "beleg": "Gut sieht man das bei Schwarz Digits, die zur Schwarz-Gruppe gehören, genauso wie Lidl und Kaufland.",
@@ -16768,7 +16772,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Eigenvollzug"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Eilschiedsrichter": {
    "erste": {
@@ -16795,7 +16799,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Eilsleben"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Einbrecherverzeichnis": {
    "erste": {
@@ -17740,7 +17744,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Elternportal"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Emissionsregel": {
    "erste": {
@@ -17803,7 +17807,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Endabgabepreis"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Endlos-Feed": {
    "erste": {
@@ -18487,7 +18491,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Equinix"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Eralp": {
    "erste": {
@@ -20766,7 +20770,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Finanzbildungsangebot"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Finanzdoppelschlag": {
    "erste": null,
@@ -23145,7 +23149,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Ganzjahrestourismus"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Gaob": {
    "erste": {
@@ -23432,7 +23436,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gatterhalter"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Gazademo": {
    "erste": {
@@ -24593,7 +24597,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gesamtveranschlagung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Gesamtzeitplan": {
    "erste": {
@@ -24682,7 +24686,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Geschwindigkeitsharmonisierung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Geschwätzologe": {
    "erste": {
@@ -25092,7 +25096,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gewaltmonitoring"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Gewaltrandal": {
    "erste": {
@@ -26329,7 +26333,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Gr%C3%BCnfl%C3%A4chenverlust"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Grünstahl": {
    "erste": {
@@ -29405,7 +29409,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Identifizierungsl%C3%B6sung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Identitätengesetz": {
    "erste": {
@@ -29780,7 +29784,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Industriedrohne"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Industriegaspreis": {
    "beleg": "…gasintensiven Bereichen, in denen gefordert wird, dass man jetzt bitte schön auch einen Industriegaspreis haben möchte.",
@@ -31461,7 +31465,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Jungw%C3%A4hlerliste"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Junkfood-Unternehmen": {
    "beleg": "Wir brauchen keine Priorisierung von Steuersenkungen für Junkfood-Unternehmen wie McDonald’s und Co – darauf lag leider die Priorität –, sondern wir müssen gucken, dass die…",
@@ -32610,7 +32614,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kanalinfrastruktur"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kanzleramtschefin": {
    "erste": {
@@ -32729,7 +32733,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kapazit%C3%A4tsvorbehalt"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kapitalabdeckung": {
    "erste": {
@@ -35381,7 +35385,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kraftstoffh%C3%B6chstpreisgesetz"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kraftstoffkrise": {
    "erste": null,
@@ -35669,7 +35673,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kreuzungsgleis"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kriegsbegründung": {
    "erste": {
@@ -35927,7 +35931,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Krumbiegel"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Krypto-zu-Krypto-Tauschen": {
    "beleg": "Auch bei Krypto-zu-Krypto-Tauschen dürfen wir keine neuen Steuerschlupflöcher schaffen.",
@@ -36375,7 +36379,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kursbeginnsteuerung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kursplatzvergabe": {
    "beleg": "…Nebenbestimmungen zum Zulassungsbescheid verpflichtet, bestimmte Personengruppen bei der Kursplatzvergabe vorrangig zu berücksichtigen.",
@@ -36388,7 +36392,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kursplatzvergabe"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kurstag": {
    "beleg": "Diese Ehrenamtlichen müssen dann erleben, dass das Teilnehmerfeld von Kurstag zu Kurstag immer kleiner wird, bis sie am Ende vielleicht alleine dastehen.",
@@ -36561,7 +36565,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/K%C3%BChlinfrastruktur"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Kühllösung": {
    "erste": {
@@ -37565,7 +37569,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Leckwitz"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Lederkultur": {
    "beleg": "…dass Beatrix von Storch Judith Butler liest oder sich mit Klassikern der schwulen Lederkultur auseinandersetzt.",
@@ -38049,7 +38053,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Linardi"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Linienförmiger": {
    "erste": null,
@@ -39860,7 +39864,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Mediennutzerverhalten"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Medientitel": {
    "erste": null,
@@ -41116,7 +41120,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Migr%C3%A4nepatientin"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Mikrolaunchern": {
    "erste": {
@@ -41992,7 +41996,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Modellanbieter"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Modellbewertung": {
    "erste": null,
@@ -44344,7 +44348,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Nichtabwenden"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Nichtehemann": {
    "erste": {
@@ -44413,7 +44417,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Nichtwohnimmobilie"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Nichtzeichen": {
    "erste": {
@@ -44963,7 +44967,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Nutzviehzuchtbetrieb"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Nvidia-Boss": {
    "erste": {
@@ -47192,7 +47196,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Patientenleitlinie"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Patriot-Abfangmunition": {
    "erste": {
@@ -48677,7 +48681,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Praxisauslastung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Praxisgegebenheit": {
    "beleg": "cc) Eine Terminmeldepflicht in einem pauschalen Mindestumfang wird den Praxisgegebenheiten der unterschiedlichen Arztgruppen und Praxisauslastungen nicht gerecht.",
@@ -48703,7 +48707,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Praxisinhaberin"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Praxismanagement": {
    "beleg": "…eine neue Regelung für Praxen eingeführt, die eine erhebliche Auswirkung auf das Praxismanagement hat und Folgefragen eröffnet.",
@@ -48716,7 +48720,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Praxismanagement"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Praxismaßnahme": {
    "erste": {
@@ -49144,7 +49148,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Produktinteresse"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Produktionsbüro": {
    "beleg": "…an die vielen Menschen hinter der Kamera, in den Studios, an den Drehorten und in den Produktionsbüros: Eure Arbeit hat Zukunft hier bei uns.",
@@ -49364,7 +49368,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Projekt%C3%BCbersicht"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Promotionsdichte": {
    "erste": {
@@ -50377,7 +50381,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Raffineriemarge"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Raffineriestrategie": {
    "erste": {
@@ -50806,7 +50810,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rechenbetrag"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Recherchereihe": {
    "erste": {
@@ -51171,7 +51175,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Regelfahrzeit"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Regelungsnetz": {
    "beleg": "Über die Jahre ist in der Agrarpolitik ein Regelungsnetz entstanden, das engmaschiger ist als jedes Hagelnetz.",
@@ -55098,7 +55102,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Schuldeninstrument"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Schuldenirrsinn": {
    "erste": {
@@ -55818,7 +55822,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Seelsorgeausbildung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Sekterzeugung": {
    "beleg": "Die Sekterzeugung ist für viele dieser Betriebe ein wichtiges wirtschaftliches Standbein.",
@@ -58333,7 +58337,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Spr%C3%BChfarbe"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Spurplananpassung": {
    "beleg": "Zu den Maßnahmen gehören unter anderem: – eine Spurplananpassung im Bahnhof Winsen",
@@ -58359,7 +58363,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sp%C3%A4hsoftwareangriff"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Spätibesitzer": {
    "erste": {
@@ -58668,7 +58672,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Standardisierungsgrad"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Standortbremse": {
    "beleg": "Die Bürokratie aber ist die Standortbremse, auf deren Rückbau wir uns alle einigen können.",
@@ -59151,7 +59155,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Steuerrahmenkonvention"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Steuerrekordland": {
    "erste": {
@@ -59856,7 +59860,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Suchthilfeangebot"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Suderburg": {
    "beleg": "Hinzu kommt aktiver Lärmschutz an der Bestandsstrecke in Unterlüß, Suderburg, Klein Bünstorf, Bad Bevensen, Bienenbüttel, Deutsch Evern und Lüneburg.",
@@ -60464,7 +60468,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tanklagernotierung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Tanknadel": {
    "beleg": "Das ist so, als würde man, wenn die Tanknadel „Reserve“ anzeigt, noch an der dritten Tankstelle vorbeifahren.",
@@ -60507,7 +60511,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tankstellenebene"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Tannheim": {
    "beleg": "…Angabe der DB InfraGO AG handelt es sich um drei Überhol-/Kreuzungsgleise in Kißlegg, Tannheim",
@@ -60520,7 +60524,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tannheim"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Tarifbeschäftigtenstelle": {
    "beleg": "…BSI erhöht sich die Zahl der Beamtenplanstellen um nicht einmal 100 Beamte, die der Tarifbeschäftigtenstellen überhaupt nicht.",
@@ -61085,7 +61089,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Terminhoheit"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Terminmeldepflicht": {
    "erste": {
@@ -61203,20 +61207,21 @@
    "status": "wartet"
   },
   "Teske": {
-   "beleg": "– Seine langjährigen Erfahrungen hat Teske in einem Buch festgehalten.",
+   "beleg": "Was hat denn der Herr Teske erzählt, Herr Springer?",
    "erste": {
-    "fraktion": "AfD",
-    "name": "Bernd Baumann"
+    "fraktion": "SPD",
+    "name": "Rasha Nasr",
+    "zwischenruf": true
    },
    "form": "Teske",
    "protokoll": {
-    "datum": "17.12.2026",
-    "iso_datum": "2026-12-17",
-    "pdf_url": "https://dserver.bundestag.de/btp/21/21118.pdf",
-    "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
+    "datum": "12.11.2026",
+    "iso_datum": "2026-11-12",
+    "pdf_url": "https://dserver.bundestag.de/btp/21/21108.pdf",
+    "titel": "Protokoll der 108. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Teske"
    },
-   "status": "wartet"
+   "status": "zu alt"
   },
   "Testfläche": {
    "erste": {
@@ -62546,7 +62551,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Tr%C3%A4gerbefragung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Tränkewassercheck": {
    "beleg": "…Antibiotika-Monitoring, Salmonellen-Monitoring, Schadnager-Monitoring, Tränkewassercheck, Klimacheck, Tierwohlfortbildung, Pflanzenschutzlehrgang, Antibiotikamaßnahmen,…",
@@ -63444,7 +63449,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Umsatzsteueranwendungserlass"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Umsatzsteuerausnahme": {
    "erste": {
@@ -64260,7 +64265,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/V-neu"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "VARTA": {
    "erste": {
@@ -64571,7 +64576,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verbraucherschutzrahmen"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Verbraucherschutzverschlechterungsgesetz": {
    "erste": {
@@ -65291,7 +65296,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verpflegungsanteil"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Verrechnungstopf": {
    "beleg": "…privaten Veräußerungsgeschäfte Fragen wie beispielsweise die zukünftige Handhabung von Verrechnungstöpfen aufwerfen.",
@@ -65522,7 +65527,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Versorgungsbeeintr%C3%A4chtigung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Versorgungslimit": {
    "erste": {
@@ -65577,7 +65582,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Versp%C3%A4tungsursache"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Verständnisindustrie": {
    "erste": {
@@ -65924,6 +65929,8 @@
     "name": "Peter Boehringer"
    },
    "form": "Vetosprüche",
+   "gepostet_am": "2026-12-24T22:47:09.749589+00:00",
+   "mastodon_id": "117843717157704731",
    "protokoll": {
     "datum": "27.11.2026",
     "iso_datum": "2026-11-27",
@@ -65931,7 +65938,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vetospruch"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Videotermin": {
    "beleg": "Beim Videotermin weiß niemand, wo der Kunde tatsächlich sitzt.",
@@ -66483,7 +66490,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Vorhalteleistung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Vorlageersuchen": {
    "erste": null,
@@ -66870,7 +66877,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wahlexpertenmission"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Wahlhilfeverein": {
    "erste": {
@@ -66955,7 +66962,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wahlst%C3%B6rung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Wahlviertel": {
    "erste": {
@@ -68215,7 +68222,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Wiedererm%C3%B6glichung"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Wikipedia-Logik": {
    "erste": {
@@ -69582,7 +69589,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zertifikatebedarf"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Zertifizierungsschleife": {
    "erste": {
@@ -69906,7 +69913,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zollverbindungsbeamte"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Zollverbindungsbeamtenstandort": {
    "beleg": "…Frage 29, Plenarprotokoll 21/115, bestätigte Prüfung der Einrichtung eines eigenen Zollverbindungsbeamtenstandortes in Panama abzuschließen, und inwieweit bestehen darüber hinaus konkrete Planungen,…",
@@ -69919,7 +69926,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zollverbindungsbeamtenstandort"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Zottelbart": {
    "erste": {
@@ -70165,7 +70172,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zuleitungszeitpunkt"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Zulieferungskette": {
    "erste": {
@@ -70302,7 +70309,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zuschlagsquote"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Zuschussinstrument": {
    "beleg": "Darüber hinaus dürfen wir auch die zahlreichen Förder- und Zuschussinstrumente von Bundes-, aber auch EU-Ebene nicht vergessen, die konkret auf Projekte und Verbesserung der…",
@@ -71030,7 +71037,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/aufplanen"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "ausmauern": {
    "erste": {
@@ -71189,7 +71196,7 @@
     "titel": "Protokoll der 112. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/bildlichste"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "bildstark": {
    "beleg": "Die SPD, die bildstark kämpft und sich dann doch brav hinter dem Kanzler versammelt.",
@@ -72101,7 +72108,7 @@
     "titel": "Protokoll der 119. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/eink%C3%B6mmlicheres"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "einmalije": {
    "erste": {
@@ -72142,7 +72149,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/einreiseberechtigt"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "einzelplanübergreifend": {
    "erste": {
@@ -72623,7 +72630,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/gegengeschlechtlich"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "generationenreichen": {
    "erste": {
@@ -72802,8 +72809,12 @@
    "status": "ausgelassen"
   },
   "gockelig": {
-   "beleg": "Matthias Helferich [AfD] gewandt: Schön die Brust gockelig nach vorne gereckt!",
-   "erste": null,
+   "beleg": "Schön die Brust gockelig nach vorne gereckt!",
+   "erste": {
+    "fraktion": "Bündnis 90/Die Grünen",
+    "name": "Sven Lehmann",
+    "zwischenruf": true
+   },
    "form": "gockelig",
    "protokoll": {
     "datum": "09.12.2026",
@@ -73262,7 +73273,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hitzebelastet"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "hitzetoten": {
    "beleg": "Vielleicht haben Sie ja den Hitzesommer, die Dürre, die Ernteausfälle und die hitzetoten Tiere mittlerweile vergessen.",
@@ -73380,7 +73391,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/hygienesensibel"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "höhergefahren": {
    "erste": {
@@ -73410,7 +73421,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/iatrogen"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "ideologiam": {
    "erste": {
@@ -73856,7 +73867,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/konsortialrechtlich"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "kreditbasiert": {
    "erste": {
@@ -74352,7 +74363,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/migrantisiert"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "mindertief": {
    "erste": {
@@ -74730,7 +74741,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/nichtthematisch"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "niedrigwasserfähig": {
    "erste": {
@@ -74943,7 +74954,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/prinzipienbasiert"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "profitgeile": {
    "beleg": "Denn nichts anderes ist es: ein weiteres Spielfeld für profitgeile Superreiche.",
@@ -75933,7 +75944,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/sicherheits%C3%BCberpr%C3%BCfungsrechtlich"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "sichtwortartig": {
    "beleg": "Ich möchte auch noch mal einige sichtwortartig nennen.",
@@ -76339,7 +76350,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/tabaksteuerfrei"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "talentlos": {
    "erste": {
@@ -76673,7 +76684,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/ungelassen"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "unregulierteste": {
    "beleg": "KI ist die unregulierteste Hochrisikotechnologie dieser Welt.",
@@ -76721,7 +76732,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/unseri%C3%B6sesten"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "unterausgeprägt": {
    "erste": {
@@ -77115,7 +77126,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/vierundsechzigtausendste"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "vogelsicher": {
    "erste": {
@@ -77572,7 +77583,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zeitanmessen"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "zeitungsähnlich": {
    "beleg": "Lieber Herr Frieser, das Beispiel mit den zeitungsähnlichen Angeboten der öffentlich-rechtlichen Sender ist ja gerade eines der Themen, die man besprechen könnte.",
@@ -78316,7 +78327,7 @@
     "titel": "Protokoll der 113. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cberschussmengenpreis"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Überschusspreis": {
    "erste": {
@@ -78373,7 +78384,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/%C3%9Cbersichtsartikel"
    },
-   "status": "wartet"
+   "status": "nicht mehr im Feed"
   },
   "Überwachungseifer": {
    "beleg": "…an den Grundrechten und sorgen gleichzeitig dafür, dass Richter/-innen, die Sie in Ihrem Überwachungseifer etwas behindern könnten, gar nicht erst beteiligt werden.",
