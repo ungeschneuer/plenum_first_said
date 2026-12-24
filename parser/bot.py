@@ -9,6 +9,10 @@ the video link for the context reply. The speaker comes from the site, which als
 interjection or a quotation read out; OPTV only knows the main speaker of the speech. The main post and the hashtag
 show the form said in the protocol; a further reply quotes the sentence of the protocol.
 
+The site decides what counts as new and may change its mind: after a change of its rules it drops words, e.g. those
+only printed in an appendix, and it adds the speaker once the structured protocol is out. Queued words follow the
+feed on every run.
+
 The first run only records the current candidates without posting, so that words posted by the earlier bot on
 the server are not posted again.
 """
@@ -29,6 +33,8 @@ SITE_URL = 'https://ungeschneuer.github.io/plenum_first_said_website'
 NEW_WORDS_URL = f'{SITE_URL}/data/neue-woerter.json'
 STATE_FILE = Path(__file__).resolve().parent.parent / 'state' / 'bot.json'
 MAX_WORD_AGE_DAYS = int(os.getenv('MAX_WORD_AGE_DAYS', '30'))
+# More dropped at once is taken for a broken feed; a change of the site's rules dropped about a tenth.
+MAXIMUM_SHARE_DROPPED = 0.5
 MINIMUM_WORD_LENGTH = 5
 MINUTES_BETWEEN_POSTS = (55, 120)
 SIMILAR_WORDS_PER_GROUP = 4
@@ -105,6 +111,27 @@ def queue_new_words(state: dict, new_words: list[dict], post: bool) -> None:
                  sum(1 for word in candidates if known[word['lemma']]['status'] == 'wartet'))
 
 
+def follow_feed(state: dict, new_words: list[dict]) -> None:
+    """Queued words the feed no longer lists are dropped; the others take speaker, form and evidence from it. A feed
+    that is empty or would drop more than MAXIMUM_SHARE_DROPPED of the queue is taken for a fault of the site."""
+    queued = {lemma: entry for lemma, entry in state['words'].items() if entry['status'] == 'wartet'}
+    by_lemma = {word['lemma']: word for word in new_words}
+    gone = [lemma for lemma in queued if lemma not in by_lemma]
+    if not new_words or (queued and len(gone) > MAXIMUM_SHARE_DROPPED * len(queued)):
+        logging.warning('Der Feed würde %d von %d Wörtern der Warteschlange streichen, er wird nicht übernommen.',
+                        len(gone), len(queued))
+        return
+    for lemma in gone:
+        queued[lemma]['status'] = 'nicht mehr im Feed'
+    for lemma, entry in queued.items():
+        if lemma in by_lemma:
+            word = by_lemma[lemma]
+            entry.update({'protokoll': protocol_details(word), 'erste': word.get('erste'), 'form': said_form(word),
+                          'beleg': word.get('beleg')})
+    if gone:
+        logging.info('%d Wörter der Warteschlange stehen nicht mehr im Feed.', len(gone))
+
+
 def is_too_old(entry: dict) -> bool:
     session_date = datetime.date.fromisoformat(entry['protokoll']['iso_datum'])
     return (now().date() - session_date).days > MAX_WORD_AGE_DAYS
@@ -166,7 +193,10 @@ def main() -> int:
     first_run = state is None
     state = state or {'words': {}, 'naechster_post_ab': now().isoformat()}
 
-    queue_new_words(state, fetch_new_words(), post=not first_run)
+    new_words = fetch_new_words()
+    if not first_run:
+        follow_feed(state, new_words)
+    queue_new_words(state, new_words, post=not first_run)
     # A missing or rejected token fails the run, so that GitHub reports it instead of the bot silently not posting.
     tokens_ok = True
     if first_run:

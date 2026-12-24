@@ -73,6 +73,25 @@ class BotTest(unittest.TestCase):
         self.assertEqual(state['words']['Wärmepumpe']['form'], 'Wärmepumpen')
         self.assertEqual(state['words']['Wärmepumpe']['beleg'], 'Die Wärmepumpen laufen.')
 
+    def test_queue_follows_the_feed(self):
+        state = {'words': {'Wärmepumpe': {'status': 'wartet', 'erste': None},
+                           'Bierbude': {'status': 'wartet', 'erste': None},
+                           'Abböllern': {'status': 'wartet', 'erste': None},
+                           'Verspätungsursache': {'status': 'wartet', 'erste': None},
+                           'Doppelwumms': {'status': 'gepostet'}}}
+        speaker = {'name': 'Britta Haßelmann', 'fraktion': 'Bündnis 90/Die Grünen', 'zwischenruf': True}
+        bot.follow_feed(state, [new_word('Wärmepumpe'), new_word('Bierbude', speaker), new_word('Abböllern')])
+        self.assertEqual(state['words']['Verspätungsursache']['status'], 'nicht mehr im Feed')
+        self.assertEqual(state['words']['Bierbude']['erste'], speaker)
+        self.assertEqual(state['words']['Wärmepumpe']['status'], 'wartet')
+        self.assertEqual(state['words']['Doppelwumms']['status'], 'gepostet')
+
+    def test_a_feed_that_drops_most_of_the_queue_is_ignored(self):
+        state = {'words': {lemma: {'status': 'wartet'} for lemma in ('Wärmepumpe', 'Bierbude', 'Abböllern')}}
+        bot.follow_feed(state, [new_word('Wärmepumpe')])
+        bot.follow_feed(state, [])
+        self.assertTrue(all(entry['status'] == 'wartet' for entry in state['words'].values()))
+
 
 if __name__ == '__main__':
     unittest.main()
