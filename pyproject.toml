@@ -6,5 +6,5 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "mastodon-py==1.8.1",
-    "requests==2.32.5",
+    "requests==2.34.2",
 ]
