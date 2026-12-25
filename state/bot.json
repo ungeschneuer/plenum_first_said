@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-25T15:20:15.875038+00:00",
+ "naechster_post_ab": "2026-12-25T20:58:43.364492+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -44744,6 +44744,8 @@
     "name": "Robin Jünger"
    },
    "form": "Notfallarchitektur",
+   "gepostet_am": "2026-12-25T19:56:43.364478+00:00",
+   "mastodon_id": "117848709213766802",
    "protokoll": {
     "datum": "09.12.2026",
     "iso_datum": "2026-12-09",
@@ -44751,7 +44753,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Notfallarchitektur"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Notfallgasreserve": {
    "erste": {
