@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-25T08:18:03.647735+00:00",
+ "naechster_post_ab": "2026-12-25T15:20:15.875038+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -33049,6 +33049,8 @@
     "name": "Georg Günther"
    },
    "form": "Kassenumsätze",
+   "gepostet_am": "2026-12-25T14:06:15.875013+00:00",
+   "mastodon_id": "117847331240725657",
    "protokoll": {
     "datum": "11.12.2026",
     "iso_datum": "2026-12-11",
@@ -33056,7 +33058,7 @@
     "titel": "Protokoll der 116. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kassenumsatz"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Kastenstand-Urteil": {
    "erste": {
