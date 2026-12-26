@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-26T14:35:50.012741+00:00",
+ "naechster_post_ab": "2026-12-26T20:22:24.527311+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -58493,6 +58493,8 @@
     "name": "Clara Bünger"
    },
    "form": "Stadtteilbüros",
+   "gepostet_am": "2026-12-26T18:56:24.527295+00:00",
+   "mastodon_id": "117854134427464444",
    "protokoll": {
     "datum": "10.12.2026",
     "iso_datum": "2026-12-10",
@@ -58500,7 +58502,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Stadtteilb%C3%BCro"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Stadtwerkeunternehmen": {
    "erste": {
