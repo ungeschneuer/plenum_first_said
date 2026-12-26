@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-26T20:22:24.527311+00:00",
+ "naechster_post_ab": "2026-12-27T00:19:11.737988+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -69889,6 +69889,8 @@
     "name": "Sandra Detzer"
    },
    "form": "Zollsenkungsabkommen",
+   "gepostet_am": "2026-12-26T22:51:11.737971+00:00",
+   "mastodon_id": "117855057660987179",
    "protokoll": {
     "datum": "17.12.2026",
     "iso_datum": "2026-12-17",
@@ -69896,7 +69898,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zollsenkungsabkommen"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Zolltour": {
    "erste": {
