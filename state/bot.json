@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-27T04:22:49.931844+00:00",
+ "naechster_post_ab": "2026-12-27T11:52:03.746721+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -33083,6 +33083,8 @@
     "name": "Maik Brückner"
    },
    "form": "Kastenzugehörigkeit",
+   "gepostet_am": "2026-12-27T10:29:03.746706+00:00",
+   "mastodon_id": "117857801774227200",
    "protokoll": {
     "datum": "17.12.2026",
     "iso_datum": "2026-12-17",
@@ -33090,7 +33092,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kastenzugeh%C3%B6rigkeit"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Kati (Name)": {
    "beleg": "…hat – egal ob von dort oder von hier –, wurde von meiner sehr geschätzten Kollegin Kati Gebel sehr passend mit einer sehr empfindlichen Klitoris verglichen.",
