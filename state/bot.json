@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-28T04:25:09.864833+00:00",
+ "naechster_post_ab": "2026-12-28T13:23:02.201211+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -39333,6 +39333,8 @@
     "name": "Christina Stumpp"
    },
    "form": "Margendeckel",
+   "gepostet_am": "2026-12-28T11:49:02.201195+00:00",
+   "mastodon_id": "117863778607320536",
    "protokoll": {
     "datum": "11.12.2026",
     "iso_datum": "2026-12-11",
@@ -39340,7 +39342,7 @@
     "titel": "Protokoll der 116. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Margendeckel"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Maribor": {
    "erste": {
