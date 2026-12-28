@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-28T13:23:02.201211+00:00",
+ "naechster_post_ab": "2026-12-29T00:24:43.558034+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -46803,6 +46803,8 @@
     "name": "Micha Fehre"
    },
    "form": "Panikmaßnahme",
+   "gepostet_am": "2026-12-28T22:40:43.558016+00:00",
+   "mastodon_id": "117866341159170314",
    "protokoll": {
     "datum": "17.12.2026",
     "iso_datum": "2026-12-17",
@@ -46810,7 +46812,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Panikma%C3%9Fnahme"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Pankratius": {
    "erste": {
