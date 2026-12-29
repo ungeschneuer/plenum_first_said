@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-29T14:38:52.701964+00:00",
+ "naechster_post_ab": "2026-12-29T22:24:37.593821+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -27780,6 +27780,8 @@
     "name": "Lars Rohwer"
    },
    "form": "Heizungseinheiten",
+   "gepostet_am": "2026-12-29T21:18:37.593805+00:00",
+   "mastodon_id": "117871680412271328",
    "protokoll": {
     "datum": "11.12.2026",
     "iso_datum": "2026-12-11",
@@ -27787,7 +27789,7 @@
     "titel": "Protokoll der 116. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Heizungseinheit"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Heizungssozialist": {
    "erste": {
