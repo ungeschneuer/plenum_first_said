@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-29T00:24:43.558034+00:00",
+ "naechster_post_ab": "2026-12-29T06:36:00.417437+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -44696,6 +44696,8 @@
     "name": "Kay Gottschalk"
    },
    "form": "Normsatz",
+   "gepostet_am": "2026-12-29T04:42:00.417417+00:00",
+   "mastodon_id": "117867761562641154",
    "protokoll": {
     "datum": "16.12.2026",
     "iso_datum": "2026-12-16",
@@ -44703,7 +44705,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Normsatz"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Not-Aus-Schalter": {
    "beleg": "Aber ein sogenannter Not-Aus-Schalter allein löst doch das Problem nicht.",
