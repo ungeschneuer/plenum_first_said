@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-30T11:21:05.913019+00:00",
+ "naechster_post_ab": "2026-12-30T19:17:35.620874+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -77760,6 +77760,8 @@
     "name": "Ruppert Stüwe"
    },
    "form": "zurückgeguckt",
+   "gepostet_am": "2026-12-30T17:45:35.620850+00:00",
+   "mastodon_id": "117876504883870162",
    "protokoll": {
     "datum": "11.12.2026",
     "iso_datum": "2026-12-11",
@@ -77767,7 +77769,7 @@
     "titel": "Protokoll der 116. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zur%C3%BCckgeguckt"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "zurückzuhacken": {
    "erste": {
