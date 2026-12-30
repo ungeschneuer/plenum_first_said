@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-30T03:19:31.997683+00:00",
+ "naechster_post_ab": "2026-12-30T11:21:05.913019+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -64542,6 +64542,8 @@
     "name": "Ingo Hahn"
    },
    "form": "Verblödungsprogramme",
+   "gepostet_am": "2026-12-30T09:30:05.913003+00:00",
+   "mastodon_id": "117874556753290635",
    "protokoll": {
     "datum": "17.12.2026",
     "iso_datum": "2026-12-17",
@@ -64549,7 +64551,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Verbl%C3%B6dungsprogramm"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Verbotsschleife": {
    "beleg": "Sie will raus aus der „Verbotsschleife“ und rein in die „Optionenschleife“.",
