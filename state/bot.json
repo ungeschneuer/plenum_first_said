@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-30T19:17:35.620874+00:00",
+ "naechster_post_ab": "2026-12-31T01:00:08.097843+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -33041,6 +33041,8 @@
     "name": "Thomas Pauls"
    },
    "form": "Kassensprechzeiten",
+   "gepostet_am": "2026-12-30T23:45:08.097823+00:00",
+   "mastodon_id": "117877918815492651",
    "protokoll": {
     "datum": "16.12.2026",
     "iso_datum": "2026-12-16",
@@ -33048,7 +33050,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Kassensprechzeit"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Kassenumsatz": {
    "beleg": "Wer Software, mit der später Kassenumsätze verschleiert werden, entwickelt oder gewerbsmäßig vertreibt, muss künftig mit strafrechtlichen Konsequenzen rechnen.",
