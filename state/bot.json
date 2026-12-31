@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-31T16:57:03.375842+00:00",
+ "naechster_post_ab": "2026-12-31T23:41:15.152437+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -2948,6 +2948,8 @@
     "name": "Stefan Keuter"
    },
    "form": "Alarmfahrt",
+   "gepostet_am": "2026-12-31T21:56:15.152415+00:00",
+   "mastodon_id": "117883152908229822",
    "protokoll": {
     "datum": "16.12.2026",
     "iso_datum": "2026-12-16",
@@ -2955,7 +2957,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Alarmfahrt"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Alarmkalenderbeauftragter": {
    "beleg": "– Alarmkalenderbeauftragte schon bestellt werden.",
