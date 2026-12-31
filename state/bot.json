@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-31T07:52:22.201126+00:00",
+ "naechster_post_ab": "2026-12-31T16:57:03.375842+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -77920,6 +77920,8 @@
     "name": "Matthias Helferich"
    },
    "form": "zwangszufinanzieren",
+   "gepostet_am": "2026-12-31T15:26:03.375804+00:00",
+   "mastodon_id": "117881618686863346",
    "protokoll": {
     "datum": "09.12.2026",
     "iso_datum": "2026-12-09",
@@ -77927,7 +77929,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/zwangszufinanzieren"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "zweitsicher": {
    "erste": {
