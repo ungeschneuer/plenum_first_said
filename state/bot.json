@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2026-12-31T23:41:15.152437+00:00",
+ "naechster_post_ab": "2027-01-01T03:54:43.228407+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -57050,6 +57050,8 @@
     "name": "Lars Rohwer"
    },
    "form": "Sockelenergie",
+   "gepostet_am": "2027-01-01T02:50:43.228389+00:00",
+   "mastodon_id": "117884311063329608",
    "protokoll": {
     "datum": "10.12.2026",
     "iso_datum": "2026-12-10",
@@ -57057,7 +57059,7 @@
     "titel": "Protokoll der 115. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Sockelenergie"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Sofortversprechen": {
    "erste": {
