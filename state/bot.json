@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2027-01-01T12:38:52.420572+00:00",
+ "naechster_post_ab": "2027-01-01T20:40:19.922527+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -14105,6 +14105,8 @@
     "name": "Cornell-Anette Babendererde"
    },
    "form": "Dezemberabend",
+   "gepostet_am": "2027-01-01T18:57:19.922504+00:00",
+   "mastodon_id": "117888111380923925",
    "protokoll": {
     "datum": "16.12.2026",
     "iso_datum": "2026-12-16",
@@ -14112,7 +14114,7 @@
     "titel": "Protokoll der 117. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Dezemberabend"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Diagnostikmittel": {
    "beleg": "Wir beantragen Investitionen in moderne Diagnostikmittel im Sanitätsdienst der Bundeswehr.",
