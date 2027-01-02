@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2027-01-01T20:40:19.922527+00:00",
+ "naechster_post_ab": "2027-01-02T02:17:00.917995+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -51058,6 +51058,8 @@
     "name": "Helge Lindh"
    },
    "form": "Rechtsstaatssimulation",
+   "gepostet_am": "2027-01-02T00:48:00.917972+00:00",
+   "mastodon_id": "117889490815480281",
    "protokoll": {
     "datum": "09.12.2026",
     "iso_datum": "2026-12-09",
@@ -51065,7 +51067,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Rechtsstaatssimulation"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Recursive": {
    "erste": {
