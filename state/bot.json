@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2027-01-02T09:12:04.535890+00:00",
+ "naechster_post_ab": "2027-01-02T16:50:20.176218+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -69674,6 +69674,8 @@
     "name": "Thomas Fetsch"
    },
    "form": "Zielerreichungsquote",
+   "gepostet_am": "2027-01-02T15:28:20.176199+00:00",
+   "mastodon_id": "117892952254526744",
    "protokoll": {
     "datum": "17.12.2026",
     "iso_datum": "2026-12-17",
@@ -69681,7 +69683,7 @@
     "titel": "Protokoll der 118. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Zielerreichungsquote"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Zielvereinbarungsperiode": {
    "erste": null,
