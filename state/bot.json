@@ -1,5 +1,5 @@
 {
- "naechster_post_ab": "2027-01-02T16:50:20.176218+00:00",
+ "naechster_post_ab": "2027-01-02T22:10:33.892197+00:00",
  "words": {
   "0-Situation": {
    "beleg": "Wir laufen also in eine Cookie-Banner-2.0-Situation hinein, wo ständig massenhaft Daten angefragt werden und die Nutzenden das dann bestätigen müssen.",
@@ -38999,6 +38999,8 @@
    "beleg": "(Zurufe von der Linken: „Machdeburch“ wird das ausgesprochen!)",
    "erste": null,
    "form": "Machdeburch",
+   "gepostet_am": "2027-01-02T20:51:33.892181+00:00",
+   "mastodon_id": "117894223197705432",
    "protokoll": {
     "datum": "09.12.2026",
     "iso_datum": "2026-12-09",
@@ -39006,7 +39008,7 @@
     "titel": "Protokoll der 114. Sitzung des 21. Deutschen Bundestages",
     "wortseite": "https://ungeschneuer.github.io/plenum_first_said_website/wort/Machdeburch"
    },
-   "status": "wartet"
+   "status": "gepostet"
   },
   "Machelet": {
    "erste": {
